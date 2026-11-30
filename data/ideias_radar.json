@@ -1,76 +1,73 @@
 {
- "gerado_em": "30/11/2026 08:35",
- "relatorio": "relatorio_2026-11-28_15h.md",
- "titulo": "Radar de concorrentes: sábado, 28/11/2026, 15h (horário de Brasília) — último dia de Black Friday",
+ "gerado_em": "30/11/2026 15:40",
+ "relatorio": "relatorio_2026-11-30_15h.md",
+ "titulo": "Radar de concorrentes: segunda-feira, 30/11/2026, 15h (horário de Brasília) — último dia da Black e Cyber Monday",
  "ideias": [
   {
-   "texto": "Kit Nivea Sun Protect & Hidrata FPS50 200 + 100 ml: está em 8º lugar entre os mais vendidos online, em 4 sites, de R$ 39,89 a R$ 59,39. Em Foz custa R$ 39,99 na Panvel e R$ 44,99 na Preço Popular. Um kit FARMAIS por até R$ 39,90 no domingo empata com o menor preço da internet.",
+   "texto": "Fralda de 01 a 02/12: a Farma D segura a Huggies Hiper a R$ 67,90 e a Mili Giga a R$ 59,99 até quarta, e a Mega Farma tem a Mili Baby Giga a R$ 69,99 até terça. A Preço Popular também está com a Huggies Hiper a R$ 67,90. Uma Mili Giga FARMAIS por até R$ 59,99 amanhã empata com a Farma D e fica R$ 10 abaixo da Mega.",
    "itens": [
     {
-     "nome": "Em Foz",
-     "valor_citado": "39,99"
-    }
-   ]
-  },
-  {
-   "texto": "Muffato JK, desodorante: a Nissei (751 m) faz Nivea aerossol por R$ 11,95 até 30/11. A Três Lagoas cobra R$ 10,99 no Rexona e R$ 9,99 no Dove. O Dove aerossol é o nº 1 em higiene na Pague Menos, por R$ 10,90. Um aerossol FARMAIS por até R$ 10,90 ganha da Nissei.",
-   "itens": [
-    {
-     "nome": "faz Nivea aerossol",
-     "valor_citado": "11,95"
-    }
-   ]
-  },
-  {
-   "texto": "República Argentina, Adeforte: o Dr. Guilherme (Morumbi) vende a ampola por R$ 32,99 no fim de semana. O Adeforte é o nº 1 de saúde na Pague Menos (1 ampola de 3 ml por R$ 25,99) e na Pacheco (Turbo por R$ 44,29). Um Adeforte FARMAIS abaixo de R$ 32,99 entra bem.",
-   "itens": [
-    {
-     "nome": "vende a ampola",
-     "valor_citado": "32,99"
+     "nome": "Farma D segura a Huggies Hiper",
+     "valor_citado": "67,90"
     },
     {
-     "nome": "1 ampola de 3 ml",
-     "valor_citado": "25,99"
-    },
-    {
-     "nome": "Turbo",
-     "valor_citado": "44,29"
-    },
-    {
-     "nome": "Adeforte FARMAIS",
-     "valor_citado": "32,99"
-    }
-   ]
-  },
-  {
-   "texto": "Fralda no domingo: Farma D, Mini Preço e Farmautil (fraldas por R$ 59,99 a R$ 77,99) encerram hoje. Ficam a Nissei, com Huggies Supreme Care Max por R$ 89,90 até 30/11, e a Panvel, com Pampers XXG 56 por R$ 78,90. O Huggies Máxima Proteção custa de R$ 84,90 a R$ 92,90 nos mais vendidos online. Um Huggies FARMAIS abaixo de R$ 84,90 a partir de domingo pega quem perdeu a Black.",
-   "itens": [
-    {
-     "nome": "fraldas",
+     "nome": "Mili Giga",
      "valor_citado": "59,99"
     },
     {
-     "nome": "Huggies Supreme Care Max",
-     "valor_citado": "89,90"
+     "nome": "Mega Farma tem a Mili Baby Giga",
+     "valor_citado": "69,99"
     },
     {
-     "nome": "Pampers XXG 56",
-     "valor_citado": "78,90"
-    },
-    {
-     "nome": "Huggies FARMAIS",
-     "valor_citado": "84,90"
+     "nome": "Huggies Hiper",
+     "valor_citado": "67,90"
     }
    ]
   },
   {
-   "texto": "Elseve no Muffato: a Nissei cobra R$ 34,95 no óleo Extraordinário. O site da Preço Popular cobra R$ 28,90, e online o óleo sai de R$ 19,99 a R$ 31,90. O kit Elseve Collagen Lifter é o nº 1 em beleza na Indiana (R$ 33,39). Óleo e kit Elseve FARMAIS abaixo de R$ 28,90 superam a Nissei vizinha.",
+   "texto": "Desodorante aerossol a partir de amanhã: hoje acaba o Rexona a R$ 10,99 e o Dove a R$ 9,99 na Três Lagoas, e o Nivea a R$ 11,95 na Nissei. A Preço Popular está com o Rexona a R$ 10,49 e a Panvel a R$ 11,90. Um aerossol FARMAIS por até R$ 9,99 em 01/12 fica sozinho no menor preço.",
    "itens": [
     {
-     "nome": "kit Elseve FARMAIS",
-     "valor_citado": "28,90"
+     "nome": "hoje acaba o Rexona",
+     "valor_citado": "10,99"
+    },
+    {
+     "nome": "Dove",
+     "valor_citado": "9,99",
+     "foto_id": "dove-aero-invisible-dry"
+    },
+    {
+     "nome": "Nivea",
+     "valor_citado": "11,95",
+     "foto_id": "nivea-creme-56"
+    },
+    {
+     "nome": "Rexona",
+     "valor_citado": "10,49",
+     "foto_id": "rexona-invisible"
     }
    ]
+  },
+  {
+   "texto": "Repelente no verão: o Xô 255 ml a R$ 19,99 da Farma D acaba hoje. A Masterfarma faz o Xô por R$ 14,99 e a Preço Popular, o Lunis 200 ml por R$ 15,37. Online, o Xô 200 ml é o nº 1 em beleza na Preço Popular, por R$ 12,90. Um repelente FARMAIS por até R$ 12,90 em dezembro ganha de todos.",
+   "itens": [
+    {
+     "nome": "Xô 255 ml",
+     "valor_citado": "19,99"
+    },
+    {
+     "nome": "Masterfarma faz o Xô",
+     "valor_citado": "14,99"
+    },
+    {
+     "nome": "Lunis 200 ml",
+     "valor_citado": "15,37"
+    }
+   ]
+  },
+  {
+   "texto": "Protetor solar: a Três Lagoas vende o Sunday FPS 30 120 ml por R$ 19,99 só até hoje. O kit Sundown FPS 50 200 + 100 ml é campeão online, a partir de R$ 42,90, e a Três Lagoas cobra R$ 59,99. Um kit Sundown FPS 50 FARMAIS por até R$ 49,90 em dezembro fica abaixo das lojas de Foz.",
+   "itens": []
   }
  ]
 }
