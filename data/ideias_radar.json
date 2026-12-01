@@ -1,73 +1,42 @@
 {
- "gerado_em": "01/12/2026 08:25",
- "relatorio": "relatorio_2026-11-30_15h.md",
- "titulo": "Radar de concorrentes: segunda-feira, 30/11/2026, 15h (horário de Brasília) — último dia da Black e Cyber Monday",
+ "gerado_em": "01/12/2026 08:28",
+ "relatorio": "relatorio_2026-12-01_08h.md",
+ "titulo": "Radar de concorrentes: terça-feira, 01/12/2026, 8h (horário de Brasília) — 1º dia depois do Black November",
  "ideias": [
   {
-   "texto": "Fralda de 01 a 02/12: a Farma D segura a Huggies Hiper a R$ 67,90 e a Mili Giga a R$ 59,99 até quarta, e a Mega Farma tem a Mili Baby Giga a R$ 69,99 até terça. A Preço Popular também está com a Huggies Hiper a R$ 67,90. Uma Mili Giga FARMAIS por até R$ 59,99 amanhã empata com a Farma D e fica R$ 10 abaixo da Mega.",
-   "itens": [
-    {
-     "nome": "Farma D segura a Huggies Hiper",
-     "valor_citado": "67,90"
-    },
-    {
-     "nome": "Mili Giga",
-     "valor_citado": "59,99"
-    },
-    {
-     "nome": "Mega Farma tem a Mili Baby Giga",
-     "valor_citado": "69,99"
-    },
-    {
-     "nome": "Huggies Hiper",
-     "valor_citado": "67,90"
-    }
-   ]
+   "texto": "Fralda depois do Black: a Preço Popular subiu a Huggies Máxima Proteção para R$ 110,90 e a Huggies Hiper para R$ 72,90. A Mega Farma encerra o festival hoje. Online, a Huggies Máxima Proteção G, XG e XXG é top 5 e custa de R$ 99,07 a R$ 129,99. Uma Huggies Máxima Proteção FARMAIS por até R$ 99,90 esta semana fica abaixo de Foz e do online.",
+   "itens": []
   },
   {
-   "texto": "Desodorante aerossol a partir de amanhã: hoje acaba o Rexona a R$ 10,99 e o Dove a R$ 9,99 na Três Lagoas, e o Nivea a R$ 11,95 na Nissei. A Preço Popular está com o Rexona a R$ 10,49 e a Panvel a R$ 11,90. Um aerossol FARMAIS por até R$ 9,99 em 01/12 fica sozinho no menor preço.",
+   "texto": "Desodorante aerossol: o Rexona voltou a R$ 17,90 na Preço Popular, e o Nivea a R$ 11,95 da Nissei é de arte vencida. Online, o Dove aerossol é o nº 1 em higiene da Pague Menos, por R$ 20,99. Um Rexona ou Dove aerossol FARMAIS por até R$ 11,99 fica com o menor preço visto hoje.",
    "itens": [
     {
-     "nome": "hoje acaba o Rexona",
-     "valor_citado": "10,99"
-    },
-    {
-     "nome": "Dove",
-     "valor_citado": "9,99",
-     "foto_id": "dove-aero-invisible-dry"
+     "nome": "Rexona voltou",
+     "valor_citado": "17,90"
     },
     {
      "nome": "Nivea",
      "valor_citado": "11,95",
      "foto_id": "nivea-creme-56"
-    },
-    {
-     "nome": "Rexona",
-     "valor_citado": "10,49",
-     "foto_id": "rexona-invisible"
     }
    ]
   },
   {
-   "texto": "Repelente no verão: o Xô 255 ml a R$ 19,99 da Farma D acaba hoje. A Masterfarma faz o Xô por R$ 14,99 e a Preço Popular, o Lunis 200 ml por R$ 15,37. Online, o Xô 200 ml é o nº 1 em beleza na Preço Popular, por R$ 12,90. Um repelente FARMAIS por até R$ 12,90 em dezembro ganha de todos.",
+   "texto": "Repelente: o Xô 200 ml da Preço Popular subiu para R$ 21,35, e o repelente mais barato visto hoje é o Caladryl 100 ml da São João, a R$ 9,90. Um Xô 200 ml FARMAIS por até R$ 16,90 em dezembro ganha das lojas de Foz.",
+   "itens": []
+  },
+  {
+   "texto": "Protetor solar que ninguém promove em Foz: o kit Sundown FPS 50 200 + 100 ml é top 6 online, de R$ 42,90 a R$ 80,99. O Principia FPS 60 PS-01 é o nº 1 da Drogaria São Paulo, de R$ 28,58 a R$ 48,99. Um kit Sundown por até R$ 49,90 e um Principia por até R$ 39,90 entram sem concorrente, já que a São João só promove OAZ.",
+   "itens": []
+  },
+  {
+   "texto": "Anticoncepcional: a Preço Popular abriu uma vitrine com 177 itens (Desogestrel a R$ 11,75), e a Mega Farma anunciou 50% até hoje. Vale revisar os genéricos de anticoncepcional da FARMAIS e pôr cartaz no balcão.",
    "itens": [
     {
-     "nome": "Xô 255 ml",
-     "valor_citado": "19,99"
-    },
-    {
-     "nome": "Masterfarma faz o Xô",
-     "valor_citado": "14,99"
-    },
-    {
-     "nome": "Lunis 200 ml",
-     "valor_citado": "15,37"
+     "nome": "Desogestrel",
+     "valor_citado": "11,75"
     }
    ]
-  },
-  {
-   "texto": "Protetor solar: a Três Lagoas vende o Sunday FPS 30 120 ml por R$ 19,99 só até hoje. O kit Sundown FPS 50 200 + 100 ml é campeão online, a partir de R$ 42,90, e a Três Lagoas cobra R$ 59,99. Um kit Sundown FPS 50 FARMAIS por até R$ 49,90 em dezembro fica abaixo das lojas de Foz.",
-   "itens": []
   }
  ]
 }
