@@ -1,55 +1,64 @@
 {
- "gerado_em": "02/12/2026 15:31",
- "relatorio": "relatorio_2026-12-02_08h.md",
- "titulo": "Radar de concorrentes: quarta-feira, 02/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "02/12/2026 15:40",
+ "relatorio": "relatorio_2026-12-02_15h.md",
+ "titulo": "Radar de concorrentes: quarta-feira, 02/12/2026, 15h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Fralda Huggies: a São João fez a Máxima Proteção XXG 54 por R$ 84,90, mas no site da Preço Popular ela está a R$ 72,90. O pacotão de 80 sai por R$ 109,90 a R$ 110,90 nas duas. Online, a Máxima Proteção G, XG e XXG está no top 5 e custa de R$ 99,07 a R$ 129,99. Com o pacote de 54 por até R$ 72,90 e o pacotão por até R$ 99,90, a FARMAIS fica abaixo de Foz e do online.",
+   "texto": "Protetor solar perto do Muffato: a Nissei (751 m) faz o Helioderm de R$ 36,95 a R$ 66,95 até 15/12. A Raia tem o Nivea Sun FPS 50 200 ml a R$ 46,99 e a Preço Popular a R$ 44,90. O kit Sundown FPS 50 200 + 100 ml é top 7 online, em 5 sites, de R$ 42,59 a R$ 80,99, e ninguém em Foz promove (https://www.drogariaspacheco.com.br/kit-protetor-solar-corporal-sundown-fps-50-praia-piscina-200ml-100ml/p). Um kit Sundown FARMAIS por até R$ 59,90 entra sem concorrente.",
    "itens": [
     {
-     "nome": "pacotão de 80",
-     "valor_citado": "109,90"
+     "nome": "Preço Popular",
+     "valor_citado": "44,90"
     }
    ]
   },
   {
-   "texto": "Protetor solar Nivea: a Preço Popular pôs o Nivea Sun FPS 50 200 ml a R$ 44,90 até 03/01. Online, o kit Nivea Sun FPS 50 de 200 ml + 100 ml é top 8 e custa de R$ 46,45 a R$ 71,69. Um kit FARMAIS por até R$ 49,90 dá 100 ml a mais por pouca diferença.",
-   "itens": []
-  },
-  {
-   "texto": "Dipirona nas férias: o Mini Preço e a Farmautil fazem a Dipirona 1 g a R$ 8,99 até 13/12, na campanha \"Mala Pronta\". A FARMAIS pode igualar esse preço e pôr no balcão um cartaz de \"kit viagem\" com dipirona, repelente e protetor.",
+   "texto": "Principia PS-01: é o nº 1 online, em 8 listas, de R$ 37,99 a R$ 48,99 (https://www.drogariasaopaulo.com.br/protetor-solar-principia-fps60-fluido-toque-seco-antioleosidade-ps-01-40ml/p). Em Foz, a Panvel só dá 25% de desconto levando 2, sem preço, e a Coperfarma tem o Principia Cores PS-05 a R$ 49,00. Um PS-01 FARMAIS por até R$ 39,90 sai na frente.",
    "itens": [
     {
-     "nome": "Farmautil fazem a Dipirona 1 g",
-     "valor_citado": "8,99"
-    }
-   ]
-  },
-  {
-   "texto": "Presentes de Natal até R$ 50: a Panvel e a Preço Popular abriram o Natal com kit de 3 sabonetes a R$ 19,99, body splash a R$ 44,99 e perfume Gabriela Sabatini a R$ 79,90. Nenhuma farmácia local postou presentes. Uma mesa de presentes FARMAIS de R$ 19,90 a R$ 49,90 chega antes delas.",
-   "itens": [
-    {
-     "nome": "3 sabonetes",
-     "valor_citado": "19,99"
-    },
-    {
-     "nome": "body splash",
-     "valor_citado": "44,99"
-    },
-    {
-     "nome": "perfume Gabriela Sabatini",
-     "valor_citado": "79,90"
-    }
-   ]
-  },
-  {
-   "texto": "Principia PS-01: é o nº 1 online em 6 sites, de R$ 37,99 a R$ 48,99. Em Foz ninguém promove esse protetor (a Coperfarma tem só o Principia Cores PS-05 a R$ 49,00). Um PS-01 FARMAIS por até R$ 39,90 entra sem concorrente.",
-   "itens": [
-    {
-     "nome": "Coperfarma tem só o Principia Cores PS-05",
+     "nome": "Coperfarma tem o Principia Cores PS-05",
      "valor_citado": "49,00"
     }
    ]
+  },
+  {
+   "texto": "Fralda Huggies: a Gabriela (393 m da República Argentina) faz a Tripla Proteção a R$ 37,99, só hoje. A Safira faz a Natural Care RN 34 a R$ 50,00. Online, a Huggies Máxima Proteção G, XG e XXG está no top 5 e subiu hoje na Pacheco de R$ 113,62 para R$ 142,99 (https://www.drogariaspacheco.com.br/fralda-descartavel-infantil-huggies-supreme-care-xxg-80-unidades/p). O site da Preço Popular tem o pacotão a R$ 110,90 (https://www.precopopular.com.br/fralda-huggies-xxg-maxima-protecao-80-unidades/p). Com o pacotão por até R$ 99,90, a FARMAIS fica abaixo de Foz e do online.",
+   "itens": [
+    {
+     "nome": "faz a Tripla Proteção",
+     "valor_citado": "37,99",
+     "foto_id": "intimus-tripla"
+    },
+    {
+     "nome": "Safira faz a Natural Care RN 34",
+     "valor_citado": "50,00"
+    }
+   ]
+  },
+  {
+   "texto": "Gripe e estômago no balcão: a Panvel pôs o Cimegripe a R$ 11,75 e o Eno a R$ 24,99. A Farma D faz a Nimesulida a R$ 4,99 e o Neosoro a R$ 2,99, até 3 por CPF. Um cartaz FARMAIS \"kit gripe\" com antigripal, nimesulida e soro nasal, com preços iguais ou menores, segura o cliente que compara.",
+   "itens": [
+    {
+     "nome": "Panvel pôs o Cimegripe",
+     "valor_citado": "11,75"
+    },
+    {
+     "nome": "Eno",
+     "valor_citado": "24,99"
+    },
+    {
+     "nome": "Farma D faz a Nimesulida",
+     "valor_citado": "4,99"
+    },
+    {
+     "nome": "Neosoro",
+     "valor_citado": "2,99"
+    }
+   ]
+  },
+  {
+   "texto": "Cicaplast Baume B5+: é o nº 1 em Dermocosméticos na Amazon (R$ 80,78) e na Pacheco (R$ 80,99). O tubo de 20 ml custa de R$ 39,04 a R$ 58,99 online, e ninguém em Foz promove (https://www.precopopular.com.br/creme-hidratante-multirreparador-la-roche-posay-cicaplast-baume-b5--20ml/p). O tubo de 20 ml FARMAIS por até R$ 44,90 vira um presente de Natal barato.",
+   "itens": []
   }
  ]
 }
