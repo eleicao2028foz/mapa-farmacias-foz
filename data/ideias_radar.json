@@ -1,40 +1,53 @@
 {
- "gerado_em": "02/12/2026 08:20",
- "relatorio": "relatorio_2026-12-01_08h.md",
- "titulo": "Radar de concorrentes: terça-feira, 01/12/2026, 8h (horário de Brasília) — 1º dia depois do Black November",
+ "gerado_em": "02/12/2026 15:31",
+ "relatorio": "relatorio_2026-12-02_08h.md",
+ "titulo": "Radar de concorrentes: quarta-feira, 02/12/2026, 8h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Fralda depois do Black: a Preço Popular subiu a Huggies Máxima Proteção para R$ 110,90 e a Huggies Hiper para R$ 72,90. A Mega Farma encerra o festival hoje. Online, a Huggies Máxima Proteção G, XG e XXG é top 5 e custa de R$ 99,07 a R$ 129,99. Uma Huggies Máxima Proteção FARMAIS por até R$ 99,90 esta semana fica abaixo de Foz e do online.",
-   "itens": []
-  },
-  {
-   "texto": "Desodorante aerossol: o Rexona voltou a R$ 17,90 na Preço Popular, e o Nivea a R$ 11,95 da Nissei é de arte vencida. Online, o Dove aerossol é o nº 1 em higiene da Pague Menos, por R$ 20,99. Um Rexona ou Dove aerossol FARMAIS por até R$ 11,99 fica com o menor preço visto hoje.",
+   "texto": "Fralda Huggies: a São João fez a Máxima Proteção XXG 54 por R$ 84,90, mas no site da Preço Popular ela está a R$ 72,90. O pacotão de 80 sai por R$ 109,90 a R$ 110,90 nas duas. Online, a Máxima Proteção G, XG e XXG está no top 5 e custa de R$ 99,07 a R$ 129,99. Com o pacote de 54 por até R$ 72,90 e o pacotão por até R$ 99,90, a FARMAIS fica abaixo de Foz e do online.",
    "itens": [
     {
-     "nome": "Rexona voltou",
-     "valor_citado": "17,90"
-    },
-    {
-     "nome": "Nivea",
-     "valor_citado": "11,95",
-     "foto_id": "nivea-creme-56"
+     "nome": "pacotão de 80",
+     "valor_citado": "109,90"
     }
    ]
   },
   {
-   "texto": "Repelente: o Xô 200 ml da Preço Popular subiu para R$ 21,35, e o repelente mais barato visto hoje é o Caladryl 100 ml da São João, a R$ 9,90. Um Xô 200 ml FARMAIS por até R$ 16,90 em dezembro ganha das lojas de Foz.",
+   "texto": "Protetor solar Nivea: a Preço Popular pôs o Nivea Sun FPS 50 200 ml a R$ 44,90 até 03/01. Online, o kit Nivea Sun FPS 50 de 200 ml + 100 ml é top 8 e custa de R$ 46,45 a R$ 71,69. Um kit FARMAIS por até R$ 49,90 dá 100 ml a mais por pouca diferença.",
    "itens": []
   },
   {
-   "texto": "Protetor solar que ninguém promove em Foz: o kit Sundown FPS 50 200 + 100 ml é top 6 online, de R$ 42,90 a R$ 80,99. O Principia FPS 60 PS-01 é o nº 1 da Drogaria São Paulo, de R$ 28,58 a R$ 48,99. Um kit Sundown por até R$ 49,90 e um Principia por até R$ 39,90 entram sem concorrente, já que a São João só promove OAZ.",
-   "itens": []
-  },
-  {
-   "texto": "Anticoncepcional: a Preço Popular abriu uma vitrine com 177 itens (Desogestrel a R$ 11,75), e a Mega Farma anunciou ontem 50% off em anticoncepcionais na segunda e na terça. Vale revisar os genéricos de anticoncepcional da FARMAIS e pôr cartaz no balcão.",
+   "texto": "Dipirona nas férias: o Mini Preço e a Farmautil fazem a Dipirona 1 g a R$ 8,99 até 13/12, na campanha \"Mala Pronta\". A FARMAIS pode igualar esse preço e pôr no balcão um cartaz de \"kit viagem\" com dipirona, repelente e protetor.",
    "itens": [
     {
-     "nome": "Desogestrel",
-     "valor_citado": "11,75"
+     "nome": "Farmautil fazem a Dipirona 1 g",
+     "valor_citado": "8,99"
+    }
+   ]
+  },
+  {
+   "texto": "Presentes de Natal até R$ 50: a Panvel e a Preço Popular abriram o Natal com kit de 3 sabonetes a R$ 19,99, body splash a R$ 44,99 e perfume Gabriela Sabatini a R$ 79,90. Nenhuma farmácia local postou presentes. Uma mesa de presentes FARMAIS de R$ 19,90 a R$ 49,90 chega antes delas.",
+   "itens": [
+    {
+     "nome": "3 sabonetes",
+     "valor_citado": "19,99"
+    },
+    {
+     "nome": "body splash",
+     "valor_citado": "44,99"
+    },
+    {
+     "nome": "perfume Gabriela Sabatini",
+     "valor_citado": "79,90"
+    }
+   ]
+  },
+  {
+   "texto": "Principia PS-01: é o nº 1 online em 6 sites, de R$ 37,99 a R$ 48,99. Em Foz ninguém promove esse protetor (a Coperfarma tem só o Principia Cores PS-05 a R$ 49,00). Um PS-01 FARMAIS por até R$ 39,90 entra sem concorrente.",
+   "itens": [
+    {
+     "nome": "Coperfarma tem só o Principia Cores PS-05",
+     "valor_citado": "49,00"
     }
    ]
   }
