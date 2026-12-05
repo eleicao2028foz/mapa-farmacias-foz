@@ -1,7 +1,7 @@
 {
- "gerado_em": "05/12/2026 08:31 (horário de Brasília)",
- "atualizado": "Atualizado em 05/12 08h",
- "ultima_coleta": "2026-12-05 08:28",
+ "gerado_em": "05/12/2026 15:22 (horário de Brasília)",
+ "atualizado": "Atualizado em 05/12 15h",
+ "ultima_coleta": "2026-12-05 15:19",
  "fontes_ultima_coleta": [
   "Amazon · Beleza (departamento)",
   "Amazon · Corpo e banho",
@@ -35,6 +35,7 @@
   "Farmácia Indiana · Dermocosméticos",
   "Farmácia Indiana · Higiene",
   "Farmácia Indiana · Infantil (fraldas)",
+  "Mercado Livre · Bebês",
   "Pague Menos · Dermocosméticos",
   "Pague Menos · Higiene",
   "Pague Menos · Infantil (fraldas)",
@@ -58,6 +59,7 @@
   "Drogaria Pacheco",
   "Drogaria São Paulo",
   "Farmácia Indiana",
+  "Mercado Livre",
   "Pague Menos",
   "Preço Popular",
   "Tamoio",
@@ -66,13 +68,13 @@
  "banco_inicio": "2026-11-18",
  "banco_inicio_txt": "18/11",
  "dias_no_banco": 16,
- "n_coletas": 32,
- "n_linhas_banco": 18623,
+ "n_coletas": 33,
+ "n_linhas_banco": 19458,
  "aviso_7dias": "",
  "criterio_hoje": "Coleta mais recente. Cada lista em que o produto aparece soma pontos (1º lugar = 1 ponto, 30º = 0,03); o mesmo produto em várias lojas/categorias sobe no ranking.",
  "criterio_7dias": "Últimos 7 dias (29/11 a 05/12): soma, por dia, da melhor rodada (aparições × posição). Tendência = melhor posição do 1º x último dia.",
  "criterio_promo": "Selo: farmácias do radar de Foz com a mesma marca e linha em promoção hoje (promocoes_do_dia.json); 'outro item' = só a marca bate; 7 dias = banco do radar.",
- "fonte": "Fonte: listas de mais vendidos em Amazon, Americanas, Drogal, Drogaria Pacheco, Drogaria São Paulo, Farmácia Indiana, Pague Menos, Preço Popular, Tamoio, Época Cosméticos (vendas online; não são as vendas das lojas FARMAIS).",
+ "fonte": "Fonte: listas de mais vendidos em Amazon, Americanas, Drogal, Drogaria Pacheco, Drogaria São Paulo, Farmácia Indiana, Mercado Livre, Pague Menos, Preço Popular, Tamoio, Época Cosméticos (vendas online; não são as vendas das lojas FARMAIS).",
  "hoje": [
   {
    "chave": "principia||protetor solar|fps60|40ml",
@@ -159,8 +161,98 @@
      "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 7.6,
+   "pontos": 7.5,
    "pos": 1
+  },
+  {
+   "chave": "pampers|pants|fralda|xg|82un",
+   "nome": "Fralda Pampers Pants Ajuste Total XG 82 Unidades",
+   "marca": "Pampers",
+   "linha": "pants",
+   "lojas": [
+    {
+     "loja": "Pague Menos",
+     "melhor_posicao": 1,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p"
+    },
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 1,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 2,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/fralda-pampers-pants-ajuste-total-tamanho-xg-82-un/p/MLB69621632"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 2,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.farmaciaindiana.com.br/fralda-descartavel-pampers-pants-ajuste-total-xg-82-unidades/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 2,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
+    }
+   ],
+   "melhor_posicao": 1,
+   "categorias": [
+    "Drogaria Pacheco · Fraldas descartáveis",
+    "Drogaria São Paulo · Fraldas descartáveis",
+    "Farmácia Indiana · Infantil (fraldas)",
+    "Mercado Livre · Bebês",
+    "Pague Menos · Infantil (fraldas)"
+   ],
+   "n_listas": 5,
+   "preco_min": 119.9,
+   "preco_max": 154.99,
+   "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 3,
+    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
+    "redes": [
+     "Farmácia Preço Popular",
+     "Farmácia Safira",
+     "Preço Popular"
+    ],
+    "chaves": [
+     "fraldapampersconfortsecgsuper60unfortebag",
+     "fraldapampersconfortsecmsuper70unfortebag",
+     "fraldapampersconfortsecpsuper72unfortebag",
+     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxxgsuper44unfortebag",
+     "fraldapampersconfortsecfortebag72un",
+     "fraldapamperssupersequinhababysharkg60un",
+     "fraldapamperssupersequinhababysharkm68un",
+     "fraldapamperssupersequinhababysharkxg56un",
+     "fraldapamperssupersequinhababysharkxxg50un",
+     "fraldapampersconfortsecxxxg44un",
+     "fraldapamperspremiumcarern36un",
+     "fraldapamperssupersequinhag34un",
+     "fraldapamperssupersequinham40un",
+     "fraldapamperssupersequinhap42un"
+    ],
+    "nomes": [
+     "Fralda Pampers Confort Sec Fortebag 72un",
+     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
+     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
+     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
+     "Fralda Pampers Confort Sec XXXG 44un",
+     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 4.9,
+   "pos": 2
   },
   {
    "chave": "granado||sabonete|90g",
@@ -181,16 +273,16 @@
      "url": "https://www.drogariastamoio.com.br/sabonete-granado-enxofre-90g-granado/p"
     },
     {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 6,
-     "categoria": "Higiene",
-     "url": "https://www.farmaciaindiana.com.br/sabonete-em-barra-granado-enxofre-90g/p"
-    },
-    {
      "loja": "Drogaria São Paulo",
      "melhor_posicao": 6,
      "categoria": "Higiene",
      "url": "https://www.drogariasaopaulo.com.br/sabonete-granado-medicinal-enxofre-90g/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 7,
+     "categoria": "Higiene",
+     "url": "https://www.farmaciaindiana.com.br/sabonete-em-barra-granado-enxofre-90g/p"
     },
     {
      "loja": "Preço Popular",
@@ -257,78 +349,7 @@
      "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
     ]
    },
-   "pontos": 4.83,
-   "pos": 2
-  },
-  {
-   "chave": "nivea|sun|protetor solar|fps70|40ml",
-   "nome": "Protetor Solar Facial Nivea Sun FPS 70 UV Face Specialist Invisible 40ml Fluido",
-   "marca": "Nivea",
-   "linha": "sun",
-   "lojas": [
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 1,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-nivea-sun-uv-face-fps-70-fluido-invisible-40ml-1/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 2,
-     "categoria": "Protetores solares",
-     "url": "https://www.amazon.com.br/dp/B0BD6755LC"
-    },
-    {
-     "loja": "Pague Menos",
-     "melhor_posicao": 15,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.paguemenos.com.br/protetor-solar-nivea-sun-facial-toque-seco-fps70-40ml/p"
-    },
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 15,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariaspacheco.com.br/protetor-solar-facial-nivea-sun-toque-seco-fps70-40ml/p"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com a pele",
-    "Amazon · Protetores solares",
-    "Drogaria Pacheco · Protetores solares",
-    "Drogaria São Paulo · Protetores solares",
-    "Pague Menos · Dermocosméticos"
-   ],
-   "n_listas": 6,
-   "preco_min": 39.5,
-   "preco_max": 74.99,
-   "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-nivea-sun-uv-face-fps-70-fluido-invisible-40ml-1/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
-    "redes": [
-     "Droga Raia",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
-     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
-    ],
-    "nomes": [
-     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
-     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
-    ],
-    "n_semana": 4,
-    "farmacias_semana": [
-     "Droga Raia (@raiaoficial)",
-     "Farmácia Preço Popular (CLAMED)",
-     "Preço Popular (@precopopular)",
-     "São João (@farmaciassaojoao)"
-    ]
-   },
-   "pontos": 4.53,
+   "pontos": 4.8,
    "pos": 3
   },
   {
@@ -434,97 +455,82 @@
    "pos": 4
   },
   {
-   "chave": "nivea||sabonete|200ml",
-   "nome": "Sabonete Nivea Liquido 200ml Oleo De Banho",
+   "chave": "nivea|sun|protetor solar|fps70|40ml",
+   "nome": "Protetor Solar Facial Nivea Sun FPS 70 UV Face Specialist Invisible 40ml Fluido",
    "marca": "Nivea",
-   "linha": "",
+   "linha": "sun",
    "lojas": [
     {
-     "loja": "Preço Popular",
-     "melhor_posicao": 4,
-     "categoria": "Higiene",
-     "url": "https://www.precopopular.com.br/sabonete-nivea-liquido-200ml-oleo-de-banho/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 7,
-     "categoria": "Higiene",
-     "url": "https://www.farmaciaindiana.com.br/sab-liq-nivea-200ml-natural-oil-80828/p"
-    },
-    {
      "loja": "Drogaria São Paulo",
-     "melhor_posicao": 11,
-     "categoria": "Higiene",
-     "url": "https://www.drogariasaopaulo.com.br/sabonete-liquido-suave-nivea-derma-control-defende-200ml-refil/p"
+     "melhor_posicao": 1,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-nivea-sun-uv-face-fps-70-fluido-invisible-40ml-1/p"
     },
     {
-     "loja": "Drogal",
-     "melhor_posicao": 12,
-     "categoria": "Higiene",
-     "url": "https://www.drogal.com.br/sabonete-liquido-nivea-natural-oleo-de-banho-200ml/p"
-    },
-    {
-     "loja": "Tamoio",
-     "melhor_posicao": 14,
-     "categoria": "Higiene",
-     "url": "https://www.drogariastamoio.com.br/oleo-para-banho-nivea-bath-200ml-nivea-sab/p"
+     "loja": "Amazon",
+     "melhor_posicao": 3,
+     "categoria": "Protetores solares",
+     "url": "https://www.amazon.com.br/dp/B0BD6755LC"
     },
     {
      "loja": "Pague Menos",
      "melhor_posicao": 15,
-     "categoria": "Higiene",
-     "url": "https://www.paguemenos.com.br/sabonete-liquido-nivea-natural-oil-200ml/p"
+     "categoria": "Dermocosméticos",
+     "url": "https://www.paguemenos.com.br/protetor-solar-nivea-sun-facial-toque-seco-fps70-40ml/p"
+    },
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 15,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariaspacheco.com.br/protetor-solar-facial-nivea-sun-toque-seco-fps70-40ml/p"
     }
    ],
-   "melhor_posicao": 4,
+   "melhor_posicao": 1,
    "categorias": [
-    "Drogal · Higiene",
-    "Drogaria São Paulo · Higiene",
-    "Farmácia Indiana · Higiene",
-    "Pague Menos · Higiene",
-    "Preço Popular · Higiene",
-    "Tamoio · Higiene"
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com a pele",
+    "Amazon · Protetores solares",
+    "Drogaria Pacheco · Protetores solares",
+    "Drogaria São Paulo · Protetores solares",
+    "Pague Menos · Dermocosméticos"
    ],
    "n_listas": 6,
-   "preco_min": 6.71,
-   "preco_max": 44.99,
-   "url": "https://www.precopopular.com.br/sabonete-nivea-liquido-200ml-oleo-de-banho/p",
+   "preco_min": 39.5,
+   "preco_max": 74.99,
+   "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-nivea-sun-uv-face-fps-70-fluido-invisible-40ml-1/p",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
     "redes": [
-     "Farmácia Preço Popular"
+     "Droga Raia",
+     "Farmácia Preço Popular",
+     "Nissei"
     ],
     "chaves": [
-     "sabonetenivealiquido200mloleobanho",
-     "saboneteembarraniveaaveia85g",
-     "saboneteembarraniveaervadoceoleos85g",
-     "saboneteembarraniveaflorcerejeiraoleosessenciais85g",
-     "saboneteembarraniveatoquebaunilha85g",
-     "saboneteembarraniveaorquideas85g",
-     "saboneteniveabarraantibacteriano85gr3em1",
-     "saboneteembarranivealavandaoleos85g",
-     "saboneteembarranivealeite85g",
-     "saboneteniveabarra85grflorlaranjeira"
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
+     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
+     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
     ],
     "nomes": [
-     "Sabonete Em Barra Nivea Aveia 85g",
-     "Sabonete Em Barra Nivea Erva Doce E Óleos 85g",
-     "Sabonete Em Barra Nivea Flor De Cerejeira E Óleos Essenciais 85g",
-     "Sabonete Em Barra Nivea Lavanda E Óleos 85g",
-     "Sabonete Em Barra Nivea Leite 85g",
-     "Sabonete Em Barra Nivea Orquídeas 85g"
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
     ],
-    "n_semana": 4,
+    "n_semana": 5,
     "farmacias_semana": [
+     "Droga Raia (@raiaoficial)",
      "Farmácia Preço Popular (CLAMED)",
      "Nissei (@farmaciasnissei)",
-     "Panvel (@panvelfarmacias)",
+     "Preço Popular (@precopopular)",
      "São João (@farmaciassaojoao)"
     ]
    },
-   "pontos": 4.1,
+   "pontos": 4.37,
    "pos": 5
   },
   {
@@ -697,6 +703,100 @@
    "pos": 7
   },
   {
+   "chave": "nivea||sabonete|200ml",
+   "nome": "Sabonete Nivea Liquido 200ml Oleo De Banho",
+   "marca": "Nivea",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Preço Popular",
+     "melhor_posicao": 4,
+     "categoria": "Higiene",
+     "url": "https://www.precopopular.com.br/sabonete-nivea-liquido-200ml-oleo-de-banho/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 8,
+     "categoria": "Higiene",
+     "url": "https://www.farmaciaindiana.com.br/sab-liq-nivea-200ml-natural-oil-80828/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 11,
+     "categoria": "Higiene",
+     "url": "https://www.drogariasaopaulo.com.br/sabonete-liquido-suave-nivea-derma-control-defende-200ml-refil/p"
+    },
+    {
+     "loja": "Drogal",
+     "melhor_posicao": 12,
+     "categoria": "Higiene",
+     "url": "https://www.drogal.com.br/sabonete-liquido-nivea-natural-oleo-de-banho-200ml/p"
+    },
+    {
+     "loja": "Tamoio",
+     "melhor_posicao": 14,
+     "categoria": "Higiene",
+     "url": "https://www.drogariastamoio.com.br/oleo-para-banho-nivea-bath-200ml-nivea-sab/p"
+    },
+    {
+     "loja": "Pague Menos",
+     "melhor_posicao": 15,
+     "categoria": "Higiene",
+     "url": "https://www.paguemenos.com.br/sabonete-liquido-nivea-natural-oil-200ml/p"
+    }
+   ],
+   "melhor_posicao": 4,
+   "categorias": [
+    "Drogal · Higiene",
+    "Drogaria São Paulo · Higiene",
+    "Farmácia Indiana · Higiene",
+    "Pague Menos · Higiene",
+    "Preço Popular · Higiene",
+    "Tamoio · Higiene"
+   ],
+   "n_listas": 6,
+   "preco_min": 6.71,
+   "preco_max": 44.99,
+   "url": "https://www.precopopular.com.br/sabonete-nivea-liquido-200ml-oleo-de-banho/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "sabonetenivealiquido200mloleobanho",
+     "saboneteembarraniveaaveia85g",
+     "saboneteembarraniveaervadoceoleos85g",
+     "saboneteembarraniveaflorcerejeiraoleosessenciais85g",
+     "saboneteembarraniveatoquebaunilha85g",
+     "saboneteembarraniveaorquideas85g",
+     "saboneteniveabarraantibacteriano85gr3em1",
+     "saboneteembarranivealavandaoleos85g",
+     "saboneteembarranivealeite85g",
+     "saboneteniveabarra85grflorlaranjeira"
+    ],
+    "nomes": [
+     "Sabonete Em Barra Nivea Aveia 85g",
+     "Sabonete Em Barra Nivea Erva Doce E Óleos 85g",
+     "Sabonete Em Barra Nivea Flor De Cerejeira E Óleos Essenciais 85g",
+     "Sabonete Em Barra Nivea Lavanda E Óleos 85g",
+     "Sabonete Em Barra Nivea Leite 85g",
+     "Sabonete Em Barra Nivea Orquídeas 85g"
+    ],
+    "n_semana": 4,
+    "farmacias_semana": [
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
+     "Panvel (@panvelfarmacias)",
+     "São João (@farmaciassaojoao)"
+    ]
+   },
+   "pontos": 4.07,
+   "pos": 8
+  },
+  {
    "chave": "huggies||fralda|xxg|80un",
    "nome": "Fralda Huggies Máxima Proteção 80 Un XXG",
    "marca": "Huggies",
@@ -796,7 +896,7 @@
     ]
    },
    "pontos": 4.03,
-   "pos": 8
+   "pos": 9
   },
   {
    "chave": "huggies||fralda|g|92un",
@@ -898,7 +998,7 @@
     ]
    },
    "pontos": 4.0,
-   "pos": 9
+   "pos": 10
   },
   {
    "chave": "neutrogena|sun fresh|protetor solar|fps70|200ml|kit",
@@ -976,90 +1076,84 @@
     ]
    },
    "pontos": 3.97,
-   "pos": 10
+   "pos": 11
   },
   {
-   "chave": "pampers|pants|fralda|xg|82un",
-   "nome": "Fralda Pampers Pants Ajuste Total XG 82 Unidades",
-   "marca": "Pampers",
-   "linha": "pants",
+   "chave": "nivea|sun|protetor solar|fps50|200ml|kit",
+   "nome": "Kit Protetor Solar FPS 50 Nivea Sun Protect & Hidrata 200ml + Protetor Babies & Kids FPS 60 100ml",
+   "marca": "Nivea",
+   "linha": "sun",
    "lojas": [
     {
-     "loja": "Pague Menos",
+     "loja": "Tamoio",
      "melhor_posicao": 1,
-     "categoria": "Infantil (fraldas)",
-     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p"
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariastamoio.com.br/nivea-sun-ph-fps50-200mlps-fp60-100ml/p"
     },
     {
-     "loja": "Drogaria Pacheco",
+     "loja": "Drogal",
      "melhor_posicao": 1,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 2,
-     "categoria": "Infantil (fraldas)",
-     "url": "https://www.farmaciaindiana.com.br/fralda-descartavel-pampers-pants-ajuste-total-xg-82-unidades/p"
+     "categoria": "Cuidados com a pele",
+     "url": "https://www.drogal.com.br/kit-protetor-solar-corporal-e-facial-nivea-sun-protect-hidrata-fps50-200ml-protetor-solar-corporal-nivea-sun-babies-kids-5-em-1-fps60-100ml/p"
     },
     {
      "loja": "Drogaria São Paulo",
      "melhor_posicao": 2,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariasaopaulo.com.br/pack-protetor-solar-corporal-nivea-fps50-200ml-gts-fps50-10-bdf-nivea/p"
+    },
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 3,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariaspacheco.com.br/pack-protetor-solar-corporal-nivea-fps50-200ml-gts-fps50-10-bdf-nivea/p"
     }
    ],
    "melhor_posicao": 1,
    "categorias": [
-    "Drogaria Pacheco · Fraldas descartáveis",
-    "Drogaria São Paulo · Fraldas descartáveis",
-    "Farmácia Indiana · Infantil (fraldas)",
-    "Pague Menos · Infantil (fraldas)"
+    "Drogal · Cuidados com a pele",
+    "Drogaria Pacheco · Protetores solares",
+    "Drogaria São Paulo · Protetores solares",
+    "Tamoio · Protetores solares"
    ],
    "n_listas": 4,
-   "preco_min": 119.9,
-   "preco_max": 149.99,
-   "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p",
+   "preco_min": 46.99,
+   "preco_max": 71.69,
+   "url": "https://www.drogariastamoio.com.br/nivea-sun-ph-fps50-200mlps-fp60-100ml/p",
    "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 3,
-    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
+    "tipo": "linha",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
     "redes": [
+     "Droga Raia",
      "Farmácia Preço Popular",
-     "Farmácia Safira",
-     "Preço Popular"
+     "Nissei"
     ],
     "chaves": [
-     "fraldapampersconfortsecgsuper60unfortebag",
-     "fraldapampersconfortsecmsuper70unfortebag",
-     "fraldapampersconfortsecpsuper72unfortebag",
-     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxxgsuper44unfortebag",
-     "fraldapampersconfortsecfortebag72un",
-     "fraldapamperssupersequinhababysharkg60un",
-     "fraldapamperssupersequinhababysharkm68un",
-     "fraldapamperssupersequinhababysharkxg56un",
-     "fraldapamperssupersequinhababysharkxxg50un",
-     "fraldapampersconfortsecxxxg44un",
-     "fraldapamperspremiumcarern36un",
-     "fraldapamperssupersequinhag34un",
-     "fraldapamperssupersequinham40un",
-     "fraldapamperssupersequinhap42un"
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
+     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
+     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
     ],
     "nomes": [
-     "Fralda Pampers Confort Sec Fortebag 72un",
-     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
-     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
-     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
-     "Fralda Pampers Confort Sec XXXG 44un",
-     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
     ],
-    "n_semana": 0,
-    "farmacias_semana": []
+    "n_semana": 5,
+    "farmacias_semana": [
+     "Droga Raia (@raiaoficial)",
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
+     "Preço Popular (@precopopular)",
+     "São João (@farmaciassaojoao)"
+    ]
    },
-   "pontos": 3.93,
-   "pos": 11
+   "pontos": 3.9,
+   "pos": 12
   },
   {
    "chave": "l'oreal paris (elseve)|oleo extraordinario|leave-in|100ml",
@@ -1116,75 +1210,6 @@
      "São João (@farmaciassaojoao)"
     ]
    },
-   "pontos": 3.93,
-   "pos": 12
-  },
-  {
-   "chave": "nivea|sun|protetor solar|fps50|200ml|kit",
-   "nome": "Kit Protetor Solar FPS 50 Nivea Sun Protect & Hidrata 200ml + Protetor Babies & Kids FPS 60 100ml",
-   "marca": "Nivea",
-   "linha": "sun",
-   "lojas": [
-    {
-     "loja": "Tamoio",
-     "melhor_posicao": 1,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariastamoio.com.br/nivea-sun-ph-fps50-200mlps-fp60-100ml/p"
-    },
-    {
-     "loja": "Drogal",
-     "melhor_posicao": 1,
-     "categoria": "Cuidados com a pele",
-     "url": "https://www.drogal.com.br/kit-protetor-solar-corporal-e-facial-nivea-sun-protect-hidrata-fps50-200ml-protetor-solar-corporal-nivea-sun-babies-kids-5-em-1-fps60-100ml/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 2,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariasaopaulo.com.br/pack-protetor-solar-corporal-nivea-fps50-200ml-gts-fps50-10-bdf-nivea/p"
-    },
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 3,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariaspacheco.com.br/pack-protetor-solar-corporal-nivea-fps50-200ml-gts-fps50-10-bdf-nivea/p"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Drogal · Cuidados com a pele",
-    "Drogaria Pacheco · Protetores solares",
-    "Drogaria São Paulo · Protetores solares",
-    "Tamoio · Protetores solares"
-   ],
-   "n_listas": 4,
-   "preco_min": 57.31,
-   "preco_max": 72.99,
-   "url": "https://www.drogariastamoio.com.br/nivea-sun-ph-fps50-200mlps-fp60-100ml/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
-    "redes": [
-     "Droga Raia",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
-     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
-    ],
-    "nomes": [
-     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
-     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
-    ],
-    "n_semana": 4,
-    "farmacias_semana": [
-     "Droga Raia (@raiaoficial)",
-     "Farmácia Preço Popular (CLAMED)",
-     "Preço Popular (@precopopular)",
-     "São João (@farmaciassaojoao)"
-    ]
-   },
    "pontos": 3.9,
    "pos": 13
   },
@@ -1201,16 +1226,16 @@
      "url": "https://www.precopopular.com.br/creme-hidratante-multirreparador-la-roche-posay-cicaplast-baume-b5--20ml/p"
     },
     {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 2,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.drogariaspacheco.com.br/multirreparador-creme-corpo-e-rosto-sem-perfume-la-roche-po-/p"
-    },
-    {
      "loja": "Farmácia Indiana",
      "melhor_posicao": 2,
      "categoria": "Dermocosméticos",
      "url": "https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p"
+    },
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 2,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.drogariaspacheco.com.br/multirreparador-creme-corpo-e-rosto-sem-perfume-la-roche-po-/p"
     },
     {
      "loja": "Drogaria São Paulo",
@@ -1301,6 +1326,59 @@
    },
    "pontos": 3.83,
    "pos": 15
+  },
+  {
+   "chave": "eucerin|oil control|protetor solar|fps60|50ml",
+   "nome": "EUCERIN Protetor Solar Facial Oil Control FPS60 50ml, Antioleosidade, Rosto, Proteção UVA, UVB e Luz Visível",
+   "marca": "Eucerin",
+   "linha": "oil control",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 2,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.amazon.com.br/dp/B079VW5KT6"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 12,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.farmaciaindiana.com.br/protetor-solar-corporal-oil-control-toque-seco-eucerin-fps60-50ml/p"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com a pele",
+    "Amazon · Dermocosméticos",
+    "Amazon · Protetores solares",
+    "Farmácia Indiana · Dermocosméticos"
+   ],
+   "n_listas": 5,
+   "preco_min": 79.9,
+   "preco_max": 85.49,
+   "url": "https://www.amazon.com.br/dp/B079VW5KT6",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "gellimpezaconcentradoeucerindermopureoilcontrol400g"
+    ],
+    "nomes": [
+     "Gel De Limpeza Concentrado Eucerin Dermopure Oil Control 400g"
+    ],
+    "n_semana": 2,
+    "farmacias_semana": [
+     "Droga Raia (@raiaoficial)",
+     "Farmácia Preço Popular (CLAMED)"
+    ]
+   },
+   "pontos": 3.67,
+   "pos": 16
   },
   {
    "chave": "huggies||fralda|xxxg|70un",
@@ -1402,7 +1480,248 @@
     ]
    },
    "pontos": 3.6,
-   "pos": 16
+   "pos": 17
+  },
+  {
+   "chave": "pampers|pants|fralda|xxg|74un",
+   "nome": "Fralda Pampers Pants Ajuste Total Tamanho XXG 74 Unidades",
+   "marca": "Pampers",
+   "linha": "pants",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 2,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
+    },
+    {
+     "loja": "Pague Menos",
+     "melhor_posicao": 3,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxg-74-unidades-pacote-economico/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 3,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 10,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/fralda-pants-ajuste-total-tamanho-xxg-74-unidades-pampers/p/MLB69621080"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Drogaria Pacheco · Fraldas descartáveis",
+    "Drogaria São Paulo · Fraldas descartáveis",
+    "Mercado Livre · Bebês",
+    "Pague Menos · Infantil (fraldas)"
+   ],
+   "n_listas": 4,
+   "preco_min": 123.0,
+   "preco_max": 154.99,
+   "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 3,
+    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
+    "redes": [
+     "Farmácia Preço Popular",
+     "Farmácia Safira",
+     "Preço Popular"
+    ],
+    "chaves": [
+     "fraldapampersconfortsecgsuper60unfortebag",
+     "fraldapampersconfortsecmsuper70unfortebag",
+     "fraldapampersconfortsecpsuper72unfortebag",
+     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxxgsuper44unfortebag",
+     "fraldapampersconfortsecfortebag72un",
+     "fraldapamperssupersequinhababysharkg60un",
+     "fraldapamperssupersequinhababysharkm68un",
+     "fraldapamperssupersequinhababysharkxg56un",
+     "fraldapamperssupersequinhababysharkxxg50un",
+     "fraldapampersconfortsecxxxg44un",
+     "fraldapamperspremiumcarern36un",
+     "fraldapamperssupersequinhag34un",
+     "fraldapamperssupersequinham40un",
+     "fraldapamperssupersequinhap42un"
+    ],
+    "nomes": [
+     "Fralda Pampers Confort Sec Fortebag 72un",
+     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
+     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
+     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
+     "Fralda Pampers Confort Sec XXXG 44un",
+     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 3.53,
+   "pos": 18
+  },
+  {
+   "chave": "nivea|sun|protetor solar|fps70|200ml|kit",
+   "nome": "Kit Protetor Solar FPS 70 Nivea Sun Protect & Hidrata 200ml + Protetor Solar Facial Toque Seco Antissinais…",
+   "marca": "Nivea",
+   "linha": "sun",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 2,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariaspacheco.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 5,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariasaopaulo.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p"
+    },
+    {
+     "loja": "Drogal",
+     "melhor_posicao": 6,
+     "categoria": "Cuidados com a pele",
+     "url": "https://www.drogal.com.br/kit-protetor-solar-corporal-e-facial-nivea-sun-protect-hidrata-fps70-200ml-protetor-solar-facial-nivea-sun-toque-seco-antissinais-fps70-40ml/p"
+    },
+    {
+     "loja": "Tamoio",
+     "melhor_posicao": 7,
+     "categoria": "Cuidados com a pele",
+     "url": "https://www.drogariastamoio.com.br/kit-nivea-sun-fps70-200ml-fps70-fac-40ml/p"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Drogal · Cuidados com a pele",
+    "Drogaria Pacheco · Protetores solares",
+    "Drogaria São Paulo · Protetores solares",
+    "Tamoio · Cuidados com a pele"
+   ],
+   "n_listas": 4,
+   "preco_min": 64.89,
+   "preco_max": 94.99,
+   "url": "https://www.drogariaspacheco.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
+    "redes": [
+     "Droga Raia",
+     "Farmácia Preço Popular",
+     "Nissei"
+    ],
+    "chaves": [
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
+     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
+     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
+    ],
+    "nomes": [
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
+    ],
+    "n_semana": 5,
+    "farmacias_semana": [
+     "Droga Raia (@raiaoficial)",
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
+     "Preço Popular (@precopopular)",
+     "São João (@farmaciassaojoao)"
+    ]
+   },
+   "pontos": 3.47,
+   "pos": 19
+  },
+  {
+   "chave": "dove|sabonete|sabonete|90g",
+   "nome": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
+   "marca": "Dove",
+   "linha": "sabonete",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 2,
+     "categoria": "Corpo e banho",
+     "url": "https://www.amazon.com.br/dp/B07LFFGZ93"
+    },
+    {
+     "loja": "Tamoio",
+     "melhor_posicao": 5,
+     "categoria": "Higiene",
+     "url": "https://www.drogariastamoio.com.br/sabonete-em-barra-dove-original-90g-6-unidades/p"
+    },
+    {
+     "loja": "Preço Popular",
+     "melhor_posicao": 7,
+     "categoria": "Higiene",
+     "url": "https://www.precopopular.com.br/sabonete-dove-original-com-6-unidades-de-90g/p"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Corpo e banho",
+    "Preço Popular · Higiene",
+    "Tamoio · Higiene"
+   ],
+   "n_listas": 4,
+   "preco_min": 26.47,
+   "preco_max": 29.9,
+   "url": "https://www.amazon.com.br/dp/B07LFFGZ93",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 3,
+    "selo": "3 farmácias em promoção em Foz",
+    "redes": [
+     "Farma D",
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "sabonetedovebarra90grervadocecamomila",
+     "sabonetedoveantistressaguamicelar90g",
+     "sabonetedovebarra90grcuidadoantibac",
+     "sabonetedovebarra90grpelesensivel",
+     "sabonetedovebarra6ervadoce90grespecial",
+     "sabonetedovebarra6karitebaunilha90grespecial",
+     "sabonetedovebarra6x90grcuidadoantibacespecial",
+     "sabonetedovebarra6x90grpelesensivelespecial",
+     "sabonetedovedeliciouscarekarite90g",
+     "sabonetedovegofreshrevigorante90g",
+     "sabonetedoveoriginal90g",
+     "sabonetedoveoriginal6un90g",
+     "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
+     "saboneteliquidodovehidratacaoserumpump547ml",
+     "saboneteliquidodoveoleobanhoglicerinado240ml"
+    ],
+    "nomes": [
+     "Sabonete Dove Anti Stress Água Micelar 90g",
+     "Sabonete Dove Barra 90gr Cuidado Antibac",
+     "Sabonete Dove Barra 90gr Erva-doce E Camomila",
+     "Sabonete Dove Barra 90gr Pele Sensivel",
+     "Sabonete Dove Barra Com 6 Erva-doce 90gr Especial",
+     "Sabonete Dove Barra Com 6 Karite E Baunilha 90gr Especial"
+    ],
+    "n_semana": 5,
+    "farmacias_semana": [
+     "Droga Raia (@raiaoficial)",
+     "Farma D (@farmadfoz)",
+     "Farmácia Preço Popular (CLAMED)",
+     "Masterfarma (@masterfarma_foz)",
+     "Nissei (@farmaciasnissei)"
+    ]
+   },
+   "pontos": 3.47,
+   "pos": 20
   },
   {
    "chave": "nivea|intimo|sabonete|250ml",
@@ -1412,7 +1731,7 @@
    "lojas": [
     {
      "loja": "Amazon",
-     "melhor_posicao": 1,
+     "melhor_posicao": 2,
      "categoria": "Higiene íntima",
      "url": "https://www.amazon.com.br/dp/B07F3DK2CK"
     },
@@ -1429,7 +1748,7 @@
      "url": "https://www.drogariaspacheco.com.br/sabonete-liquido-nivea-intimo-natural-suave-250ml/p"
     }
    ],
-   "melhor_posicao": 1,
+   "melhor_posicao": 2,
    "categorias": [
     "Amazon · Higiene íntima",
     "Amazon · Saúde e bem-estar (departamento)",
@@ -1454,9 +1773,18 @@
     "chaves": [
      "cremeniveafacial7em1100g",
      "desodoranteaerossolnivea48h150mlkit2un",
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
      "cremefacialnivea100g",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
      "desodoranteaerossolnivea150mlmasculinooufeminino",
+     "locaohidratanteniveabody400ml",
+     "aguamicelarnivea7em1efeitomatte200ml",
+     "cremehidratantenivealata29g",
+     "desodoranteaerossolniveamenblackwhiteinvisible48h200ml",
+     "hidratantelabialniveacerejashine4_8g",
      "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
+     "locaohidratanteniveabelezaradiante400ml",
      "protetorsolarniveaprotecthidrata200ml100mlfps50especial",
      "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml",
      "protetorsolarniveaprotecthidratafps50locao200ml",
@@ -1528,158 +1856,8 @@
      "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 3.5,
-   "pos": 17
-  },
-  {
-   "chave": "nivea|sun|protetor solar|fps70|200ml|kit",
-   "nome": "Kit Protetor Solar FPS 70 Nivea Sun Protect & Hidrata 200ml + Protetor Solar Facial Toque Seco Antissinais…",
-   "marca": "Nivea",
-   "linha": "sun",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 2,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariaspacheco.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 5,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariasaopaulo.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p"
-    },
-    {
-     "loja": "Drogal",
-     "melhor_posicao": 6,
-     "categoria": "Cuidados com a pele",
-     "url": "https://www.drogal.com.br/kit-protetor-solar-corporal-e-facial-nivea-sun-protect-hidrata-fps70-200ml-protetor-solar-facial-nivea-sun-toque-seco-antissinais-fps70-40ml/p"
-    },
-    {
-     "loja": "Tamoio",
-     "melhor_posicao": 7,
-     "categoria": "Cuidados com a pele",
-     "url": "https://www.drogariastamoio.com.br/kit-nivea-sun-fps70-200ml-fps70-fac-40ml/p"
-    }
-   ],
-   "melhor_posicao": 2,
-   "categorias": [
-    "Drogal · Cuidados com a pele",
-    "Drogaria Pacheco · Protetores solares",
-    "Drogaria São Paulo · Protetores solares",
-    "Tamoio · Cuidados com a pele"
-   ],
-   "n_listas": 4,
-   "preco_min": 58.99,
-   "preco_max": 94.99,
-   "url": "https://www.drogariaspacheco.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
-    "redes": [
-     "Droga Raia",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
-     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
-    ],
-    "nomes": [
-     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
-     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
-    ],
-    "n_semana": 4,
-    "farmacias_semana": [
-     "Droga Raia (@raiaoficial)",
-     "Farmácia Preço Popular (CLAMED)",
-     "Preço Popular (@precopopular)",
-     "São João (@farmaciassaojoao)"
-    ]
-   },
    "pontos": 3.47,
-   "pos": 18
-  },
-  {
-   "chave": "dove|sabonete|sabonete|90g",
-   "nome": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
-   "marca": "Dove",
-   "linha": "sabonete",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 2,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B07LFFGZ93"
-    },
-    {
-     "loja": "Tamoio",
-     "melhor_posicao": 5,
-     "categoria": "Higiene",
-     "url": "https://www.drogariastamoio.com.br/sabonete-em-barra-dove-original-90g-6-unidades/p"
-    },
-    {
-     "loja": "Preço Popular",
-     "melhor_posicao": 7,
-     "categoria": "Higiene",
-     "url": "https://www.precopopular.com.br/sabonete-dove-original-com-6-unidades-de-90g/p"
-    }
-   ],
-   "melhor_posicao": 2,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Corpo e banho",
-    "Preço Popular · Higiene",
-    "Tamoio · Higiene"
-   ],
-   "n_listas": 4,
-   "preco_min": 23.87,
-   "preco_max": 29.9,
-   "url": "https://www.amazon.com.br/dp/B07LFFGZ93",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 3,
-    "selo": "3 farmácias em promoção em Foz",
-    "redes": [
-     "Farma D",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "sabonetedovebarra90grervadocecamomila",
-     "sabonetedoveantistressaguamicelar90g",
-     "sabonetedovebarra90grcuidadoantibac",
-     "sabonetedovebarra90grpelesensivel",
-     "sabonetedovebarra6ervadoce90grespecial",
-     "sabonetedovebarra6karitebaunilha90grespecial",
-     "sabonetedovebarra6x90grcuidadoantibacespecial",
-     "sabonetedovebarra6x90grpelesensivelespecial",
-     "sabonetedovedeliciouscarekarite90g",
-     "sabonetedovegofreshrevigorante90g",
-     "sabonetedoveoriginal90g",
-     "sabonetedoveoriginal6un90g",
-     "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
-     "sabonetedovehidratanteserumpump547ml",
-     "saboneteliquidodoveoleobanhoglicerinado240ml"
-    ],
-    "nomes": [
-     "Sabonete Dove Anti Stress Água Micelar 90g",
-     "Sabonete Dove Barra 90gr Cuidado Antibac",
-     "Sabonete Dove Barra 90gr Erva-doce E Camomila",
-     "Sabonete Dove Barra 90gr Pele Sensivel",
-     "Sabonete Dove Barra Com 6 Erva-doce 90gr Especial",
-     "Sabonete Dove Barra Com 6 Karite E Baunilha 90gr Especial"
-    ],
-    "n_semana": 5,
-    "farmacias_semana": [
-     "Droga Raia (@raiaoficial)",
-     "Farma D (@farmadfoz)",
-     "Farmácia Preço Popular (CLAMED)",
-     "Masterfarma (@masterfarma_foz)",
-     "Nissei (@farmaciasnissei)"
-    ]
-   },
-   "pontos": 3.33,
-   "pos": 19
+   "pos": 21
   },
   {
    "chave": "clear|men|shampoo|400ml",
@@ -1701,7 +1879,7 @@
     },
     {
      "loja": "Amazon",
-     "melhor_posicao": 11,
+     "melhor_posicao": 10,
      "categoria": "Cuidados com o cabelo",
      "url": "https://www.amazon.com.br/dp/B07LFGWRC7"
     },
@@ -1742,8 +1920,8 @@
     "n_semana": 0,
     "farmacias_semana": []
    },
-   "pontos": 3.27,
-   "pos": 20
+   "pontos": 3.47,
+   "pos": 22
   },
   {
    "chave": "pampers|pants|fralda|g|90un",
@@ -1770,21 +1948,21 @@
      "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-g-90-unidades/p"
     },
     {
-     "loja": "Amazon",
+     "loja": "Mercado Livre",
      "melhor_posicao": 20,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.amazon.com.br/dp/B0GW48ZKYM"
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/fralda-pants-ajuste-total-tamanho-g-90-unidades-pampers/p/MLB69621594"
     }
    ],
    "melhor_posicao": 1,
    "categorias": [
-    "Amazon · Fraldas descartáveis",
     "Drogaria Pacheco · Fraldas descartáveis",
     "Drogaria São Paulo · Fraldas descartáveis",
+    "Mercado Livre · Bebês",
     "Pague Menos · Infantil (fraldas)"
    ],
    "n_listas": 4,
-   "preco_min": 145.99,
+   "preco_min": 135.9,
    "preco_max": 154.99,
    "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-g-90-unidades/p",
    "promo_foz": {
@@ -1826,124 +2004,150 @@
     "farmacias_semana": []
    },
    "pontos": 3.2,
-   "pos": 21
+   "pos": 23
   },
   {
-   "chave": "eucerin|oil control|protetor solar|fps60|50ml",
-   "nome": "EUCERIN Protetor Solar Facial Oil Control FPS60 50ml, Antioleosidade, Rosto, Proteção UVA, UVB e Luz Visível",
-   "marca": "Eucerin",
-   "linha": "oil control",
+   "chave": "neutrogena|sun fresh|protetor solar|fps70|40g",
+   "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não…",
+   "marca": "Neutrogena",
+   "linha": "sun fresh",
    "lojas": [
     {
      "loja": "Amazon",
-     "melhor_posicao": 4,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.amazon.com.br/dp/B079VW5KT6"
+     "melhor_posicao": 2,
+     "categoria": "Protetores solares",
+     "url": "https://www.amazon.com.br/dp/B08NVMP2YZ"
     },
     {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 12,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.farmaciaindiana.com.br/protetor-solar-corporal-oil-control-toque-seco-eucerin-fps60-50ml/p"
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 14,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-neutrogena-sun-fresh-derm-care-fps70-40g/p"
     }
    ],
-   "melhor_posicao": 4,
+   "melhor_posicao": 2,
    "categorias": [
     "Amazon · Beleza (departamento)",
     "Amazon · Cuidados com a pele",
-    "Amazon · Dermocosméticos",
     "Amazon · Protetores solares",
-    "Farmácia Indiana · Dermocosméticos"
+    "Drogaria São Paulo · Protetores solares"
    ],
-   "n_listas": 5,
-   "preco_min": 56.59,
-   "preco_max": 85.49,
-   "url": "https://www.amazon.com.br/dp/B079VW5KT6",
+   "n_listas": 4,
+   "preco_min": 45.79,
+   "preco_max": 83.99,
+   "url": "https://www.amazon.com.br/dp/B08NVMP2YZ",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
+    "n_farmacias": 14,
+    "selo": "14 farmácias em promoção em Foz",
     "redes": [
-     "Farmácia Preço Popular"
+     "Farmácia Bem Estar",
+     "Farmácia Preço Popular",
+     "Nissei"
     ],
     "chaves": [
-     "gellimpezaconcentradoeucerindermopureoilcontrol400g"
+     "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
+     "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
+     "protetorsolarneutrogenasunfreshfps90200ml",
+     "neutrogenasunfreshprotetorsolar200mlfps7040gfps70facialespecial",
+     "protetorsolarneutrogenasunfreshfps50200ml",
+     "protetorsolarneutrogenasunfreshfps70200ml",
+     "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
     ],
     "nomes": [
-     "Gel De Limpeza Concentrado Eucerin Dermopure Oil Control 400g"
+     "Neutrogena Sun Fresh Protetor Solar 200ml Fps70 + 40g Fps70 Facial  Especial",
+     "Protetor Solar Neutrogena Sun Fresh Fps50 200ml",
+     "Protetor Solar Neutrogena Sun Fresh Fps70 200ml",
+     "Protetor facial Neutrogena Sun Fresh Derm Care sem cor FPS70 40g",
+     "Protetor facial Neutrogena Sun Fresh Hydro Boost sem cor FPS50 40ml",
+     "Protetor solar Neutrogena Sun Fresh Derm Care FPS70 com cor 40g"
     ],
     "n_semana": 2,
     "farmacias_semana": [
-     "Droga Raia (@raiaoficial)",
-     "Farmácia Preço Popular (CLAMED)"
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 3.13,
-   "pos": 22
+   "pontos": 3.0,
+   "pos": 24
   },
   {
-   "chave": "dove|serum corporal|serum|380ml",
-   "nome": "Sérum Corporal Dove com Niacinamida Uniformizador 380ml",
-   "marca": "Dove",
-   "linha": "serum corporal",
+   "chave": "la roche-posay|cicaplast|pomada",
+   "nome": "La Roche-Posay Cicaplast Baume B5+ Cuidado Multirreparador Calmante",
+   "marca": "La Roche-Posay",
+   "linha": "cicaplast",
    "lojas": [
     {
-     "loja": "Pague Menos",
-     "melhor_posicao": 4,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.paguemenos.com.br/serum-hidratante-corporal-dove-niacinamida-mais-uniformizador-380ml/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 10,
-     "categoria": "Beleza",
-     "url": "https://www.farmaciaindiana.com.br/serum-hidratante-corporal-dove-glicolico-reparador-de-textura-380ml/p"
-    },
-    {
      "loja": "Amazon",
-     "melhor_posicao": 12,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B0GY9B1RQL"
-    },
-    {
-     "loja": "Preço Popular",
-     "melhor_posicao": 13,
-     "categoria": "Beleza e proteção",
-     "url": "https://www.precopopular.com.br/serum-corporal-dove-niacinamida---uniformizador-380ml/p"
+     "melhor_posicao": 1,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.amazon.com.br/dp/B072MK7BN2"
     }
    ],
-   "melhor_posicao": 4,
+   "melhor_posicao": 1,
    "categorias": [
-    "Amazon · Corpo e banho",
+    "Amazon · Beleza (departamento)",
     "Amazon · Cuidados com a pele",
-    "Farmácia Indiana · Beleza",
-    "Pague Menos · Dermocosméticos",
-    "Preço Popular · Beleza e proteção"
+    "Amazon · Dermocosméticos"
    ],
-   "n_listas": 5,
-   "preco_min": 40.09,
-   "preco_max": 55.9,
-   "url": "https://www.paguemenos.com.br/serum-hidratante-corporal-dove-niacinamida-mais-uniformizador-380ml/p",
+   "n_listas": 3,
+   "preco_min": 79.89,
+   "preco_max": 79.89,
+   "url": "https://www.amazon.com.br/dp/B072MK7BN2",
    "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
-    "redes": [
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "serumcorporaldoveniacinamidauniformizador380ml"
-    ],
-    "nomes": [
-     "Sérum Corporal Dove Niacinamida + Uniformizador 380ml"
-    ],
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "promovido em Foz nos últimos 7 dias (1 farmácia), hoje não",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
     "n_semana": 1,
     "farmacias_semana": [
-     "Farmácia Preço Popular (CLAMED)"
+     "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 3.07,
-   "pos": 23
+   "pontos": 2.9,
+   "pos": 25
+  },
+  {
+   "chave": "cerave||hidratante",
+   "nome": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
+   "marca": "CeraVe",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 3,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.amazon.com.br/dp/B07RK4HST7"
+    }
+   ],
+   "melhor_posicao": 3,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Corpo e banho",
+    "Amazon · Cuidados com a pele",
+    "Amazon · Dermocosméticos"
+   ],
+   "n_listas": 4,
+   "preco_min": 94.95,
+   "preco_max": 94.95,
+   "url": "https://www.amazon.com.br/dp/B07RK4HST7",
+   "promo_foz": {
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "promovido em Foz nos últimos 7 dias (2 farmácias), hoje não",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
+    "n_semana": 2,
+    "farmacias_semana": [
+     "Panvel (@panvelfarmacias)",
+     "São João (@farmaciassaojoao)"
+    ]
+   },
+   "pontos": 2.9,
+   "pos": 26
   },
   {
    "chave": "neutrogena|hydro boost|hidratante|50g",
@@ -1984,6 +2188,8 @@
      "Nissei"
     ],
     "chaves": [
+     "serumfacialneutrogenahydroboost30ml",
+     "gellimpezaneutrogenahydroboost300ml",
      "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
      "hidratantefacialneutrogenahydroboostwatergel50g",
      "hidratantefacialneutrogenahydroboostwatergel50grefil",
@@ -1992,6 +2198,7 @@
     ],
     "nomes": [
      "Gel Hidratante De Limpeza Neutrogena Hydro Boost 300ml",
+     "Gel de limpeza Neutrogena Hydro Boost 300ml",
      "Hidratante Facial Neutrogena Hydro Boost Water Gel 50g",
      "Hidratante Facial Neutrogena Hydro Boost Water Gel 50g Refil",
      "Protetor facial Neutrogena Sun Fresh Hydro Boost sem cor FPS50 40ml",
@@ -2004,111 +2211,8 @@
      "Preço Popular (@precopopular)"
     ]
    },
-   "pontos": 2.93,
-   "pos": 24
-  },
-  {
-   "chave": "neutrogena|sun fresh|protetor solar|fps70|40g",
-   "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não…",
-   "marca": "Neutrogena",
-   "linha": "sun fresh",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 3,
-     "categoria": "Protetores solares",
-     "url": "https://www.amazon.com.br/dp/B08NVMP2YZ"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 14,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-neutrogena-sun-fresh-derm-care-fps70-40g/p"
-    }
-   ],
-   "melhor_posicao": 3,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com a pele",
-    "Amazon · Protetores solares",
-    "Drogaria São Paulo · Protetores solares"
-   ],
-   "n_listas": 4,
-   "preco_min": 45.79,
-   "preco_max": 56.89,
-   "url": "https://www.amazon.com.br/dp/B08NVMP2YZ",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 14,
-    "selo": "14 farmácias em promoção em Foz",
-    "redes": [
-     "Farmácia Bem Estar",
-     "Farmácia Preço Popular",
-     "Nissei"
-    ],
-    "chaves": [
-     "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
-     "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
-     "protetorsolarneutrogenasunfreshfps90200ml",
-     "neutrogenasunfreshprotetorsolar200mlfps7040gfps70facialespecial",
-     "protetorsolarneutrogenasunfreshfps50200ml",
-     "protetorsolarneutrogenasunfreshfps70200ml",
-     "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
-    ],
-    "nomes": [
-     "Neutrogena Sun Fresh Protetor Solar 200ml Fps70 + 40g Fps70 Facial  Especial",
-     "Protetor Solar Neutrogena Sun Fresh Fps50 200ml",
-     "Protetor Solar Neutrogena Sun Fresh Fps70 200ml",
-     "Protetor facial Neutrogena Sun Fresh Derm Care sem cor FPS70 40g",
-     "Protetor facial Neutrogena Sun Fresh Hydro Boost sem cor FPS50 40ml",
-     "Protetor solar Neutrogena Sun Fresh Derm Care FPS70 com cor 40g"
-    ],
-    "n_semana": 2,
-    "farmacias_semana": [
-     "Farmácia Preço Popular (CLAMED)",
-     "Nissei (@farmaciasnissei)"
-    ]
-   },
    "pontos": 2.9,
-   "pos": 25
-  },
-  {
-   "chave": "la roche-posay|cicaplast|pomada",
-   "nome": "La Roche-Posay Cicaplast Baume B5+ Cuidado Multirreparador Calmante",
-   "marca": "La Roche-Posay",
-   "linha": "cicaplast",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 1,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.amazon.com.br/dp/B072MK7BN2"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com a pele",
-    "Amazon · Dermocosméticos"
-   ],
-   "n_listas": 3,
-   "preco_min": 79.89,
-   "preco_max": 79.89,
-   "url": "https://www.amazon.com.br/dp/B072MK7BN2",
-   "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "promovido em Foz nos últimos 7 dias (1 farmácia), hoje não",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 1,
-    "farmacias_semana": [
-     "Nissei (@farmaciasnissei)"
-    ]
-   },
-   "pontos": 2.87,
-   "pos": 26
+   "pos": 27
   },
   {
    "chave": "dove||shampoo|600ml",
@@ -2136,7 +2240,7 @@
     },
     {
      "loja": "Amazon",
-     "melhor_posicao": 17,
+     "melhor_posicao": 18,
      "categoria": "Cuidados com o cabelo",
      "url": "https://www.amazon.com.br/dp/B0FQQMJNYM"
     }
@@ -2181,7 +2285,7 @@
      "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
      "serumcorporaldoveniacinamidauniformizador380ml",
      "desodorantecremeserumdove50g",
-     "sabonetedovehidratanteserumpump547ml",
+     "saboneteliquidodovehidratacaoserumpump547ml",
      "dovebondrepairpeptideo",
      "dovereconstrucaoaminoacido",
      "saboneteliquidodoveoleobanhoglicerinado240ml"
@@ -2201,187 +2305,51 @@
      "São João (@farmaciassaojoao)"
     ]
    },
-   "pontos": 2.87,
-   "pos": 27
-  },
-  {
-   "chave": "pampers|pants|fralda|xxg|74un",
-   "nome": "Fralda Pampers Pants Ajuste Total Tamanho XXG 74 Unidades",
-   "marca": "Pampers",
-   "linha": "pants",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 2,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
-    },
-    {
-     "loja": "Pague Menos",
-     "melhor_posicao": 3,
-     "categoria": "Infantil (fraldas)",
-     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxg-74-unidades-pacote-economico/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 3,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
-    }
-   ],
-   "melhor_posicao": 2,
-   "categorias": [
-    "Drogaria Pacheco · Fraldas descartáveis",
-    "Drogaria São Paulo · Fraldas descartáveis",
-    "Pague Menos · Infantil (fraldas)"
-   ],
-   "n_listas": 3,
-   "preco_min": 145.99,
-   "preco_max": 149.99,
-   "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 3,
-    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
-    "redes": [
-     "Farmácia Preço Popular",
-     "Farmácia Safira",
-     "Preço Popular"
-    ],
-    "chaves": [
-     "fraldapampersconfortsecgsuper60unfortebag",
-     "fraldapampersconfortsecmsuper70unfortebag",
-     "fraldapampersconfortsecpsuper72unfortebag",
-     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxxgsuper44unfortebag",
-     "fraldapampersconfortsecfortebag72un",
-     "fraldapamperssupersequinhababysharkg60un",
-     "fraldapamperssupersequinhababysharkm68un",
-     "fraldapamperssupersequinhababysharkxg56un",
-     "fraldapamperssupersequinhababysharkxxg50un",
-     "fraldapampersconfortsecxxxg44un",
-     "fraldapamperspremiumcarern36un",
-     "fraldapamperssupersequinhag34un",
-     "fraldapamperssupersequinham40un",
-     "fraldapamperssupersequinhap42un"
-    ],
-    "nomes": [
-     "Fralda Pampers Confort Sec Fortebag 72un",
-     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
-     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
-     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
-     "Fralda Pampers Confort Sec XXXG 44un",
-     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
-    ],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
    "pontos": 2.83,
    "pos": 28
   },
   {
-   "chave": "neutrogena|hidrata&repara|hidratante|400ml",
-   "nome": "Hidratante Corporal Neutrogena Body Care Intensive Hidrata&Repara 400ml",
-   "marca": "Neutrogena",
-   "linha": "hidrata&repara",
+   "chave": "johnson's|baby|shampoo|400ml",
+   "nome": "Shampoo Infantil Johnson's Baby Regular 400ml",
+   "marca": "Johnson's",
+   "linha": "baby",
    "lojas": [
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 5,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.drogariasaopaulo.com.br/hidratante-corporal-neutrogena-body-care-intensive-hidrata-repara-400ml/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 6,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B08YZGMQ3S"
-    },
     {
      "loja": "Drogaria Pacheco",
-     "melhor_posicao": 9,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.drogariaspacheco.com.br/hidratante-corporal-neutrogena-body-care-intensive-hidrata-repara-400ml/p"
-    }
-   ],
-   "melhor_posicao": 5,
-   "categorias": [
-    "Amazon · Corpo e banho",
-    "Amazon · Cuidados com a pele",
-    "Drogaria Pacheco · Dermocosméticos",
-    "Drogaria São Paulo · Dermocosméticos"
-   ],
-   "n_listas": 4,
-   "preco_min": 29.11,
-   "preco_max": 29.11,
-   "url": "https://www.drogariasaopaulo.com.br/hidratante-corporal-neutrogena-body-care-intensive-hidrata-repara-400ml/p",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 14,
-    "selo": "marca em promoção em 14 farmácias de Foz (outro item)",
-    "redes": [
-     "Farmácia Bem Estar",
-     "Farmácia Preço Popular",
-     "Nissei"
-    ],
-    "chaves": [
-     "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
-     "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
-     "protetorsolarneutrogenasunfreshfps90200ml",
-     "hidratantefacialneutrogenahydroboostwatergel50g",
-     "neutrogenasunfreshprotetorsolar200mlfps7040gfps70facialespecial",
-     "protetorsolarneutrogenasunfreshfps50200ml",
-     "protetorsolarneutrogenasunfreshfps70200ml",
-     "hidratantefacialneutrogenafacecareintensiveantissinaisreparador100g",
-     "hidratantefacialneutrogenafacecareantissinaisdiafps22100g",
-     "hidratantemattefacialneutrogenafacecareintensive3em1100g",
-     "hidratantecorporalneutrogenabodycareintensivehidratasuaviza400ml",
-     "hidratantecorporalneutrogenabodycareintensivehidratarevitaliza400ml",
-     "hidratantefacialneutrogenahydroboostwatergel50grefil",
-     "hidratantecorporalneutrogenabodycareintensivehidratarepara400ml",
-     "gelhidratantelimpezaneutrogenahydroboost300ml",
-     "serumantimarcasneutrogenahydroboost30ml",
-     "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
-    ],
-    "nomes": [
-     "Gel Hidratante De Limpeza Neutrogena Hydro Boost 300ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Repara  400ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Revitaliza  400ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Suaviza  400ml",
-     "Hidratante Facial Neutrogena Face Care Antissinais Dia Fps22 - 100g",
-     "Hidratante Facial Neutrogena Face Care Intensive Antissinais Reparador -  100g"
-    ],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 2.83,
-   "pos": 29
-  },
-  {
-   "chave": "cetaphil||hidratante",
-   "nome": "Cetaphil Loção Hidratante",
-   "marca": "Cetaphil",
-   "linha": "",
-   "lojas": [
+     "melhor_posicao": 1,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 1,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.drogariasaopaulo.com.br/shampoo-johnsons-baby-400ml/p"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 14,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/shampoo-para-bebe-johnsons-baby-de-glicerina-400ml/p/MLB19160770"
+    },
     {
      "loja": "Amazon",
-     "melhor_posicao": 2,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.amazon.com.br/dp/B079VPMXHF"
+     "melhor_posicao": 25,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.amazon.com.br/dp/B0DVTBWQ8Q"
     }
    ],
-   "melhor_posicao": 2,
+   "melhor_posicao": 1,
    "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Corpo e banho",
-    "Amazon · Cuidados com a pele",
-    "Amazon · Dermocosméticos"
+    "Amazon · Cuidados com o cabelo",
+    "Drogaria Pacheco · Cuidados com o cabelo",
+    "Drogaria São Paulo · Cuidados com o cabelo",
+    "Mercado Livre · Bebês"
    ],
    "n_listas": 4,
-   "preco_min": 89.9,
-   "preco_max": 89.9,
-   "url": "https://www.amazon.com.br/dp/B079VPMXHF",
+   "preco_min": 19.18,
+   "preco_max": 22.49,
+   "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p",
    "promo_foz": {
     "tipo": "linha",
     "n_farmacias": 2,
@@ -2390,20 +2358,31 @@
      "Farmácia Preço Popular"
     ],
     "chaves": [
-     "hidratantecetaphilhealtradiance50grcremenoturnoantimanchas"
+     "shampoojohnsonsbabycabelosclaros400ml",
+     "shampoojohnsonsbabyregular400ml",
+     "sabonetejohnsonbabyliquido400mlglicerinalavanda",
+     "sabonetejohnsonbabyliquido400mlhorasono",
+     "saboneteliquidojohnsonsbabyglicerinafrutasvermelhas400ml",
+     "saboneteliquidojohnsonsbabybaunilhaglicerina400ml",
+     "saboneteliquidojohnsonsbabycamomila400ml",
+     "saboneteliquidojohnsonsbabycabecaaospes400ml"
     ],
     "nomes": [
-     "Hidratante Cetaphil Healt Radiance 50gr Creme Noturno Antimanchas"
+     "Sabonete Johnson Baby Liquido 400ml Com Glicerina Lavanda",
+     "Sabonete Johnson Baby Liquido 400ml Hora Do Sono",
+     "Sabonete Liquido Johnson's Baby Com Glicerina Frutas Vermelhas 400ml",
+     "Sabonete Liquido Johnson´s Baby Baunilha Com Glicerina 400ml",
+     "Sabonete Líquido Johnson's Baby Camomila 400ml",
+     "Sabonete Líquido Johnsons Baby Cabeça Aos Pés 400ml"
     ],
-    "n_semana": 3,
+    "n_semana": 2,
     "farmacias_semana": [
      "Coperfarma",
-     "Farmácia Preço Popular (CLAMED)",
-     "São João (@farmaciassaojoao)"
+     "Farmácia Preço Popular (CLAMED)"
     ]
    },
-   "pontos": 2.8,
-   "pos": 30
+   "pontos": 2.77,
+   "pos": 29
   },
   {
    "chave": "pantene||shampoo|510ml",
@@ -2461,7 +2440,7 @@
     ]
    },
    "pontos": 2.7,
-   "pos": 31
+   "pos": 30
   },
   {
    "chave": "carmed||hidratante labial|10g|kit",
@@ -2517,22 +2496,22 @@
     ]
    },
    "pontos": 2.6,
-   "pos": 32
+   "pos": 31
   },
   {
-   "chave": "cerave||hidratante",
-   "nome": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
-   "marca": "CeraVe",
+   "chave": "cetaphil||hidratante",
+   "nome": "Cetaphil Creme Hidratante",
+   "marca": "Cetaphil",
    "linha": "",
    "lojas": [
     {
      "loja": "Amazon",
-     "melhor_posicao": 3,
+     "melhor_posicao": 4,
      "categoria": "Dermocosméticos",
-     "url": "https://www.amazon.com.br/dp/B07RK4HST7"
+     "url": "https://www.amazon.com.br/dp/B079VXJK79"
     }
    ],
-   "melhor_posicao": 3,
+   "melhor_posicao": 4,
    "categorias": [
     "Amazon · Beleza (departamento)",
     "Amazon · Corpo e banho",
@@ -2540,21 +2519,109 @@
     "Amazon · Dermocosméticos"
    ],
    "n_listas": 4,
-   "preco_min": 94.95,
-   "preco_max": 94.95,
-   "url": "https://www.amazon.com.br/dp/B07RK4HST7",
+   "preco_min": 78.88,
+   "preco_max": 89.9,
+   "url": "https://www.amazon.com.br/dp/B079VXJK79",
    "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "promovido em Foz nos últimos 7 dias (2 farmácias), hoje não",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 2,
+    "tipo": "linha",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "hidratantecetaphilhealtradiance50grcremenoturnoantimanchas"
+    ],
+    "nomes": [
+     "Hidratante Cetaphil Healt Radiance 50gr Creme Noturno Antimanchas"
+    ],
+    "n_semana": 3,
     "farmacias_semana": [
-     "Panvel (@panvelfarmacias)",
+     "Coperfarma",
+     "Farmácia Preço Popular (CLAMED)",
      "São João (@farmaciassaojoao)"
     ]
+   },
+   "pontos": 2.6,
+   "pos": 32
+  },
+  {
+   "chave": "neutrogena|hidrata&repara|hidratante|400ml",
+   "nome": "Hidratante Corporal Neutrogena Body Care Intensive Hidrata&Repara 400ml",
+   "marca": "Neutrogena",
+   "linha": "hidrata&repara",
+   "lojas": [
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 5,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.drogariasaopaulo.com.br/hidratante-corporal-neutrogena-body-care-intensive-hidrata-repara-400ml/p"
+    },
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 9,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.drogariaspacheco.com.br/hidratante-corporal-neutrogena-body-care-intensive-hidrata-repara-400ml/p"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 12,
+     "categoria": "Corpo e banho",
+     "url": "https://www.amazon.com.br/dp/B08YZGMQ3S"
+    }
+   ],
+   "melhor_posicao": 5,
+   "categorias": [
+    "Amazon · Corpo e banho",
+    "Amazon · Cuidados com a pele",
+    "Drogaria Pacheco · Dermocosméticos",
+    "Drogaria São Paulo · Dermocosméticos"
+   ],
+   "n_listas": 4,
+   "preco_min": 29.11,
+   "preco_max": 29.11,
+   "url": "https://www.drogariasaopaulo.com.br/hidratante-corporal-neutrogena-body-care-intensive-hidrata-repara-400ml/p",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 14,
+    "selo": "marca em promoção em 14 farmácias de Foz (outro item)",
+    "redes": [
+     "Farmácia Bem Estar",
+     "Farmácia Preço Popular",
+     "Nissei"
+    ],
+    "chaves": [
+     "cremefacialantissinaisneutrogenafacecareintensivefps22100g",
+     "serumfacialneutrogenahydroboost30ml",
+     "gellimpezaneutrogenahydroboost300ml",
+     "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
+     "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
+     "protetorsolarneutrogenasunfreshfps90200ml",
+     "hidratantefacialneutrogenahydroboostwatergel50g",
+     "neutrogenasunfreshprotetorsolar200mlfps7040gfps70facialespecial",
+     "protetorsolarneutrogenasunfreshfps50200ml",
+     "protetorsolarneutrogenasunfreshfps70200ml",
+     "hidratantefacialneutrogenafacecareintensiveantissinaisreparador100g",
+     "hidratantefacialneutrogenafacecareantissinaisdiafps22100g",
+     "hidratantemattefacialneutrogenafacecareintensive3em1100g",
+     "hidratantecorporalneutrogenabodycareintensivehidratasuaviza400ml",
+     "hidratantecorporalneutrogenabodycareintensivehidratarevitaliza400ml",
+     "hidratantefacialneutrogenahydroboostwatergel50grefil",
+     "hidratantecorporalneutrogenabodycareintensivehidratarepara400ml",
+     "gelhidratantelimpezaneutrogenahydroboost300ml",
+     "serumantimarcasneutrogenahydroboost30ml",
+     "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
+    ],
+    "nomes": [
+     "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+     "Gel Hidratante De Limpeza Neutrogena Hydro Boost 300ml",
+     "Gel de limpeza Neutrogena Hydro Boost 300ml",
+     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Repara  400ml",
+     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Revitaliza  400ml",
+     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Suaviza  400ml"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
    },
    "pontos": 2.57,
    "pos": 33
@@ -2617,6 +2684,69 @@
    "pos": 34
   },
   {
+   "chave": "dove|serum corporal|serum|380ml",
+   "nome": "Sérum Corporal Dove com Niacinamida Uniformizador 380ml",
+   "marca": "Dove",
+   "linha": "serum corporal",
+   "lojas": [
+    {
+     "loja": "Pague Menos",
+     "melhor_posicao": 4,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.paguemenos.com.br/serum-hidratante-corporal-dove-niacinamida-mais-uniformizador-380ml/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 10,
+     "categoria": "Beleza",
+     "url": "https://www.farmaciaindiana.com.br/serum-hidratante-corporal-dove-glicolico-reparador-de-textura-380ml/p"
+    },
+    {
+     "loja": "Preço Popular",
+     "melhor_posicao": 13,
+     "categoria": "Beleza e proteção",
+     "url": "https://www.precopopular.com.br/serum-corporal-dove-niacinamida---uniformizador-380ml/p"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 22,
+     "categoria": "Corpo e banho",
+     "url": "https://www.amazon.com.br/dp/B0GY9B1RQL"
+    }
+   ],
+   "melhor_posicao": 4,
+   "categorias": [
+    "Amazon · Corpo e banho",
+    "Farmácia Indiana · Beleza",
+    "Pague Menos · Dermocosméticos",
+    "Preço Popular · Beleza e proteção"
+   ],
+   "n_listas": 4,
+   "preco_min": 40.09,
+   "preco_max": 55.9,
+   "url": "https://www.paguemenos.com.br/serum-hidratante-corporal-dove-niacinamida-mais-uniformizador-380ml/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "serumcorporaldoveniacinamidauniformizador380ml"
+    ],
+    "nomes": [
+     "Sérum Corporal Dove Niacinamida + Uniformizador 380ml"
+    ],
+    "n_semana": 1,
+    "farmacias_semana": [
+     "Farmácia Preço Popular (CLAMED)"
+    ]
+   },
+   "pontos": 2.5,
+   "pos": 35
+  },
+  {
    "chave": "avene|cicalfate|hidratante|20ml",
    "nome": "Creme Reparador Facial Avène Cicalfate+ 20ml",
    "marca": "Avène",
@@ -2676,239 +2806,92 @@
     ]
    },
    "pontos": 2.47,
-   "pos": 35
-  },
-  {
-   "chave": "lola cosmetics||leave-in|50ml",
-   "nome": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
-   "marca": "Lola Cosmetics",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 4,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.amazon.com.br/dp/B07QC7HJJF"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 9,
-     "categoria": "Beleza",
-     "url": "https://www.farmaciaindiana.com.br/oleo-capilar-lola-morte-subita-reparacao-total-50ml/p"
-    }
-   ],
-   "melhor_posicao": 4,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com o cabelo",
-    "Farmácia Indiana · Beleza"
-   ],
-   "n_listas": 3,
-   "preco_min": 21.85,
-   "preco_max": 39.9,
-   "url": "https://www.amazon.com.br/dp/B07QC7HJJF",
-   "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "ninguém promove em Foz — oportunidade",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 2.43,
    "pos": 36
   },
   {
-   "chave": "nivea|sun|protetor solar|fps50|200ml",
-   "nome": "Protetor Solar Corporal Nivea Sun Protect & Toque Seco FPS50 Spray 200ml",
-   "marca": "Nivea",
-   "linha": "sun",
+   "chave": "huggies|lencos|lenco umedecido",
+   "nome": "Lenços Umedecidos Huggies Rosto E Corpo 4 pcts - 192 Un",
+   "marca": "Huggies",
+   "linha": "lencos",
    "lojas": [
     {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 6,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-corporal-nivea-aerosol-fps50-200g/p"
-    },
-    {
-     "loja": "Preço Popular",
-     "melhor_posicao": 7,
-     "categoria": "Beleza e proteção",
-     "url": "https://www.precopopular.com.br/protetor-solar-nivea-protect-e-hidrata-fps50-200ml---sensitive-sun-kids--fps60-100ml/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 10,
-     "categoria": "Protetores solares",
-     "url": "https://www.amazon.com.br/dp/B08C7XYTHP"
-    }
-   ],
-   "melhor_posicao": 6,
-   "categorias": [
-    "Amazon · Protetores solares",
-    "Drogaria São Paulo · Protetores solares",
-    "Preço Popular · Beleza e proteção"
-   ],
-   "n_listas": 3,
-   "preco_min": 44.9,
-   "preco_max": 94.99,
-   "url": "https://www.drogariasaopaulo.com.br/protetor-solar-corporal-nivea-aerosol-fps50-200g/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
-    "redes": [
-     "Droga Raia",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
-     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
-    ],
-    "nomes": [
-     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
-     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
-    ],
-    "n_semana": 4,
-    "farmacias_semana": [
-     "Droga Raia (@raiaoficial)",
-     "Farmácia Preço Popular (CLAMED)",
-     "Preço Popular (@precopopular)",
-     "São João (@farmaciassaojoao)"
-    ]
-   },
-   "pontos": 2.33,
-   "pos": 37
-  },
-  {
-   "chave": "johnson's|baby|shampoo|400ml",
-   "nome": "Shampoo Infantil Johnson's Baby Regular 400ml",
-   "marca": "Johnson's",
-   "linha": "baby",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 1,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 1,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.drogariasaopaulo.com.br/shampoo-johnsons-baby-400ml/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 23,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.amazon.com.br/dp/B0DVTBWQ8Q"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Cuidados com o cabelo",
-    "Drogaria Pacheco · Cuidados com o cabelo",
-    "Drogaria São Paulo · Cuidados com o cabelo"
-   ],
-   "n_listas": 3,
-   "preco_min": 19.18,
-   "preco_max": 22.49,
-   "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
-    "redes": [
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "shampoojohnsonsbabycabelosclaros400ml",
-     "shampoojohnsonsbabyregular400ml",
-     "sabonetejohnsonbabyliquido400mlglicerinalavanda",
-     "sabonetejohnsonbabyliquido400mlhorasono",
-     "saboneteliquidojohnsonsbabyglicerinafrutasvermelhas400ml",
-     "saboneteliquidojohnsonsbabybaunilhaglicerina400ml",
-     "saboneteliquidojohnsonsbabycamomila400ml",
-     "saboneteliquidojohnsonsbabycabecaaospes400ml"
-    ],
-    "nomes": [
-     "Sabonete Johnson Baby Liquido 400ml Com Glicerina Lavanda",
-     "Sabonete Johnson Baby Liquido 400ml Hora Do Sono",
-     "Sabonete Liquido Johnson's Baby Com Glicerina Frutas Vermelhas 400ml",
-     "Sabonete Liquido Johnson´s Baby Baunilha Com Glicerina 400ml",
-     "Sabonete Líquido Johnson's Baby Camomila 400ml",
-     "Sabonete Líquido Johnsons Baby Cabeça Aos Pés 400ml"
-    ],
-    "n_semana": 2,
-    "farmacias_semana": [
-     "Coperfarma",
-     "Farmácia Preço Popular (CLAMED)"
-    ]
-   },
-   "pontos": 2.27,
-   "pos": 38
-  },
-  {
-   "chave": "dove|desodorante|desodorante|250ml",
-   "nome": "Dove Desodorante Antitranspirante Aerossol Original 250 ml proteção e hidratação prolongada",
-   "marca": "Dove",
-   "linha": "desodorante",
-   "lojas": [
-    {
-     "loja": "Tamoio",
-     "melhor_posicao": 3,
-     "categoria": "Higiene",
-     "url": "https://www.drogariastamoio.com.br/desodorante-antitranspirante-aerosol-dove-original-250-ml/p"
-    },
-    {
-     "loja": "Drogal",
-     "melhor_posicao": 10,
-     "categoria": "Higiene",
-     "url": "https://www.drogal.com.br/desodorante-antitranspirante-aerosol-dove-original-250ml/p"
+     "loja": "Mercado Livre",
+     "melhor_posicao": 5,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/lencos-umedecidos-huggies-rosto-e-corpo-4-pcts-192-un/p/MLB18392841"
     },
     {
      "loja": "Farmácia Indiana",
-     "melhor_posicao": 13,
-     "categoria": "Higiene",
-     "url": "https://www.farmaciaindiana.com.br/desodorante-dove-aero-original-250ml/p"
+     "melhor_posicao": 10,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.farmaciaindiana.com.br/lencos-umedecidos-huggies-rosto-e-corpo-4x-48-unidades/p"
+    },
+    {
+     "loja": "Tamoio",
+     "melhor_posicao": 10,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.drogariastamoio.com.br/lenco-umedecido-huggies-max-clean-pacote-c-4-caixas-c-48-unidades-cada/p"
     }
    ],
-   "melhor_posicao": 3,
+   "melhor_posicao": 5,
    "categorias": [
-    "Drogal · Higiene",
-    "Farmácia Indiana · Higiene",
-    "Tamoio · Higiene"
+    "Farmácia Indiana · Infantil (fraldas)",
+    "Mercado Livre · Bebês",
+    "Tamoio · Infantil (fraldas)"
    ],
    "n_listas": 3,
-   "preco_min": 23.02,
-   "preco_max": 23.89,
-   "url": "https://www.drogariastamoio.com.br/desodorante-antitranspirante-aerosol-dove-original-250-ml/p",
+   "preco_min": 25.9,
+   "preco_max": 34.59,
+   "url": "https://www.mercadolivre.com.br/lencos-umedecidos-huggies-rosto-e-corpo-4-pcts-192-un/p/MLB18392841",
    "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 1,
-    "selo": "1 farmácia em promoção em Foz",
+    "tipo": "marca",
+    "n_farmacias": 33,
+    "selo": "marca em promoção em 33 farmácias de Foz (outro item)",
     "redes": [
-     "Farma D"
+     "Farmácia Preço Popular",
+     "Farmácia Safira",
+     "Nissei",
+     "Preço Justo Três Lagoas",
+     "Preço Popular"
     ],
     "chaves": [
-     "desodorantecremeserumdove50g"
+     "fraldahuggies",
+     "fraldahuggiessupremecaremax",
+     "saboneteliquidohuggiesextrasuave200mlrefil",
+     "fraldahuggiesgmaximaprotecao92un",
+     "fraldahuggiesmmaximaprotecao104un",
+     "fraldahuggiesxgmaximaprotecao82un",
+     "fraldahuggiesxxgmaximaprotecao80un",
+     "fraldahuggiesxxxgmaximaprotecao70un",
+     "fraldahuggiesgmaximaprotecao58un",
+     "fraldahuggiesmmaximaprotecao66un",
+     "fraldahuggiesxgmaximaprotecao56un",
+     "fraldahuggiesxxgmaximaprotecao54un",
+     "fraldahuggiesxxxgmaximaprotecao46un",
+     "saboneteliquidohuggiesextrasuave200ml",
+     "saboneteliquidohuggiesrecemnascidocamomila200ml",
+     "fraldahuggieslittleswimmersgxg10un",
+     "fraldahuggieslittleswimmersmg10un",
+     "fraldahuggieslittleswimmerspm11un",
+     "toalhaumedecidahuggiesrostocorpo48un",
+     "fraldahuggiesmaximaprotecaohiper",
+     "fraldahuggiesnaturalcarern34un"
     ],
     "nomes": [
-     "Desodorante creme sérum Dove 50g"
+     "Fralda Huggies (M-66, G-58, XG-56, XXG-54, 46 un no maior tamanho)",
+     "Fralda Huggies G Máxima Proteção 58 Unidades",
+     "Fralda Huggies G Máxima Proteção 92 Unidades",
+     "Fralda Huggies Little Swimmers G/xg 10 Unidades",
+     "Fralda Huggies Little Swimmers M/g 10 Unidades",
+     "Fralda Huggies Little Swimmers P/m 11 Unidades"
     ],
-    "n_semana": 4,
+    "n_semana": 1,
     "farmacias_semana": [
-     "Farma D (@farmadfoz)",
-     "Nissei (@farmaciasnissei)",
-     "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)",
      "São João (@farmaciassaojoao)"
     ]
    },
-   "pontos": 2.23,
-   "pos": 39
+   "pontos": 2.27,
+   "pos": 37
   },
   {
    "chave": "huggies|pants|fralda|xxg|72un",
@@ -2991,64 +2974,128 @@
     "farmacias_semana": []
    },
    "pontos": 2.23,
-   "pos": 40
+   "pos": 38
   },
   {
-   "chave": "neutrogena||hidratante|400ml",
-   "nome": "Hidratante Corporal Neutrogena Body Care Intensive Hidrata & Suaviza, 400ml | Anti-Envelhecimento,…",
-   "marca": "Neutrogena",
-   "linha": "",
+   "chave": "dove|desodorante|desodorante|250ml",
+   "nome": "Dove Desodorante Antitranspirante Aerossol Original 250 ml proteção e hidratação prolongada",
+   "marca": "Dove",
+   "linha": "desodorante",
    "lojas": [
     {
-     "loja": "Amazon",
+     "loja": "Tamoio",
      "melhor_posicao": 3,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B096FXGX1Y"
+     "categoria": "Higiene",
+     "url": "https://www.drogariastamoio.com.br/desodorante-antitranspirante-aerosol-dove-original-250-ml/p"
+    },
+    {
+     "loja": "Drogal",
+     "melhor_posicao": 10,
+     "categoria": "Higiene",
+     "url": "https://www.drogal.com.br/desodorante-antitranspirante-aerosol-dove-original-250ml/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 14,
+     "categoria": "Higiene",
+     "url": "https://www.farmaciaindiana.com.br/desodorante-dove-aero-original-250ml/p"
     }
    ],
    "melhor_posicao": 3,
    "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Corpo e banho",
-    "Amazon · Cuidados com a pele"
+    "Drogal · Higiene",
+    "Farmácia Indiana · Higiene",
+    "Tamoio · Higiene"
    ],
    "n_listas": 3,
-   "preco_min": 29.11,
-   "preco_max": 29.11,
-   "url": "https://www.amazon.com.br/dp/B096FXGX1Y",
+   "preco_min": 23.02,
+   "preco_max": 23.89,
+   "url": "https://www.drogariastamoio.com.br/desodorante-antitranspirante-aerosol-dove-original-250-ml/p",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
+    "n_farmacias": 1,
+    "selo": "1 farmácia em promoção em Foz",
     "redes": [
-     "Farmácia Preço Popular"
+     "Farma D"
     ],
     "chaves": [
-     "hidratantefacialneutrogenahydroboostwatergel50g",
-     "hidratantefacialneutrogenafacecareintensiveantissinaisreparador100g",
-     "hidratantemattefacialneutrogenafacecareintensive3em1100g",
-     "hidratantecorporalneutrogenabodycareintensivehidratasuaviza400ml",
-     "hidratantecorporalneutrogenabodycareintensivehidratarevitaliza400ml",
-     "hidratantefacialneutrogenahydroboostwatergel50grefil",
-     "hidratantecorporalneutrogenabodycareintensivehidratarepara400ml",
-     "gelhidratantelimpezaneutrogenahydroboost300ml"
+     "desodorantecremeserumdove50g"
     ],
     "nomes": [
-     "Gel Hidratante De Limpeza Neutrogena Hydro Boost 300ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Repara  400ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Revitaliza  400ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Suaviza  400ml",
-     "Hidratante Facial Neutrogena Face Care Intensive Antissinais Reparador -  100g",
-     "Hidratante Facial Neutrogena Hydro Boost Water Gel 50g"
+     "Desodorante creme sérum Dove 50g"
     ],
-    "n_semana": 2,
+    "n_semana": 4,
     "farmacias_semana": [
-     "Farmácia Preço Popular (CLAMED)",
-     "Preço Popular (@precopopular)"
+     "Farma D (@farmadfoz)",
+     "Nissei (@farmaciasnissei)",
+     "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)",
+     "São João (@farmaciassaojoao)"
     ]
    },
    "pontos": 2.2,
-   "pos": 41
+   "pos": 39
+  },
+  {
+   "chave": "bepantol|derma|hidratante|30g",
+   "nome": "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal a Seca 30g",
+   "marca": "Bepantol",
+   "linha": "derma",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 10,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 13,
+     "categoria": "Corpo e banho",
+     "url": "https://www.amazon.com.br/dp/B07Y38NFPS"
+    },
+    {
+     "loja": "Drogal",
+     "melhor_posicao": 13,
+     "categoria": "Cuidados com a pele",
+     "url": "https://www.drogal.com.br/creme-hidratante-bepantol-derma-toque-seco-oil-free-30g/p"
+    }
+   ],
+   "melhor_posicao": 10,
+   "categorias": [
+    "Amazon · Corpo e banho",
+    "Amazon · Cuidados com a pele",
+    "Drogal · Cuidados com a pele",
+    "Drogaria Pacheco · Dermocosméticos"
+   ],
+   "n_listas": 4,
+   "preco_min": 31.71,
+   "preco_max": 33.8,
+   "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 22,
+    "selo": "22 farmácias em promoção em Foz",
+    "redes": [
+     "Coperfarma",
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "bepantoldermacreme20g",
+     "cremehidratantebepantoldermatoquesecooilfreepelenormalseca30g"
+    ],
+    "nomes": [
+     "Bepantol Derma Creme 20g",
+     "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal A Seca  30g"
+    ],
+    "n_semana": 3,
+    "farmacias_semana": [
+     "Coperfarma",
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)"
+    ]
+   },
+   "pontos": 2.2,
+   "pos": 40
   },
   {
    "chave": "helioderm||protetor solar|fps70|50g",
@@ -3105,7 +3152,119 @@
     ]
    },
    "pontos": 2.17,
+   "pos": 41
+  },
+  {
+   "chave": "nivea|sun|protetor solar|fps50|200ml",
+   "nome": "Protetor Solar Corporal Nivea Sun Protect & Toque Seco FPS50 Spray 200ml",
+   "marca": "Nivea",
+   "linha": "sun",
+   "lojas": [
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 6,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-corporal-nivea-aerosol-fps50-200g/p"
+    },
+    {
+     "loja": "Preço Popular",
+     "melhor_posicao": 7,
+     "categoria": "Beleza e proteção",
+     "url": "https://www.precopopular.com.br/protetor-solar-nivea-protect-e-hidrata-fps50-200ml---sensitive-sun-kids--fps60-100ml/p"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 15,
+     "categoria": "Protetores solares",
+     "url": "https://www.amazon.com.br/dp/B08C7XYTHP"
+    }
+   ],
+   "melhor_posicao": 6,
+   "categorias": [
+    "Amazon · Protetores solares",
+    "Drogaria São Paulo · Protetores solares",
+    "Preço Popular · Beleza e proteção"
+   ],
+   "n_listas": 3,
+   "preco_min": 44.9,
+   "preco_max": 94.99,
+   "url": "https://www.drogariasaopaulo.com.br/protetor-solar-corporal-nivea-aerosol-fps50-200g/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
+    "redes": [
+     "Droga Raia",
+     "Farmácia Preço Popular",
+     "Nissei"
+    ],
+    "chaves": [
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
+     "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
+     "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
+    ],
+    "nomes": [
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+     "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+     "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
+    ],
+    "n_semana": 5,
+    "farmacias_semana": [
+     "Droga Raia (@raiaoficial)",
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
+     "Preço Popular (@precopopular)",
+     "São João (@farmaciassaojoao)"
+    ]
+   },
+   "pontos": 2.17,
    "pos": 42
+  },
+  {
+   "chave": "lola cosmetics||leave-in|50ml",
+   "nome": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
+   "marca": "Lola Cosmetics",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 7,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.amazon.com.br/dp/B07QC7HJJF"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 9,
+     "categoria": "Beleza",
+     "url": "https://www.farmaciaindiana.com.br/oleo-capilar-lola-morte-subita-reparacao-total-50ml/p"
+    }
+   ],
+   "melhor_posicao": 7,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com o cabelo",
+    "Farmácia Indiana · Beleza"
+   ],
+   "n_listas": 3,
+   "preco_min": 21.94,
+   "preco_max": 39.9,
+   "url": "https://www.amazon.com.br/dp/B07QC7HJJF",
+   "promo_foz": {
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "ninguém promove em Foz — oportunidade",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 2.17,
+   "pos": 43
   },
   {
    "chave": "pampers|pants|fralda|xxxg|66un",
@@ -3139,7 +3298,7 @@
     "Pague Menos · Infantil (fraldas)"
    ],
    "n_listas": 3,
-   "preco_min": 145.99,
+   "preco_min": 148.99,
    "preco_max": 154.99,
    "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxxg-66-unidades-pacote-economico/p",
    "promo_foz": {
@@ -3181,7 +3340,7 @@
     "farmacias_semana": []
    },
    "pontos": 2.17,
-   "pos": 43
+   "pos": 44
   },
   {
    "chave": "l'oreal paris (elseve)||shampoo|375ml|kit",
@@ -3241,74 +3400,6 @@
     "farmacias_semana": []
    },
    "pontos": 2.13,
-   "pos": 44
-  },
-  {
-   "chave": "phebo||sabonete|100g",
-   "nome": "Sabonete Em Barra Phebo Limão Siciliano 100g",
-   "marca": "Phebo",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 5,
-     "categoria": "Higiene",
-     "url": "https://www.drogariaspacheco.com.br/sabonete-em-barra-phebo-limao-siciliano-100g/p"
-    },
-    {
-     "loja": "Tamoio",
-     "melhor_posicao": 13,
-     "categoria": "Higiene",
-     "url": "https://www.drogariastamoio.com.br/sabonete-phebo-limao-sici-100g-phebo/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 14,
-     "categoria": "Higiene",
-     "url": "https://www.farmaciaindiana.com.br/sabonete-em-barra-phebo-limao-siciliano-100g/p"
-    }
-   ],
-   "melhor_posicao": 5,
-   "categorias": [
-    "Drogaria Pacheco · Higiene",
-    "Farmácia Indiana · Higiene",
-    "Tamoio · Higiene"
-   ],
-   "n_listas": 3,
-   "preco_min": 5.39,
-   "preco_max": 5.99,
-   "url": "https://www.drogariaspacheco.com.br/sabonete-em-barra-phebo-limao-siciliano-100g/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
-    "redes": [
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "sabonetephebobarra90grfrescormanha",
-     "sabonetepheboamazonian90g",
-     "sabonetephebolimapersia90g",
-     "sabonetephebonaturelle90g",
-     "sabonetepheboodorrosas90g",
-     "sabonetephebopatchouly90g",
-     "sabonetephebotoquelavanda90g",
-     "kitsaboneteembarrapheboamarelo8un90gr"
-    ],
-    "nomes": [
-     "Kit Sabonete Em Barra Phebo Amarelo Com 8 Unidades 90gr Cada",
-     "Sabonete Phebo Amazonian 90g",
-     "Sabonete Phebo Barra 90gr Frescor Da Manha",
-     "Sabonete Phebo Lima Da Persia 90g",
-     "Sabonete Phebo Naturelle 90g",
-     "Sabonete Phebo Odor De Rosas 90g"
-    ],
-    "n_semana": 1,
-    "farmacias_semana": [
-     "Farmácia Preço Popular (CLAMED)"
-    ]
-   },
-   "pontos": 2.03,
    "pos": 45
   },
   {
@@ -3343,7 +3434,7 @@
     "Pague Menos · Infantil (fraldas)"
    ],
    "n_listas": 3,
-   "preco_min": 145.99,
+   "preco_min": 148.99,
    "preco_max": 154.99,
    "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-m-108-unidades/p",
    "promo_foz": {
@@ -3388,41 +3479,110 @@
    "pos": 46
   },
   {
-   "chave": "bepantol|derma|hidratante|30g",
-   "nome": "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal a Seca 30g",
+   "chave": "dove|||240ml|B0DC74428B",
+   "nome": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem…",
+   "marca": "Dove",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 1,
+     "categoria": "Corpo e banho",
+     "url": "https://www.amazon.com.br/dp/B0DC74428B"
+    }
+   ],
+   "melhor_posicao": 1,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Corpo e banho"
+   ],
+   "n_listas": 2,
+   "preco_min": 27.23,
+   "preco_max": 27.23,
+   "url": "https://www.amazon.com.br/dp/B0DC74428B",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 4,
+    "selo": "marca em promoção em 4 farmácias de Foz (outro item)",
+    "redes": [
+     "Drogaria Maiis Brasil",
+     "Farma D",
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "sabonetedovebarra90grervadocecamomila",
+     "hidratantedovehialuronico380mlserum",
+     "hidratantedovepantenol380mlserumsemperfume",
+     "hidratantedoveproceramidas380mlserum",
+     "hidratantedoveproretinol380mlserum",
+     "sabonetedoveantistressaguamicelar90g",
+     "sabonetedovebarra90grcuidadoantibac",
+     "sabonetedovebarra90grpelesensivel",
+     "sabonetedovebarra6ervadoce90grespecial",
+     "sabonetedovebarra6karitebaunilha90grespecial",
+     "sabonetedovebarra6x90grcuidadoantibacespecial",
+     "sabonetedovebarra6x90grpelesensivelespecial",
+     "sabonetedovedeliciouscarekarite90g",
+     "sabonetedovegofreshrevigorante90g",
+     "sabonetedoveoriginal90g",
+     "sabonetedoveoriginal6un90g",
+     "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
+     "serumcorporaldoveniacinamidauniformizador380ml",
+     "desodorantecremeserumdove50g",
+     "saboneteliquidodovehidratacaoserumpump547ml",
+     "dovebondrepairpeptideo",
+     "dovereconstrucaoaminoacido",
+     "saboneteliquidodoveoleobanhoglicerinado240ml"
+    ],
+    "nomes": [
+     "Desodorante creme sérum Dove 50g",
+     "Dove Bond Repair Peptídeo",
+     "Dove Reconstrução Aminoácido",
+     "Hidratante Dove Hialuronico 380ml Serum",
+     "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
+     "Hidratante Dove Pro Ceramidas 380ml Serum"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 2.0,
+   "pos": 47
+  },
+  {
+   "chave": "bepantol|derma|hidratante|20g",
+   "nome": "Hidratante Multirrestaurador Bepantol Derma Rosa Mosqueta 20g",
    "marca": "Bepantol",
    "linha": "derma",
    "lojas": [
     {
      "loja": "Drogaria Pacheco",
-     "melhor_posicao": 10,
+     "melhor_posicao": 3,
      "categoria": "Dermocosméticos",
-     "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p"
+     "url": "https://www.drogariaspacheco.com.br/hidratante-multirrestaurador-bepantol-derma-rosa-mosqueta-20g/p"
     },
     {
-     "loja": "Drogal",
-     "melhor_posicao": 13,
-     "categoria": "Cuidados com a pele",
-     "url": "https://www.drogal.com.br/creme-hidratante-bepantol-derma-toque-seco-oil-free-30g/p"
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 6,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.farmaciaindiana.com.br/bepantol-derma-hidratante-multirrestaurador-com-rosa-mosqueta-20g/p"
     },
     {
      "loja": "Amazon",
-     "melhor_posicao": 14,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B07Y38NFPS"
+     "melhor_posicao": 24,
+     "categoria": "Cuidados com a pele",
+     "url": "https://www.amazon.com.br/dp/B0DPB55MCY"
     }
    ],
-   "melhor_posicao": 10,
+   "melhor_posicao": 3,
    "categorias": [
-    "Amazon · Corpo e banho",
     "Amazon · Cuidados com a pele",
-    "Drogal · Cuidados com a pele",
-    "Drogaria Pacheco · Dermocosméticos"
+    "Drogaria Pacheco · Dermocosméticos",
+    "Farmácia Indiana · Dermocosméticos"
    ],
-   "n_listas": 4,
-   "preco_min": 31.71,
-   "preco_max": 33.8,
-   "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p",
+   "n_listas": 3,
+   "preco_min": 29.23,
+   "preco_max": 31.99,
+   "url": "https://www.drogariaspacheco.com.br/hidratante-multirrestaurador-bepantol-derma-rosa-mosqueta-20g/p",
    "promo_foz": {
     "tipo": "linha",
     "n_farmacias": 22,
@@ -3446,8 +3606,76 @@
      "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 2.03,
-   "pos": 47
+   "pontos": 2.0,
+   "pos": 48
+  },
+  {
+   "chave": "phebo||sabonete|100g",
+   "nome": "Sabonete Em Barra Phebo Limão Siciliano 100g",
+   "marca": "Phebo",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 5,
+     "categoria": "Higiene",
+     "url": "https://www.drogariaspacheco.com.br/sabonete-em-barra-phebo-limao-siciliano-100g/p"
+    },
+    {
+     "loja": "Tamoio",
+     "melhor_posicao": 13,
+     "categoria": "Higiene",
+     "url": "https://www.drogariastamoio.com.br/sabonete-phebo-limao-sici-100g-phebo/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 15,
+     "categoria": "Higiene",
+     "url": "https://www.farmaciaindiana.com.br/sabonete-em-barra-phebo-limao-siciliano-100g/p"
+    }
+   ],
+   "melhor_posicao": 5,
+   "categorias": [
+    "Drogaria Pacheco · Higiene",
+    "Farmácia Indiana · Higiene",
+    "Tamoio · Higiene"
+   ],
+   "n_listas": 3,
+   "preco_min": 5.39,
+   "preco_max": 5.99,
+   "url": "https://www.drogariaspacheco.com.br/sabonete-em-barra-phebo-limao-siciliano-100g/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "sabonetephebobarra90grfrescormanha",
+     "sabonetepheboamazonian90g",
+     "sabonetephebolimapersia90g",
+     "sabonetephebonaturelle90g",
+     "sabonetepheboodorrosas90g",
+     "sabonetephebopatchouly90g",
+     "sabonetephebotoquelavanda90g",
+     "kitsaboneteembarrapheboamarelo8un90gr"
+    ],
+    "nomes": [
+     "Kit Sabonete Em Barra Phebo Amarelo Com 8 Unidades 90gr Cada",
+     "Sabonete Phebo Amazonian 90g",
+     "Sabonete Phebo Barra 90gr Frescor Da Manha",
+     "Sabonete Phebo Lima Da Persia 90g",
+     "Sabonete Phebo Naturelle 90g",
+     "Sabonete Phebo Odor De Rosas 90g"
+    ],
+    "n_semana": 1,
+    "farmacias_semana": [
+     "Farmácia Preço Popular (CLAMED)"
+    ]
+   },
+   "pontos": 2.0,
+   "pos": 49
   },
   {
    "chave": "dove||shampoo|350ml|kit",
@@ -3513,7 +3741,7 @@
      "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
      "serumcorporaldoveniacinamidauniformizador380ml",
      "desodorantecremeserumdove50g",
-     "sabonetedovehidratanteserumpump547ml",
+     "saboneteliquidodovehidratacaoserumpump547ml",
      "dovebondrepairpeptideo",
      "dovereconstrucaoaminoacido",
      "saboneteliquidodoveoleobanhoglicerinado240ml"
@@ -3534,7 +3762,7 @@
     ]
    },
    "pontos": 2.0,
-   "pos": 48
+   "pos": 50
   },
   {
    "chave": "adeforte|||3ml|892777",
@@ -3562,7 +3790,7 @@
    ],
    "n_listas": 2,
    "preco_min": 44.29,
-   "preco_max": 45.19,
+   "preco_max": 44.29,
    "url": "https://www.drogariaspacheco.com.br/suplemento-alimentar-adeforte-turbo-1-ampola-adeforte-1-ampola-de-biotina-c-3ml-cada/p",
    "promo_foz": {
     "tipo": "nenhum",
@@ -3575,7 +3803,7 @@
     "farmacias_semana": []
    },
    "pontos": 1.97,
-   "pos": 49
+   "pos": 51
   },
   {
    "chave": "lavitan|||587656",
@@ -3647,173 +3875,7 @@
     "farmacias_semana": []
    },
    "pontos": 1.97,
-   "pos": 50
-  },
-  {
-   "chave": "bepantol|derma|hidratante|20g",
-   "nome": "Hidratante Multirrestaurador Bepantol Derma Rosa Mosqueta 20g",
-   "marca": "Bepantol",
-   "linha": "derma",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 3,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.drogariaspacheco.com.br/hidratante-multirrestaurador-bepantol-derma-rosa-mosqueta-20g/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 6,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.farmaciaindiana.com.br/bepantol-derma-hidratante-multirrestaurador-com-rosa-mosqueta-20g/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 25,
-     "categoria": "Cuidados com a pele",
-     "url": "https://www.amazon.com.br/dp/B0DPB55MCY"
-    }
-   ],
-   "melhor_posicao": 3,
-   "categorias": [
-    "Amazon · Cuidados com a pele",
-    "Drogaria Pacheco · Dermocosméticos",
-    "Farmácia Indiana · Dermocosméticos"
-   ],
-   "n_listas": 3,
-   "preco_min": 29.23,
-   "preco_max": 31.99,
-   "url": "https://www.drogariaspacheco.com.br/hidratante-multirrestaurador-bepantol-derma-rosa-mosqueta-20g/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 22,
-    "selo": "22 farmácias em promoção em Foz",
-    "redes": [
-     "Coperfarma",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "bepantoldermacreme20g",
-     "cremehidratantebepantoldermatoquesecooilfreepelenormalseca30g"
-    ],
-    "nomes": [
-     "Bepantol Derma Creme 20g",
-     "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal A Seca  30g"
-    ],
-    "n_semana": 3,
-    "farmacias_semana": [
-     "Coperfarma",
-     "Farmácia Preço Popular (CLAMED)",
-     "Nissei (@farmaciasnissei)"
-    ]
-   },
-   "pontos": 1.97,
-   "pos": 51
-  },
-  {
-   "chave": "dove|||240ml|B0DC74428B",
-   "nome": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem…",
-   "marca": "Dove",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 1,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B0DC74428B"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Corpo e banho"
-   ],
-   "n_listas": 2,
-   "preco_min": 27.23,
-   "preco_max": 27.23,
-   "url": "https://www.amazon.com.br/dp/B0DC74428B",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 4,
-    "selo": "marca em promoção em 4 farmácias de Foz (outro item)",
-    "redes": [
-     "Drogaria Maiis Brasil",
-     "Farma D",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "sabonetedovebarra90grervadocecamomila",
-     "hidratantedovehialuronico380mlserum",
-     "hidratantedovepantenol380mlserumsemperfume",
-     "hidratantedoveproceramidas380mlserum",
-     "hidratantedoveproretinol380mlserum",
-     "sabonetedoveantistressaguamicelar90g",
-     "sabonetedovebarra90grcuidadoantibac",
-     "sabonetedovebarra90grpelesensivel",
-     "sabonetedovebarra6ervadoce90grespecial",
-     "sabonetedovebarra6karitebaunilha90grespecial",
-     "sabonetedovebarra6x90grcuidadoantibacespecial",
-     "sabonetedovebarra6x90grpelesensivelespecial",
-     "sabonetedovedeliciouscarekarite90g",
-     "sabonetedovegofreshrevigorante90g",
-     "sabonetedoveoriginal90g",
-     "sabonetedoveoriginal6un90g",
-     "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
-     "serumcorporaldoveniacinamidauniformizador380ml",
-     "desodorantecremeserumdove50g",
-     "sabonetedovehidratanteserumpump547ml",
-     "dovebondrepairpeptideo",
-     "dovereconstrucaoaminoacido",
-     "saboneteliquidodoveoleobanhoglicerinado240ml"
-    ],
-    "nomes": [
-     "Desodorante creme sérum Dove 50g",
-     "Dove Bond Repair Peptídeo",
-     "Dove Reconstrução Aminoácido",
-     "Hidratante Dove Hialuronico 380ml Serum",
-     "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
-     "Hidratante Dove Pro Ceramidas 380ml Serum"
-    ],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 1.93,
    "pos": 52
-  },
-  {
-   "chave": "lola cosmetics|||50ml|B07SBXMSGB",
-   "nome": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação",
-   "marca": "Lola Cosmetics",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 2,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.amazon.com.br/dp/B07SBXMSGB"
-    }
-   ],
-   "melhor_posicao": 2,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com o cabelo"
-   ],
-   "n_listas": 2,
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "url": "https://www.amazon.com.br/dp/B07SBXMSGB",
-   "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "ninguém promove em Foz — oportunidade",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 1.93,
-   "pos": 53
   },
   {
    "chave": "pantene||shampoo|400ml",
@@ -3864,7 +3926,87 @@
     ]
    },
    "pontos": 1.9,
+   "pos": 53
+  },
+  {
+   "chave": "lola cosmetics|||50ml|B07SBXMSGB",
+   "nome": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação",
+   "marca": "Lola Cosmetics",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 2,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.amazon.com.br/dp/B07SBXMSGB"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com o cabelo"
+   ],
+   "n_listas": 2,
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "url": "https://www.amazon.com.br/dp/B07SBXMSGB",
+   "promo_foz": {
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "ninguém promove em Foz — oportunidade",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 1.9,
    "pos": 54
+  },
+  {
+   "chave": "carefree||absorvente",
+   "nome": "Protetor Diário Carefree Todo Dia, 80 Unidades | Absorvente Externo, Respirável, Uso Diário, Sem Fragrância",
+   "marca": "Carefree",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 1,
+     "categoria": "Higiene íntima",
+     "url": "https://www.amazon.com.br/dp/B07F1X1K8W"
+    }
+   ],
+   "melhor_posicao": 1,
+   "categorias": [
+    "Amazon · Higiene íntima",
+    "Amazon · Saúde e bem-estar (departamento)"
+   ],
+   "n_listas": 2,
+   "preco_min": 16.89,
+   "preco_max": 16.89,
+   "url": "https://www.amazon.com.br/dp/B07F1X1K8W",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 2,
+    "selo": "marca em promoção em 2 farmácias de Foz (outro item)",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "protetordiariocarefreetododiasemperfumeleve80pague60",
+     "protetordiariocarefreeprotecaofragrancialeve80pague60un",
+     "protetordiariocarefreetododiaflexisemfragrancia80un"
+    ],
+    "nomes": [
+     "Protetor Diário Carefree Proteção Com Fragrância E Leve 80 Pague 60  Unidades",
+     "Protetor Diário Carefree Todo Dia Flexi Sem Fragrância 80 Unidades",
+     "Protetor Diário Carefree Todo Dia Sem Perfume Leve 80 Pague 60"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 1.87,
+   "pos": 55
   },
   {
    "chave": "biolab|||849243",
@@ -3961,41 +4103,6 @@
     "farmacias_semana": []
    },
    "pontos": 1.87,
-   "pos": 55
-  },
-  {
-   "chave": "lola cosmetics||leave-in|200ml",
-   "nome": "Danos Vorazes Leave-in 200ml , Lola Cosmetics | Sem enxágue, versão vorazes",
-   "marca": "Lola Cosmetics",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 3,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.amazon.com.br/dp/B08PPKQTFB"
-    }
-   ],
-   "melhor_posicao": 3,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com o cabelo"
-   ],
-   "n_listas": 2,
-   "preco_min": 21.75,
-   "preco_max": 21.75,
-   "url": "https://www.amazon.com.br/dp/B08PPKQTFB",
-   "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "ninguém promove em Foz — oportunidade",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 1.83,
    "pos": 56
   },
   {
@@ -4101,7 +4208,7 @@
     "Drogaria São Paulo · Cuidados com o cabelo"
    ],
    "n_listas": 2,
-   "preco_min": 18.9,
+   "preco_min": 18.99,
    "preco_max": 18.99,
    "url": "https://www.drogariasaopaulo.com.br/shampoo-joao-e-maria-baby-glicerina-200ml/p",
    "promo_foz": {
@@ -4125,6 +4232,41 @@
    },
    "pontos": 1.8,
    "pos": 58
+  },
+  {
+   "chave": "lola cosmetics||leave-in|200ml",
+   "nome": "Danos Vorazes Leave-in 200ml , Lola Cosmetics | Sem enxágue, versão vorazes",
+   "marca": "Lola Cosmetics",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 3,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.amazon.com.br/dp/B08PPKQTFB"
+    }
+   ],
+   "melhor_posicao": 3,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com o cabelo"
+   ],
+   "n_listas": 2,
+   "preco_min": 21.75,
+   "preco_max": 21.75,
+   "url": "https://www.amazon.com.br/dp/B08PPKQTFB",
+   "promo_foz": {
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "ninguém promove em Foz — oportunidade",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 1.8,
+   "pos": 59
   },
   {
    "chave": "dove|hidratante|serum|380ml",
@@ -4156,109 +4298,33 @@
    "url": "https://www.farmaciaindiana.com.br/serum-hidratante-corporal-dove-niacinamida-uniformizador-380ml/p",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 3,
-    "selo": "3 farmácias em promoção em Foz",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
     "redes": [
-     "Farma D",
      "Farmácia Preço Popular"
     ],
     "chaves": [
      "hidratantedovehialuronico380mlserum",
      "hidratantedovepantenol380mlserumsemperfume",
      "hidratantedoveproceramidas380mlserum",
-     "hidratantedoveproretinol380mlserum",
-     "sabonetedovehidratanteserumpump547ml"
+     "hidratantedoveproretinol380mlserum"
     ],
     "nomes": [
      "Hidratante Dove Hialuronico 380ml Serum",
      "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
      "Hidratante Dove Pro Ceramidas 380ml Serum",
-     "Hidratante Dove Pro Retinol 380ml Serum",
-     "Sabonete Dove Hidratante Sérum pump 547ml"
+     "Hidratante Dove Pro Retinol 380ml Serum"
     ],
-    "n_semana": 2,
+    "n_semana": 1,
     "farmacias_semana": [
-     "Farma D (@farmadfoz)",
      "Farmácia Preço Popular (CLAMED)"
     ]
-   },
-   "pontos": 1.73,
-   "pos": 59
-  },
-  {
-   "chave": "lavitan|||388378",
-   "nome": "Suplemento Alimentar Lavitan A-Z Mulher 60 Comprimidos",
-   "marca": "Lavitan",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 5,
-     "categoria": "Saúde e suplementos",
-     "url": "https://www.drogariaspacheco.com.br/lavitan-mulher-60-drageas/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 5,
-     "categoria": "Saúde e suplementos",
-     "url": "https://www.drogariasaopaulo.com.br/lavitan-mulher-60-drageas/p"
-    }
-   ],
-   "melhor_posicao": 5,
-   "categorias": [
-    "Drogaria Pacheco · Saúde e suplementos",
-    "Drogaria São Paulo · Saúde e suplementos"
-   ],
-   "n_listas": 2,
-   "preco_min": 38.4,
-   "preco_max": 38.99,
-   "url": "https://www.drogariaspacheco.com.br/lavitan-mulher-60-drageas/p",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 2,
-    "selo": "marca em promoção em 2 farmácias de Foz (outro item)",
-    "redes": [
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "lavitancalcio60comprimidos",
-     "lavitanmemoria60comprimidos",
-     "lavitancabelosunhas30capsulas",
-     "lavitanpatatipatata60comprimidosmastigaveis",
-     "lavitaninfantilpatatipatatasabortuttifrutti60comprimidosmastigaveis",
-     "lavitanazsuperformula60comprimidosrevestidos",
-     "lavitan5060comprimidosrevestidos",
-     "lavitanzoriginal90comprimidos",
-     "suplementoalimentarlavitan50mulher60comprimidos",
-     "lavitanmelatonina90comprimidosmastigaveismaracuja",
-     "lavitanmelatonina90comprimidosmastigaveissabormorango",
-     "lavitansuperformul5060comprimidosmulher",
-     "lavitanluteina60capsulas",
-     "lavitanmulher60drageas",
-     "lavitancolagenotipoii30capsulas40mg",
-     "lavitansuperformula300grcolagenohibiscolimao",
-     "lavitanmelatonina150comprimidosmastigaveismaracuja",
-     "lavitanaz60comprimidosrevestidos",
-     "lavitaninfantilpatatipatatasabortuttifrutti240ml",
-     "lavitanimunidadecdzse30comprimidosrevestidos",
-     "lavitanmelatonina150comprimidosmastigaveismorango"
-    ],
-    "nomes": [
-     "Lavitan 50+ Com 60 Comprimidos Revestidos",
-     "Lavitan A-z Original 90 Comprimidos",
-     "Lavitan Az Com 60 Comprimidos Revestidos",
-     "Lavitan Az Super Formula Com 60 Comprimidos Revestidos",
-     "Lavitan Cabelos E Unhas Com 30 Cápsulas",
-     "Lavitan Colageno Tipo Ii Com 30 Capsulas 40mg"
-    ],
-    "n_semana": 0,
-    "farmacias_semana": []
    },
    "pontos": 1.73,
    "pos": 60
   }
  ],
- "n_hoje": 508,
+ "n_hoje": 519,
  "7dias": [
   {
    "chave": "principia||protetor solar|fps60|40ml",
@@ -4511,24 +4577,32 @@
    "url": "https://www.amazon.com.br/dp/B0BD6755LC",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
     "redes": [
      "Droga Raia",
-     "Farmácia Preço Popular"
+     "Farmácia Preço Popular",
+     "Nissei"
     ],
     "chaves": [
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
      "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
      "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
     ],
     "nomes": [
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
      "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
      "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
     ],
-    "n_semana": 4,
+    "n_semana": 5,
     "farmacias_semana": [
      "Droga Raia (@raiaoficial)",
      "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
      "Preço Popular (@precopopular)",
      "São João (@farmaciassaojoao)"
     ]
@@ -4837,6 +4911,109 @@
    "pos": 6
   },
   {
+   "chave": "pampers|pants|fralda|xg|82un",
+   "nome": "Fralda Pampers Pants Ajuste Total XG 82 Unidades",
+   "marca": "Pampers",
+   "linha": "pants",
+   "lojas": [
+    {
+     "loja": "Pague Menos",
+     "melhor_posicao": 1,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p"
+    },
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 1,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 2,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.farmaciaindiana.com.br/fralda-descartavel-pampers-pants-ajuste-total-xg-82-unidades/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 2,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 2,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/fralda-pampers-pants-ajuste-total-tamanho-xg-82-un/p/MLB69621632"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 28,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.amazon.com.br/dp/B0GW3ZTXHF"
+    }
+   ],
+   "melhor_posicao": 1,
+   "categorias": [
+    "Amazon · Fraldas descartáveis",
+    "Drogaria Pacheco · Fraldas descartáveis",
+    "Drogaria São Paulo · Fraldas descartáveis",
+    "Farmácia Indiana · Infantil (fraldas)",
+    "Mercado Livre · Bebês",
+    "Pague Menos · Infantil (fraldas)"
+   ],
+   "n_listas": 6,
+   "preco_min": 99.99,
+   "preco_max": 154.99,
+   "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 3,
+    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
+    "redes": [
+     "Farmácia Preço Popular",
+     "Farmácia Safira",
+     "Preço Popular"
+    ],
+    "chaves": [
+     "fraldapampersconfortsecgsuper60unfortebag",
+     "fraldapampersconfortsecmsuper70unfortebag",
+     "fraldapampersconfortsecpsuper72unfortebag",
+     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxxgsuper44unfortebag",
+     "fraldapampersconfortsecfortebag72un",
+     "fraldapamperssupersequinhababysharkg60un",
+     "fraldapamperssupersequinhababysharkm68un",
+     "fraldapamperssupersequinhababysharkxg56un",
+     "fraldapamperssupersequinhababysharkxxg50un",
+     "fraldapampersconfortsecxxxg44un",
+     "fraldapamperspremiumcarern36un",
+     "fraldapamperssupersequinhag34un",
+     "fraldapamperssupersequinham40un",
+     "fraldapamperssupersequinhap42un"
+    ],
+    "nomes": [
+     "Fralda Pampers Confort Sec Fortebag 72un",
+     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
+     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
+     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
+     "Fralda Pampers Confort Sec XXXG 44un",
+     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 24.47,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "estavel",
+   "var_posicoes": 0,
+   "hoje": true,
+   "pos": 7
+  },
+  {
    "chave": "huggies||fralda|xxg|80un",
    "nome": "Fralda Huggies Máxima Proteção 80 Un XXG",
    "marca": "Huggies",
@@ -4942,7 +5119,7 @@
    "tendencia": "cai",
    "var_posicoes": -2,
    "hoje": true,
-   "pos": 7
+   "pos": 8
   },
   {
    "chave": "huggies|pants|fralda|xg|80un",
@@ -5045,7 +5222,7 @@
    "tendencia": "sobe",
    "var_posicoes": 1,
    "hoje": true,
-   "pos": 8
+   "pos": 9
   },
   {
    "chave": "nivea|sun|protetor solar|fps50|200ml|kit",
@@ -5091,24 +5268,32 @@
    "url": "https://www.drogariaspacheco.com.br/pack-protetor-solar-corporal-nivea-fps50-200ml-gts-fps50-10-bdf-nivea/p",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
     "redes": [
      "Droga Raia",
-     "Farmácia Preço Popular"
+     "Farmácia Preço Popular",
+     "Nissei"
     ],
     "chaves": [
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
      "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
      "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
     ],
     "nomes": [
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
      "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
      "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
     ],
-    "n_semana": 4,
+    "n_semana": 5,
     "farmacias_semana": [
      "Droga Raia (@raiaoficial)",
      "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
      "Preço Popular (@precopopular)",
      "São João (@farmaciassaojoao)"
     ]
@@ -5120,7 +5305,7 @@
    "tendencia": "estavel",
    "var_posicoes": 0,
    "hoje": true,
-   "pos": 9
+   "pos": 10
   },
   {
    "chave": "neutrogena|sun fresh|protetor solar|fps70|200ml|kit",
@@ -5204,7 +5389,7 @@
    "tendencia": "estavel",
    "var_posicoes": 0,
    "hoje": true,
-   "pos": 10
+   "pos": 11
   },
   {
    "chave": "la roche-posay|cicaplast|pomada|40ml",
@@ -5268,102 +5453,6 @@
     ]
    },
    "pontos": 23.6,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "estavel",
-   "var_posicoes": 0,
-   "hoje": true,
-   "pos": 11
-  },
-  {
-   "chave": "pampers|pants|fralda|xg|82un",
-   "nome": "Fralda Pampers Pants Ajuste Total XG 82 Unidades",
-   "marca": "Pampers",
-   "linha": "pants",
-   "lojas": [
-    {
-     "loja": "Pague Menos",
-     "melhor_posicao": 1,
-     "categoria": "Infantil (fraldas)",
-     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p"
-    },
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 1,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 2,
-     "categoria": "Infantil (fraldas)",
-     "url": "https://www.farmaciaindiana.com.br/fralda-descartavel-pampers-pants-ajuste-total-xg-82-unidades/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 2,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xg-82-unidades/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 28,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.amazon.com.br/dp/B0GW3ZTXHF"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Fraldas descartáveis",
-    "Drogaria Pacheco · Fraldas descartáveis",
-    "Drogaria São Paulo · Fraldas descartáveis",
-    "Farmácia Indiana · Infantil (fraldas)",
-    "Pague Menos · Infantil (fraldas)"
-   ],
-   "n_listas": 5,
-   "preco_min": 99.99,
-   "preco_max": 149.99,
-   "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 3,
-    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
-    "redes": [
-     "Farmácia Preço Popular",
-     "Farmácia Safira",
-     "Preço Popular"
-    ],
-    "chaves": [
-     "fraldapampersconfortsecgsuper60unfortebag",
-     "fraldapampersconfortsecmsuper70unfortebag",
-     "fraldapampersconfortsecpsuper72unfortebag",
-     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxxgsuper44unfortebag",
-     "fraldapampersconfortsecfortebag72un",
-     "fraldapamperssupersequinhababysharkg60un",
-     "fraldapamperssupersequinhababysharkm68un",
-     "fraldapamperssupersequinhababysharkxg56un",
-     "fraldapamperssupersequinhababysharkxxg50un",
-     "fraldapampersconfortsecxxxg44un",
-     "fraldapamperspremiumcarern36un",
-     "fraldapamperssupersequinhag34un",
-     "fraldapamperssupersequinham40un",
-     "fraldapamperssupersequinhap42un"
-    ],
-    "nomes": [
-     "Fralda Pampers Confort Sec Fortebag 72un",
-     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
-     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
-     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
-     "Fralda Pampers Confort Sec XXXG 44un",
-     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
-    ],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 23.5,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
@@ -5651,24 +5740,32 @@
    "url": "https://www.drogariaspacheco.com.br/nsun-ph-fps70-200ml-facial-toque-seco-fps70-40ml-bdf-nivea/p",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
     "redes": [
      "Droga Raia",
-     "Farmácia Preço Popular"
+     "Farmácia Preço Popular",
+     "Nissei"
     ],
     "chaves": [
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
      "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
      "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
     ],
     "nomes": [
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
      "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
      "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
     ],
-    "n_semana": 4,
+    "n_semana": 5,
     "farmacias_semana": [
      "Droga Raia (@raiaoficial)",
      "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
      "Preço Popular (@precopopular)",
      "São João (@farmaciassaojoao)"
     ]
@@ -5913,7 +6010,7 @@
      "sabonetedoveoriginal90g",
      "sabonetedoveoriginal6un90g",
      "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
-     "sabonetedovehidratanteserumpump547ml",
+     "saboneteliquidodovehidratacaoserumpump547ml",
      "saboneteliquidodoveoleobanhoglicerinado240ml"
     ],
     "nomes": [
@@ -5933,7 +6030,7 @@
      "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 19.67,
+   "pontos": 19.8,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
@@ -5992,9 +6089,18 @@
     "chaves": [
      "cremeniveafacial7em1100g",
      "desodoranteaerossolnivea48h150mlkit2un",
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
      "cremefacialnivea100g",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
      "desodoranteaerossolnivea150mlmasculinooufeminino",
+     "locaohidratanteniveabody400ml",
+     "aguamicelarnivea7em1efeitomatte200ml",
+     "cremehidratantenivealata29g",
+     "desodoranteaerossolniveamenblackwhiteinvisible48h200ml",
+     "hidratantelabialniveacerejashine4_8g",
      "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
+     "locaohidratanteniveabelezaradiante400ml",
      "protetorsolarniveaprotecthidrata200ml100mlfps50especial",
      "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml",
      "protetorsolarniveaprotecthidratafps50locao200ml",
@@ -6174,24 +6280,32 @@
    "url": "https://www.amazon.com.br/dp/B08C7XYTHP",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 5,
-    "selo": "5 farmácias em promoção em Foz",
+    "n_farmacias": 16,
+    "selo": "16 farmácias em promoção em Foz",
     "redes": [
      "Droga Raia",
-     "Farmácia Preço Popular"
+     "Farmácia Preço Popular",
+     "Nissei"
     ],
     "chaves": [
+     "kitniveasunprotecthidratafps50200ml100mlgratis",
+     "kitniveasunprotetorcorporalfps50200mlprotetorinfantilkidsfps60100mlgratis",
+     "kitniveasunprotetorfps70200mlbeautyexpertfps6050g",
      "kitniveasunprotecthidrataprotetorsolarcorporalfps50",
      "protetorsolarniveaprotecthidratafps50200mlsensitivesunkidsfps60100ml"
     ],
     "nomes": [
+     "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
      "Kit Nivea Sun Protect & Hidrata protetor solar corporal FPS50 (com brinde)",
+     "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+     "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
      "Protetor Solar Nivea Protect E Hidrata Fps50 200ml + Sensitive Sun Kids  Fps60 100ml"
     ],
-    "n_semana": 4,
+    "n_semana": 5,
     "farmacias_semana": [
      "Droga Raia (@raiaoficial)",
      "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)",
      "Preço Popular (@precopopular)",
      "São João (@farmaciassaojoao)"
     ]
@@ -6234,6 +6348,12 @@
      "melhor_posicao": 19,
      "categoria": "Fraldas descartáveis",
      "url": "https://www.amazon.com.br/dp/B0GW48ZKYM"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 20,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/fralda-pants-ajuste-total-tamanho-g-90-unidades-pampers/p/MLB69621594"
     }
    ],
    "melhor_posicao": 1,
@@ -6241,9 +6361,10 @@
     "Amazon · Fraldas descartáveis",
     "Drogaria Pacheco · Fraldas descartáveis",
     "Drogaria São Paulo · Fraldas descartáveis",
+    "Mercado Livre · Bebês",
     "Pague Menos · Infantil (fraldas)"
    ],
-   "n_listas": 4,
+   "n_listas": 5,
    "preco_min": 109.99,
    "preco_max": 154.99,
    "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-g-90-unidades/p",
@@ -6466,7 +6587,7 @@
      "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
      "serumcorporaldoveniacinamidauniformizador380ml",
      "desodorantecremeserumdove50g",
-     "sabonetedovehidratanteserumpump547ml",
+     "saboneteliquidodovehidratacaoserumpump547ml",
      "dovebondrepairpeptideo",
      "dovereconstrucaoaminoacido",
      "saboneteliquidodoveoleobanhoglicerinado240ml"
@@ -6521,7 +6642,7 @@
     },
     {
      "loja": "Amazon",
-     "melhor_posicao": 11,
+     "melhor_posicao": 10,
      "categoria": "Cuidados com o cabelo",
      "url": "https://www.amazon.com.br/dp/B07LFGWRC7"
     }
@@ -6556,7 +6677,7 @@
     "n_semana": 0,
     "farmacias_semana": []
    },
-   "pontos": 17.63,
+   "pontos": 17.83,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
@@ -6564,6 +6685,95 @@
    "var_posicoes": 0,
    "hoje": true,
    "pos": 26
+  },
+  {
+   "chave": "pampers|pants|fralda|xxg|74un",
+   "nome": "Fralda Pampers Pants Ajuste Total Tamanho XXG 74 Unidades",
+   "marca": "Pampers",
+   "linha": "pants",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 2,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
+    },
+    {
+     "loja": "Pague Menos",
+     "melhor_posicao": 3,
+     "categoria": "Infantil (fraldas)",
+     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxg-74-unidades-pacote-economico/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 3,
+     "categoria": "Fraldas descartáveis",
+     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 10,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/fralda-pants-ajuste-total-tamanho-xxg-74-unidades-pampers/p/MLB69621080"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Drogaria Pacheco · Fraldas descartáveis",
+    "Drogaria São Paulo · Fraldas descartáveis",
+    "Mercado Livre · Bebês",
+    "Pague Menos · Infantil (fraldas)"
+   ],
+   "n_listas": 4,
+   "preco_min": 123.0,
+   "preco_max": 154.99,
+   "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 3,
+    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
+    "redes": [
+     "Farmácia Preço Popular",
+     "Farmácia Safira",
+     "Preço Popular"
+    ],
+    "chaves": [
+     "fraldapampersconfortsecgsuper60unfortebag",
+     "fraldapampersconfortsecmsuper70unfortebag",
+     "fraldapampersconfortsecpsuper72unfortebag",
+     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
+     "fraldapampersconfortsecxxxgsuper44unfortebag",
+     "fraldapampersconfortsecfortebag72un",
+     "fraldapamperssupersequinhababysharkg60un",
+     "fraldapamperssupersequinhababysharkm68un",
+     "fraldapamperssupersequinhababysharkxg56un",
+     "fraldapamperssupersequinhababysharkxxg50un",
+     "fraldapampersconfortsecxxxg44un",
+     "fraldapamperspremiumcarern36un",
+     "fraldapamperssupersequinhag34un",
+     "fraldapamperssupersequinham40un",
+     "fraldapamperssupersequinhap42un"
+    ],
+    "nomes": [
+     "Fralda Pampers Confort Sec Fortebag 72un",
+     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
+     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
+     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
+     "Fralda Pampers Confort Sec XXXG 44un",
+     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
+    ],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 17.67,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "estavel",
+   "var_posicoes": 0,
+   "hoje": true,
+   "pos": 27
   },
   {
    "chave": "avene|cicalfate|hidratante|20ml",
@@ -6633,7 +6843,7 @@
    "tendencia": "estavel",
    "var_posicoes": 0,
    "hoje": true,
-   "pos": 27
+   "pos": 28
   },
   {
    "chave": "la roche-posay|cicaplast|pomada",
@@ -6670,89 +6880,7 @@
      "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 17.03,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "estavel",
-   "var_posicoes": 0,
-   "hoje": true,
-   "pos": 28
-  },
-  {
-   "chave": "pampers|pants|fralda|xxg|74un",
-   "nome": "Fralda Pampers Pants Ajuste Total Tamanho XXG 74 Unidades",
-   "marca": "Pampers",
-   "linha": "pants",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 2,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
-    },
-    {
-     "loja": "Pague Menos",
-     "melhor_posicao": 3,
-     "categoria": "Infantil (fraldas)",
-     "url": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxg-74-unidades-pacote-economico/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 3,
-     "categoria": "Fraldas descartáveis",
-     "url": "https://www.drogariasaopaulo.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p"
-    }
-   ],
-   "melhor_posicao": 2,
-   "categorias": [
-    "Drogaria Pacheco · Fraldas descartáveis",
-    "Drogaria São Paulo · Fraldas descartáveis",
-    "Pague Menos · Infantil (fraldas)"
-   ],
-   "n_listas": 3,
-   "preco_min": 145.99,
-   "preco_max": 149.99,
-   "url": "https://www.drogariaspacheco.com.br/fralda-pampers-pants-max-ajuste-total-xxg-74-unidades/p",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 3,
-    "selo": "marca em promoção em 3 farmácias de Foz (outro item)",
-    "redes": [
-     "Farmácia Preço Popular",
-     "Farmácia Safira",
-     "Preço Popular"
-    ],
-    "chaves": [
-     "fraldapampersconfortsecgsuper60unfortebag",
-     "fraldapampersconfortsecmsuper70unfortebag",
-     "fraldapampersconfortsecpsuper72unfortebag",
-     "fraldapampersconfortsecxgsuperfortebag58unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxgsuperfortebag56unlevemaispaguemenosespecial",
-     "fraldapampersconfortsecxxxgsuper44unfortebag",
-     "fraldapampersconfortsecfortebag72un",
-     "fraldapamperssupersequinhababysharkg60un",
-     "fraldapamperssupersequinhababysharkm68un",
-     "fraldapamperssupersequinhababysharkxg56un",
-     "fraldapamperssupersequinhababysharkxxg50un",
-     "fraldapampersconfortsecxxxg44un",
-     "fraldapamperspremiumcarern36un",
-     "fraldapamperssupersequinhag34un",
-     "fraldapamperssupersequinham40un",
-     "fraldapamperssupersequinhap42un"
-    ],
-    "nomes": [
-     "Fralda Pampers Confort Sec Fortebag 72un",
-     "Fralda Pampers Confort Sec G Super Com 60 Unidades Fortebag",
-     "Fralda Pampers Confort Sec M Super Com 70 Unidades Fortebag",
-     "Fralda Pampers Confort Sec P Super Com 72 Unidades Fortebag",
-     "Fralda Pampers Confort Sec XXXG 44un",
-     "Fralda Pampers Confort Sec Xg Super Fortebag Com 58 Unidades Leve Mais  Pague Menos Especial"
-    ],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 16.97,
+   "pontos": 17.07,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
@@ -6800,6 +6928,8 @@
      "Nissei"
     ],
     "chaves": [
+     "serumfacialneutrogenahydroboost30ml",
+     "gellimpezaneutrogenahydroboost300ml",
      "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
      "hidratantefacialneutrogenahydroboostwatergel50g",
      "hidratantefacialneutrogenahydroboostwatergel50grefil",
@@ -6808,6 +6938,7 @@
     ],
     "nomes": [
      "Gel Hidratante De Limpeza Neutrogena Hydro Boost 300ml",
+     "Gel de limpeza Neutrogena Hydro Boost 300ml",
      "Hidratante Facial Neutrogena Hydro Boost Water Gel 50g",
      "Hidratante Facial Neutrogena Hydro Boost Water Gel 50g Refil",
      "Protetor facial Neutrogena Sun Fresh Hydro Boost sem cor FPS50 40ml",
@@ -6879,12 +7010,12 @@
      "Farmácia Preço Popular (CLAMED)"
     ]
    },
-   "pontos": 15.67,
+   "pontos": 16.2,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
    "tendencia": "sobe",
-   "var_posicoes": 6,
+   "var_posicoes": 8,
    "hoje": true,
    "pos": 31
   },
@@ -6951,6 +7082,77 @@
    "pos": 32
   },
   {
+   "chave": "neutrogena|sun fresh|protetor solar|fps70|40g",
+   "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não…",
+   "marca": "Neutrogena",
+   "linha": "sun fresh",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 2,
+     "categoria": "Protetores solares",
+     "url": "https://www.amazon.com.br/dp/B08NVMP2YZ"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 12,
+     "categoria": "Protetores solares",
+     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-neutrogena-sun-fresh-derm-care-fps70-40g/p"
+    }
+   ],
+   "melhor_posicao": 2,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com a pele",
+    "Amazon · Protetores solares",
+    "Drogaria São Paulo · Protetores solares"
+   ],
+   "n_listas": 4,
+   "preco_min": 38.0,
+   "preco_max": 83.99,
+   "url": "https://www.amazon.com.br/dp/B08NVMP2YZ",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 14,
+    "selo": "14 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Bem Estar",
+     "Farmácia Preço Popular",
+     "Nissei"
+    ],
+    "chaves": [
+     "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
+     "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
+     "protetorsolarneutrogenasunfreshfps90200ml",
+     "neutrogenasunfreshprotetorsolar200mlfps7040gfps70facialespecial",
+     "protetorsolarneutrogenasunfreshfps50200ml",
+     "protetorsolarneutrogenasunfreshfps70200ml",
+     "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
+    ],
+    "nomes": [
+     "Neutrogena Sun Fresh Protetor Solar 200ml Fps70 + 40g Fps70 Facial  Especial",
+     "Protetor Solar Neutrogena Sun Fresh Fps50 200ml",
+     "Protetor Solar Neutrogena Sun Fresh Fps70 200ml",
+     "Protetor facial Neutrogena Sun Fresh Derm Care sem cor FPS70 40g",
+     "Protetor facial Neutrogena Sun Fresh Hydro Boost sem cor FPS50 40ml",
+     "Protetor solar Neutrogena Sun Fresh Derm Care FPS70 com cor 40g"
+    ],
+    "n_semana": 2,
+    "farmacias_semana": [
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)"
+    ]
+   },
+   "pontos": 15.37,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "sobe",
+   "var_posicoes": 2,
+   "hoje": true,
+   "pos": 33
+  },
+  {
    "chave": "neutrogena||hidratante|400ml",
    "nome": "Hidratante Corporal Neutrogena Body Care Intensive Hidrata & Suaviza, 400ml | Anti-Envelhecimento,…",
    "marca": "Neutrogena",
@@ -7011,7 +7213,7 @@
    "tendencia": "cai",
    "var_posicoes": -2,
    "hoje": true,
-   "pos": 33
+   "pos": 34
   },
   {
    "chave": "mantecorp (epidrat/episol)|episol|protetor solar|fps60|40ml",
@@ -7073,77 +7275,6 @@
    "ultimo": "05/12",
    "tendencia": "estavel",
    "var_posicoes": 0,
-   "hoje": true,
-   "pos": 34
-  },
-  {
-   "chave": "neutrogena|sun fresh|protetor solar|fps70|40g",
-   "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não…",
-   "marca": "Neutrogena",
-   "linha": "sun fresh",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 3,
-     "categoria": "Protetores solares",
-     "url": "https://www.amazon.com.br/dp/B08NVMP2YZ"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 12,
-     "categoria": "Protetores solares",
-     "url": "https://www.drogariasaopaulo.com.br/protetor-solar-facial-neutrogena-sun-fresh-derm-care-fps70-40g/p"
-    }
-   ],
-   "melhor_posicao": 3,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com a pele",
-    "Amazon · Protetores solares",
-    "Drogaria São Paulo · Protetores solares"
-   ],
-   "n_listas": 4,
-   "preco_min": 38.0,
-   "preco_max": 56.89,
-   "url": "https://www.amazon.com.br/dp/B08NVMP2YZ",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 14,
-    "selo": "14 farmácias em promoção em Foz",
-    "redes": [
-     "Farmácia Bem Estar",
-     "Farmácia Preço Popular",
-     "Nissei"
-    ],
-    "chaves": [
-     "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
-     "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
-     "protetorsolarneutrogenasunfreshfps90200ml",
-     "neutrogenasunfreshprotetorsolar200mlfps7040gfps70facialespecial",
-     "protetorsolarneutrogenasunfreshfps50200ml",
-     "protetorsolarneutrogenasunfreshfps70200ml",
-     "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
-    ],
-    "nomes": [
-     "Neutrogena Sun Fresh Protetor Solar 200ml Fps70 + 40g Fps70 Facial  Especial",
-     "Protetor Solar Neutrogena Sun Fresh Fps50 200ml",
-     "Protetor Solar Neutrogena Sun Fresh Fps70 200ml",
-     "Protetor facial Neutrogena Sun Fresh Derm Care sem cor FPS70 40g",
-     "Protetor facial Neutrogena Sun Fresh Hydro Boost sem cor FPS50 40ml",
-     "Protetor solar Neutrogena Sun Fresh Derm Care FPS70 com cor 40g"
-    ],
-    "n_semana": 2,
-    "farmacias_semana": [
-     "Farmácia Preço Popular (CLAMED)",
-     "Nissei (@farmaciasnissei)"
-    ]
-   },
-   "pontos": 15.27,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "sobe",
-   "var_posicoes": 1,
    "hoje": true,
    "pos": 35
   },
@@ -7257,6 +7388,9 @@
      "Nissei"
     ],
     "chaves": [
+     "cremefacialantissinaisneutrogenafacecareintensivefps22100g",
+     "serumfacialneutrogenahydroboost30ml",
+     "gellimpezaneutrogenahydroboost300ml",
      "protetorfacialneutrogenasunfreshdermcaresemcorfps7040g",
      "protetorfacialneutrogenasunfreshhydroboostsemcorfps5040ml",
      "protetorsolarneutrogenasunfreshfps90200ml",
@@ -7276,12 +7410,12 @@
      "protetorsolarneutrogenasunfreshdermcarefps70cor40g"
     ],
     "nomes": [
+     "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
      "Gel Hidratante De Limpeza Neutrogena Hydro Boost 300ml",
+     "Gel de limpeza Neutrogena Hydro Boost 300ml",
      "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Repara  400ml",
      "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Revitaliza  400ml",
-     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Suaviza  400ml",
-     "Hidratante Facial Neutrogena Face Care Antissinais Dia Fps22 - 100g",
-     "Hidratante Facial Neutrogena Face Care Intensive Antissinais Reparador -  100g"
+     "Hidratante Corporal Neutrogena Body Care Intensive Hidrata E Suaviza  400ml"
     ],
     "n_semana": 0,
     "farmacias_semana": []
@@ -7349,6 +7483,88 @@
    "var_posicoes": 2,
    "hoje": true,
    "pos": 38
+  },
+  {
+   "chave": "johnson's|baby|shampoo|400ml",
+   "nome": "Shampoo Infantil Johnson's Baby Regular 400ml",
+   "marca": "Johnson's",
+   "linha": "baby",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 1,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p"
+    },
+    {
+     "loja": "Drogaria São Paulo",
+     "melhor_posicao": 1,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.drogariasaopaulo.com.br/shampoo-johnsons-baby-400ml/p"
+    },
+    {
+     "loja": "Mercado Livre",
+     "melhor_posicao": 14,
+     "categoria": "Bebês",
+     "url": "https://www.mercadolivre.com.br/shampoo-para-bebe-johnsons-baby-de-glicerina-400ml/p/MLB19160770"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 20,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.amazon.com.br/dp/B07DHRPTPB"
+    }
+   ],
+   "melhor_posicao": 1,
+   "categorias": [
+    "Amazon · Cuidados com o cabelo",
+    "Drogaria Pacheco · Cuidados com o cabelo",
+    "Drogaria São Paulo · Cuidados com o cabelo",
+    "Mercado Livre · Bebês"
+   ],
+   "n_listas": 4,
+   "preco_min": 17.59,
+   "preco_max": 22.78,
+   "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p",
+   "promo_foz": {
+    "tipo": "linha",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
+    "redes": [
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "shampoojohnsonsbabycabelosclaros400ml",
+     "shampoojohnsonsbabyregular400ml",
+     "sabonetejohnsonbabyliquido400mlglicerinalavanda",
+     "sabonetejohnsonbabyliquido400mlhorasono",
+     "saboneteliquidojohnsonsbabyglicerinafrutasvermelhas400ml",
+     "saboneteliquidojohnsonsbabybaunilhaglicerina400ml",
+     "saboneteliquidojohnsonsbabycamomila400ml",
+     "saboneteliquidojohnsonsbabycabecaaospes400ml"
+    ],
+    "nomes": [
+     "Sabonete Johnson Baby Liquido 400ml Com Glicerina Lavanda",
+     "Sabonete Johnson Baby Liquido 400ml Hora Do Sono",
+     "Sabonete Liquido Johnson's Baby Com Glicerina Frutas Vermelhas 400ml",
+     "Sabonete Liquido Johnson´s Baby Baunilha Com Glicerina 400ml",
+     "Sabonete Líquido Johnson's Baby Camomila 400ml",
+     "Sabonete Líquido Johnsons Baby Cabeça Aos Pés 400ml"
+    ],
+    "n_semana": 2,
+    "farmacias_semana": [
+     "Coperfarma",
+     "Farmácia Preço Popular (CLAMED)"
+    ]
+   },
+   "pontos": 13.73,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "estavel",
+   "var_posicoes": 0,
+   "hoje": true,
+   "pos": 39
   },
   {
    "chave": "dove|desodorante|desodorante|250ml",
@@ -7420,81 +7636,6 @@
    "tendencia": "sobe",
    "var_posicoes": 1,
    "hoje": true,
-   "pos": 39
-  },
-  {
-   "chave": "johnson's|baby|shampoo|400ml",
-   "nome": "Shampoo Infantil Johnson's Baby Regular 400ml",
-   "marca": "Johnson's",
-   "linha": "baby",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 1,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p"
-    },
-    {
-     "loja": "Drogaria São Paulo",
-     "melhor_posicao": 1,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.drogariasaopaulo.com.br/shampoo-johnsons-baby-400ml/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 20,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.amazon.com.br/dp/B07DHRPTPB"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Cuidados com o cabelo",
-    "Drogaria Pacheco · Cuidados com o cabelo",
-    "Drogaria São Paulo · Cuidados com o cabelo"
-   ],
-   "n_listas": 3,
-   "preco_min": 17.59,
-   "preco_max": 22.78,
-   "url": "https://www.drogariaspacheco.com.br/shampoo-johnsons-baby-400ml/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 2,
-    "selo": "2 farmácias em promoção em Foz",
-    "redes": [
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "shampoojohnsonsbabycabelosclaros400ml",
-     "shampoojohnsonsbabyregular400ml",
-     "sabonetejohnsonbabyliquido400mlglicerinalavanda",
-     "sabonetejohnsonbabyliquido400mlhorasono",
-     "saboneteliquidojohnsonsbabyglicerinafrutasvermelhas400ml",
-     "saboneteliquidojohnsonsbabybaunilhaglicerina400ml",
-     "saboneteliquidojohnsonsbabycamomila400ml",
-     "saboneteliquidojohnsonsbabycabecaaospes400ml"
-    ],
-    "nomes": [
-     "Sabonete Johnson Baby Liquido 400ml Com Glicerina Lavanda",
-     "Sabonete Johnson Baby Liquido 400ml Hora Do Sono",
-     "Sabonete Liquido Johnson's Baby Com Glicerina Frutas Vermelhas 400ml",
-     "Sabonete Liquido Johnson´s Baby Baunilha Com Glicerina 400ml",
-     "Sabonete Líquido Johnson's Baby Camomila 400ml",
-     "Sabonete Líquido Johnsons Baby Cabeça Aos Pés 400ml"
-    ],
-    "n_semana": 2,
-    "farmacias_semana": [
-     "Coperfarma",
-     "Farmácia Preço Popular (CLAMED)"
-    ]
-   },
-   "pontos": 13.23,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "estavel",
-   "var_posicoes": 0,
-   "hoje": true,
    "pos": 40
   },
   {
@@ -7559,6 +7700,52 @@
    "var_posicoes": 0,
    "hoje": true,
    "pos": 41
+  },
+  {
+   "chave": "cerave||hidratante",
+   "nome": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
+   "marca": "CeraVe",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 3,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.amazon.com.br/dp/B07RK4HST7"
+    }
+   ],
+   "melhor_posicao": 3,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Corpo e banho",
+    "Amazon · Cuidados com a pele",
+    "Amazon · Dermocosméticos"
+   ],
+   "n_listas": 4,
+   "preco_min": 94.95,
+   "preco_max": 96.2,
+   "url": "https://www.amazon.com.br/dp/B07RK4HST7",
+   "promo_foz": {
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "promovido em Foz nos últimos 7 dias (2 farmácias), hoje não",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
+    "n_semana": 2,
+    "farmacias_semana": [
+     "Panvel (@panvelfarmacias)",
+     "São João (@farmaciassaojoao)"
+    ]
+   },
+   "pontos": 12.5,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "sobe",
+   "var_posicoes": 2,
+   "hoje": true,
+   "pos": 42
   },
   {
    "chave": "pampers|pants|fralda|xxxg|66un",
@@ -7640,7 +7827,7 @@
    "tendencia": "estavel",
    "var_posicoes": 0,
    "hoje": true,
-   "pos": 42
+   "pos": 43
   },
   {
    "chave": "rexona||desodorante|150ml",
@@ -7738,7 +7925,7 @@
    "tendencia": "sobe",
    "var_posicoes": 3,
    "hoje": true,
-   "pos": 43
+   "pos": 44
   },
   {
    "chave": "dove||serum|110ml",
@@ -7784,7 +7971,7 @@
      "hidratantedoveproretinol380mlserum",
      "serumcorporaldoveniacinamidauniformizador380ml",
      "desodorantecremeserumdove50g",
-     "sabonetedovehidratanteserumpump547ml"
+     "saboneteliquidodovehidratacaoserumpump547ml"
     ],
     "nomes": [
      "Desodorante creme sérum Dove 50g",
@@ -7792,7 +7979,7 @@
      "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
      "Hidratante Dove Pro Ceramidas 380ml Serum",
      "Hidratante Dove Pro Retinol 380ml Serum",
-     "Sabonete Dove Hidratante Sérum pump 547ml"
+     "Sabonete líquido Dove Hidratação Sérum pump 547ml"
     ],
     "n_semana": 2,
     "farmacias_semana": [
@@ -7806,99 +7993,6 @@
    "ultimo": "05/12",
    "tendencia": "cai",
    "var_posicoes": -8,
-   "hoje": true,
-   "pos": 44
-  },
-  {
-   "chave": "dove||shampoo|350ml|kit",
-   "nome": "Kit Shampoo Dove Nutrição+ Tri-Óleos Expert em Danos 350ml + Condicionador Dove Nutrição+ Tri-Óleos Expert…",
-   "marca": "Dove",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Drogal",
-     "melhor_posicao": 4,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.drogal.com.br/kit-shampoo-dove-nutricao-tri-oleos-expert-em-danos-350ml-condicionador-dove-nutricao-tri-oleos-expert-em-danos-175ml/p"
-    },
-    {
-     "loja": "Farmácia Indiana",
-     "melhor_posicao": 11,
-     "categoria": "Beleza",
-     "url": "https://www.farmaciaindiana.com.br/kit-dove-cachos-ativos-biotina-shampoo-350ml-condicionador-175ml/p"
-    },
-    {
-     "loja": "Americanas",
-     "melhor_posicao": 14,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.americanas.com.br/kit-shampoo-e-condicionador-dove--uv-repair-8x350ml-150ml/p"
-    }
-   ],
-   "melhor_posicao": 4,
-   "categorias": [
-    "Americanas · Cuidados com o cabelo",
-    "Drogal · Cuidados com o cabelo",
-    "Farmácia Indiana · Beleza"
-   ],
-   "n_listas": 3,
-   "preco_min": 21.99,
-   "preco_max": 29.89,
-   "url": "https://www.drogal.com.br/kit-shampoo-dove-nutricao-tri-oleos-expert-em-danos-350ml-condicionador-dove-nutricao-tri-oleos-expert-em-danos-175ml/p",
-   "promo_foz": {
-    "tipo": "marca",
-    "n_farmacias": 4,
-    "selo": "marca em promoção em 4 farmácias de Foz (outro item)",
-    "redes": [
-     "Drogaria Maiis Brasil",
-     "Farma D",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "sabonetedovebarra90grervadocecamomila",
-     "hidratantedovehialuronico380mlserum",
-     "hidratantedovepantenol380mlserumsemperfume",
-     "hidratantedoveproceramidas380mlserum",
-     "hidratantedoveproretinol380mlserum",
-     "sabonetedoveantistressaguamicelar90g",
-     "sabonetedovebarra90grcuidadoantibac",
-     "sabonetedovebarra90grpelesensivel",
-     "sabonetedovebarra6ervadoce90grespecial",
-     "sabonetedovebarra6karitebaunilha90grespecial",
-     "sabonetedovebarra6x90grcuidadoantibacespecial",
-     "sabonetedovebarra6x90grpelesensivelespecial",
-     "sabonetedovedeliciouscarekarite90g",
-     "sabonetedovegofreshrevigorante90g",
-     "sabonetedoveoriginal90g",
-     "sabonetedoveoriginal6un90g",
-     "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
-     "serumcorporaldoveniacinamidauniformizador380ml",
-     "desodorantecremeserumdove50g",
-     "sabonetedovehidratanteserumpump547ml",
-     "dovebondrepairpeptideo",
-     "dovereconstrucaoaminoacido",
-     "saboneteliquidodoveoleobanhoglicerinado240ml"
-    ],
-    "nomes": [
-     "Desodorante creme sérum Dove 50g",
-     "Dove Bond Repair Peptídeo",
-     "Dove Reconstrução Aminoácido",
-     "Hidratante Dove Hialuronico 380ml Serum",
-     "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
-     "Hidratante Dove Pro Ceramidas 380ml Serum"
-    ],
-    "n_semana": 3,
-    "farmacias_semana": [
-     "Nissei (@farmaciasnissei)",
-     "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)",
-     "São João (@farmaciassaojoao)"
-    ]
-   },
-   "pontos": 12.23,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "cai",
-   "var_posicoes": -2,
    "hoje": true,
    "pos": 45
   },
@@ -7967,7 +8061,7 @@
      "Nissei (@farmaciasnissei)"
     ]
    },
-   "pontos": 12.2,
+   "pontos": 12.23,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
@@ -7977,40 +8071,155 @@
    "pos": 46
   },
   {
-   "chave": "cerave||hidratante",
-   "nome": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
-   "marca": "CeraVe",
+   "chave": "dove||shampoo|350ml|kit",
+   "nome": "Kit Shampoo Dove Nutrição+ Tri-Óleos Expert em Danos 350ml + Condicionador Dove Nutrição+ Tri-Óleos Expert…",
+   "marca": "Dove",
    "linha": "",
    "lojas": [
     {
-     "loja": "Amazon",
-     "melhor_posicao": 3,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.amazon.com.br/dp/B07RK4HST7"
+     "loja": "Drogal",
+     "melhor_posicao": 4,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.drogal.com.br/kit-shampoo-dove-nutricao-tri-oleos-expert-em-danos-350ml-condicionador-dove-nutricao-tri-oleos-expert-em-danos-175ml/p"
+    },
+    {
+     "loja": "Farmácia Indiana",
+     "melhor_posicao": 11,
+     "categoria": "Beleza",
+     "url": "https://www.farmaciaindiana.com.br/kit-dove-cachos-ativos-biotina-shampoo-350ml-condicionador-175ml/p"
+    },
+    {
+     "loja": "Americanas",
+     "melhor_posicao": 14,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.americanas.com.br/kit-shampoo-e-condicionador-dove--uv-repair-8x350ml-150ml/p"
     }
    ],
-   "melhor_posicao": 3,
+   "melhor_posicao": 4,
    "categorias": [
-    "Amazon · Beleza (departamento)",
+    "Americanas · Cuidados com o cabelo",
+    "Drogal · Cuidados com o cabelo",
+    "Farmácia Indiana · Beleza"
+   ],
+   "n_listas": 3,
+   "preco_min": 21.99,
+   "preco_max": 29.89,
+   "url": "https://www.drogal.com.br/kit-shampoo-dove-nutricao-tri-oleos-expert-em-danos-350ml-condicionador-dove-nutricao-tri-oleos-expert-em-danos-175ml/p",
+   "promo_foz": {
+    "tipo": "marca",
+    "n_farmacias": 4,
+    "selo": "marca em promoção em 4 farmácias de Foz (outro item)",
+    "redes": [
+     "Drogaria Maiis Brasil",
+     "Farma D",
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "sabonetedovebarra90grervadocecamomila",
+     "hidratantedovehialuronico380mlserum",
+     "hidratantedovepantenol380mlserumsemperfume",
+     "hidratantedoveproceramidas380mlserum",
+     "hidratantedoveproretinol380mlserum",
+     "sabonetedoveantistressaguamicelar90g",
+     "sabonetedovebarra90grcuidadoantibac",
+     "sabonetedovebarra90grpelesensivel",
+     "sabonetedovebarra6ervadoce90grespecial",
+     "sabonetedovebarra6karitebaunilha90grespecial",
+     "sabonetedovebarra6x90grcuidadoantibacespecial",
+     "sabonetedovebarra6x90grpelesensivelespecial",
+     "sabonetedovedeliciouscarekarite90g",
+     "sabonetedovegofreshrevigorante90g",
+     "sabonetedoveoriginal90g",
+     "sabonetedoveoriginal6un90g",
+     "saboneteembarradovecuidadoindulgenteleitecocojasmin90g",
+     "serumcorporaldoveniacinamidauniformizador380ml",
+     "desodorantecremeserumdove50g",
+     "saboneteliquidodovehidratacaoserumpump547ml",
+     "dovebondrepairpeptideo",
+     "dovereconstrucaoaminoacido",
+     "saboneteliquidodoveoleobanhoglicerinado240ml"
+    ],
+    "nomes": [
+     "Desodorante creme sérum Dove 50g",
+     "Dove Bond Repair Peptídeo",
+     "Dove Reconstrução Aminoácido",
+     "Hidratante Dove Hialuronico 380ml Serum",
+     "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
+     "Hidratante Dove Pro Ceramidas 380ml Serum"
+    ],
+    "n_semana": 3,
+    "farmacias_semana": [
+     "Nissei (@farmaciasnissei)",
+     "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)",
+     "São João (@farmaciassaojoao)"
+    ]
+   },
+   "pontos": 12.23,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "cai",
+   "var_posicoes": -2,
+   "hoje": true,
+   "pos": 47
+  },
+  {
+   "chave": "bepantol|derma|hidratante|30g",
+   "nome": "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal a Seca 30g",
+   "marca": "Bepantol",
+   "linha": "derma",
+   "lojas": [
+    {
+     "loja": "Drogaria Pacheco",
+     "melhor_posicao": 10,
+     "categoria": "Dermocosméticos",
+     "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p"
+    },
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 11,
+     "categoria": "Corpo e banho",
+     "url": "https://www.amazon.com.br/dp/B07Y38NFPS"
+    },
+    {
+     "loja": "Drogal",
+     "melhor_posicao": 11,
+     "categoria": "Cuidados com a pele",
+     "url": "https://www.drogal.com.br/creme-hidratante-bepantol-derma-toque-seco-oil-free-30g/p"
+    }
+   ],
+   "melhor_posicao": 10,
+   "categorias": [
     "Amazon · Corpo e banho",
     "Amazon · Cuidados com a pele",
-    "Amazon · Dermocosméticos"
+    "Drogal · Cuidados com a pele",
+    "Drogaria Pacheco · Dermocosméticos"
    ],
    "n_listas": 4,
-   "preco_min": 94.95,
-   "preco_max": 96.2,
-   "url": "https://www.amazon.com.br/dp/B07RK4HST7",
+   "preco_min": 27.51,
+   "preco_max": 33.8,
+   "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p",
    "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "promovido em Foz nos últimos 7 dias (2 farmácias), hoje não",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 2,
+    "tipo": "linha",
+    "n_farmacias": 22,
+    "selo": "22 farmácias em promoção em Foz",
+    "redes": [
+     "Coperfarma",
+     "Farmácia Preço Popular"
+    ],
+    "chaves": [
+     "bepantoldermacreme20g",
+     "cremehidratantebepantoldermatoquesecooilfreepelenormalseca30g"
+    ],
+    "nomes": [
+     "Bepantol Derma Creme 20g",
+     "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal A Seca  30g"
+    ],
+    "n_semana": 3,
     "farmacias_semana": [
-     "Panvel (@panvelfarmacias)",
-     "São João (@farmaciassaojoao)"
+     "Coperfarma",
+     "Farmácia Preço Popular (CLAMED)",
+     "Nissei (@farmaciasnissei)"
     ]
    },
    "pontos": 12.17,
@@ -8018,9 +8227,9 @@
    "primeiro": "30/11",
    "ultimo": "05/12",
    "tendencia": "sobe",
-   "var_posicoes": 2,
+   "var_posicoes": 1,
    "hoje": true,
-   "pos": 47
+   "pos": 48
   },
   {
    "chave": "phebo||sabonete|100g",
@@ -8094,7 +8303,7 @@
    "tendencia": "sobe",
    "var_posicoes": 3,
    "hoje": true,
-   "pos": 48
+   "pos": 49
   },
   {
    "chave": "dove|hidratante|serum|380ml",
@@ -8134,29 +8343,25 @@
    "url": "https://www.farmaciaindiana.com.br/serum-hidratante-corporal-dove-niacinamida-uniformizador-380ml/p",
    "promo_foz": {
     "tipo": "linha",
-    "n_farmacias": 3,
-    "selo": "3 farmácias em promoção em Foz",
+    "n_farmacias": 2,
+    "selo": "2 farmácias em promoção em Foz",
     "redes": [
-     "Farma D",
      "Farmácia Preço Popular"
     ],
     "chaves": [
      "hidratantedovehialuronico380mlserum",
      "hidratantedovepantenol380mlserumsemperfume",
      "hidratantedoveproceramidas380mlserum",
-     "hidratantedoveproretinol380mlserum",
-     "sabonetedovehidratanteserumpump547ml"
+     "hidratantedoveproretinol380mlserum"
     ],
     "nomes": [
      "Hidratante Dove Hialuronico 380ml Serum",
      "Hidratante Dove Pantenol 380ml Serum Sem Perfume",
      "Hidratante Dove Pro Ceramidas 380ml Serum",
-     "Hidratante Dove Pro Retinol 380ml Serum",
-     "Sabonete Dove Hidratante Sérum pump 547ml"
+     "Hidratante Dove Pro Retinol 380ml Serum"
     ],
-    "n_semana": 2,
+    "n_semana": 1,
     "farmacias_semana": [
-     "Farma D (@farmadfoz)",
      "Farmácia Preço Popular (CLAMED)"
     ]
    },
@@ -8167,7 +8372,7 @@
    "tendencia": "estavel",
    "var_posicoes": 0,
    "hoje": true,
-   "pos": 49
+   "pos": 50
   },
   {
    "chave": "l'oreal paris (elseve)||shampoo|375ml|kit",
@@ -8232,74 +8437,6 @@
    "ultimo": "05/12",
    "tendencia": "estavel",
    "var_posicoes": 0,
-   "hoje": true,
-   "pos": 50
-  },
-  {
-   "chave": "bepantol|derma|hidratante|30g",
-   "nome": "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal a Seca 30g",
-   "marca": "Bepantol",
-   "linha": "derma",
-   "lojas": [
-    {
-     "loja": "Drogaria Pacheco",
-     "melhor_posicao": 10,
-     "categoria": "Dermocosméticos",
-     "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p"
-    },
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 11,
-     "categoria": "Corpo e banho",
-     "url": "https://www.amazon.com.br/dp/B07Y38NFPS"
-    },
-    {
-     "loja": "Drogal",
-     "melhor_posicao": 11,
-     "categoria": "Cuidados com a pele",
-     "url": "https://www.drogal.com.br/creme-hidratante-bepantol-derma-toque-seco-oil-free-30g/p"
-    }
-   ],
-   "melhor_posicao": 10,
-   "categorias": [
-    "Amazon · Corpo e banho",
-    "Amazon · Cuidados com a pele",
-    "Drogal · Cuidados com a pele",
-    "Drogaria Pacheco · Dermocosméticos"
-   ],
-   "n_listas": 4,
-   "preco_min": 27.51,
-   "preco_max": 33.8,
-   "url": "https://www.drogariaspacheco.com.br/creme-hidratante-bepantol-toque-seco-30gr-bayer-atual/p",
-   "promo_foz": {
-    "tipo": "linha",
-    "n_farmacias": 22,
-    "selo": "22 farmácias em promoção em Foz",
-    "redes": [
-     "Coperfarma",
-     "Farmácia Preço Popular"
-    ],
-    "chaves": [
-     "bepantoldermacreme20g",
-     "cremehidratantebepantoldermatoquesecooilfreepelenormalseca30g"
-    ],
-    "nomes": [
-     "Bepantol Derma Creme 20g",
-     "Creme Hidratante Bepantol Derma Toque Seco Oil Free Pele Normal A Seca  30g"
-    ],
-    "n_semana": 3,
-    "farmacias_semana": [
-     "Coperfarma",
-     "Farmácia Preço Popular (CLAMED)",
-     "Nissei (@farmaciasnissei)"
-    ]
-   },
-   "pontos": 12.0,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "sobe",
-   "var_posicoes": 1,
    "hoje": true,
    "pos": 51
   },
@@ -8429,47 +8566,6 @@
    "pos": 53
   },
   {
-   "chave": "lola cosmetics||leave-in|200ml",
-   "nome": "Danos Vorazes Leave-in 200ml , Lola Cosmetics | Sem enxágue, versão vorazes",
-   "marca": "Lola Cosmetics",
-   "linha": "",
-   "lojas": [
-    {
-     "loja": "Amazon",
-     "melhor_posicao": 1,
-     "categoria": "Cuidados com o cabelo",
-     "url": "https://www.amazon.com.br/dp/B08PPKQTFB"
-    }
-   ],
-   "melhor_posicao": 1,
-   "categorias": [
-    "Amazon · Beleza (departamento)",
-    "Amazon · Cuidados com o cabelo"
-   ],
-   "n_listas": 2,
-   "preco_min": 21.75,
-   "preco_max": 21.75,
-   "url": "https://www.amazon.com.br/dp/B08PPKQTFB",
-   "promo_foz": {
-    "tipo": "nenhum",
-    "n_farmacias": 0,
-    "selo": "ninguém promove em Foz — oportunidade",
-    "redes": [],
-    "chaves": [],
-    "nomes": [],
-    "n_semana": 0,
-    "farmacias_semana": []
-   },
-   "pontos": 11.47,
-   "n_dias": 6,
-   "primeiro": "30/11",
-   "ultimo": "05/12",
-   "tendencia": "sobe",
-   "var_posicoes": 1,
-   "hoje": true,
-   "pos": 54
-  },
-  {
    "chave": "isdin|fusion water|protetor solar|fps60|50ml",
    "nome": "ISDIN Protetor Solar Facial Fusion Water 5 Stars Sem Cor FPS 60-50ml",
    "marca": "ISDIN",
@@ -8517,12 +8613,53 @@
      "São João (@farmaciassaojoao)"
     ]
    },
-   "pontos": 11.47,
+   "pontos": 11.53,
    "n_dias": 6,
    "primeiro": "30/11",
    "ultimo": "05/12",
    "tendencia": "cai",
-   "var_posicoes": -1,
+   "var_posicoes": -2,
+   "hoje": true,
+   "pos": 54
+  },
+  {
+   "chave": "lola cosmetics||leave-in|200ml",
+   "nome": "Danos Vorazes Leave-in 200ml , Lola Cosmetics | Sem enxágue, versão vorazes",
+   "marca": "Lola Cosmetics",
+   "linha": "",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "melhor_posicao": 1,
+     "categoria": "Cuidados com o cabelo",
+     "url": "https://www.amazon.com.br/dp/B08PPKQTFB"
+    }
+   ],
+   "melhor_posicao": 1,
+   "categorias": [
+    "Amazon · Beleza (departamento)",
+    "Amazon · Cuidados com o cabelo"
+   ],
+   "n_listas": 2,
+   "preco_min": 21.75,
+   "preco_max": 21.75,
+   "url": "https://www.amazon.com.br/dp/B08PPKQTFB",
+   "promo_foz": {
+    "tipo": "nenhum",
+    "n_farmacias": 0,
+    "selo": "ninguém promove em Foz — oportunidade",
+    "redes": [],
+    "chaves": [],
+    "nomes": [],
+    "n_semana": 0,
+    "farmacias_semana": []
+   },
+   "pontos": 11.47,
+   "n_dias": 6,
+   "primeiro": "30/11",
+   "ultimo": "05/12",
+   "tendencia": "sobe",
+   "var_posicoes": 1,
    "hoje": true,
    "pos": 55
   },
@@ -8852,5 +8989,5 @@
    "pos": 60
   }
  ],
- "n_7dias": 621
+ "n_7dias": 641
 }

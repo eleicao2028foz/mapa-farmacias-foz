@@ -1,5 +1,5 @@
 {
- "gerado_em": "05/12/2026 08:37 (horário de Brasília)",
+ "gerado_em": "05/12/2026 15:19 (horário de Brasília)",
  "hoje": "2026-12-05",
  "fonte": "/workspace/concorrentes/historico.csv",
  "por_site": {
@@ -32193,35 +32193,6 @@
     "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
    }
   ],
-  "f192": [
-   {
-    "produto": "Nociclin 21 comprimidos",
-    "preco": "8,99",
-    "condicao": "Ofertas dos anticoncepcionais (story); retirada na loja, consultar taxa de entrega; sem preço 'de'",
-    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
-    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4044733543177779995/",
-    "coletado_em": "2026-12-04",
-    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
-   },
-   {
-    "produto": "Previane 21 comprimidos",
-    "preco": "21,99",
-    "condicao": "Ofertas dos anticoncepcionais (story); retirada na loja, consultar taxa de entrega; sem preço 'de'",
-    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
-    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4044733543177779995/",
-    "coletado_em": "2026-12-04",
-    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
-   },
-   {
-    "produto": "Previane 63 comprimidos",
-    "preco": "56,99",
-    "condicao": "Ofertas dos anticoncepcionais (story); retirada na loja, consultar taxa de entrega; sem preço 'de'",
-    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
-    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4044733543177779995/",
-    "coletado_em": "2026-12-04",
-    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
-   }
-  ],
   "f127": [
    {
     "produto": "Protetor solar Ricosol FPS50 190g",
@@ -32721,6 +32692,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f039": [
@@ -32856,6 +32917,96 @@
     "condicao": "Live 72h de ofertas (story); leve 8, pague 6",
     "validade": "04/12 a 06/12/2026",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
@@ -32995,6 +33146,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f041": [
@@ -33130,6 +33371,96 @@
     "condicao": "Live 72h de ofertas (story); leve 8, pague 6",
     "validade": "04/12 a 06/12/2026",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
@@ -33269,6 +33600,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f043": [
@@ -33404,6 +33825,96 @@
     "condicao": "Live 72h de ofertas (story); leve 8, pague 6",
     "validade": "04/12 a 06/12/2026",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
@@ -33543,6 +34054,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f045": [
@@ -33678,6 +34279,96 @@
     "condicao": "Live 72h de ofertas (story); leve 8, pague 6",
     "validade": "04/12 a 06/12/2026",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
@@ -33817,6 +34508,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f047": [
@@ -33954,6 +34735,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f048": [
@@ -34089,6 +34960,96 @@
     "condicao": "Live 72h de ofertas (story); leve 8, pague 6",
     "validade": "04/12 a 06/12/2026",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
@@ -36356,6 +37317,114 @@
     "fonte": "https://www.instagram.com/stories/raiaoficial/4044852573875153602/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Oral-B 3D White Branqueamento",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit escova dental Oral-B Iconic Ultra Macia",
+    "preco": "35,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Escova dental Oral-B Indicator Color Collection",
+    "preco": "23,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Refil escova elétrica Oral-B Pro Precision Clean 4un",
+    "preco": "70,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Leite em pó Ninho Integral Instantâneo 380g",
+    "preco": "24,29",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Protetor solar facial Eucerin Pigment Control Tinted FPS70 Claro 50ml",
+    "preco": "89,90",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit lenço umedecido Needs Baby Camomila 4 pacotes de 44un (leve 4 pague 3)",
+    "preco": "25,94",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Hidratante labial Nivea Cereja Shine 4,8g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Desodorante aerossol Nivea Men Black & White Invisible 48h 200ml",
+    "preco": "18,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme hidratante Nivea lata 29g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Elmex Antiácidos Dual Pack 2x110g",
+    "preco": "39,21",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Beleza Radiante 400ml",
+    "preco": "24,49",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
    }
   ],
   "f024": [
@@ -36421,6 +37490,114 @@
     "fonte": "https://www.instagram.com/stories/raiaoficial/4044852573875153602/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Oral-B 3D White Branqueamento",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit escova dental Oral-B Iconic Ultra Macia",
+    "preco": "35,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Escova dental Oral-B Indicator Color Collection",
+    "preco": "23,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Refil escova elétrica Oral-B Pro Precision Clean 4un",
+    "preco": "70,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Leite em pó Ninho Integral Instantâneo 380g",
+    "preco": "24,29",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Protetor solar facial Eucerin Pigment Control Tinted FPS70 Claro 50ml",
+    "preco": "89,90",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit lenço umedecido Needs Baby Camomila 4 pacotes de 44un (leve 4 pague 3)",
+    "preco": "25,94",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Hidratante labial Nivea Cereja Shine 4,8g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Desodorante aerossol Nivea Men Black & White Invisible 48h 200ml",
+    "preco": "18,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme hidratante Nivea lata 29g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Elmex Antiácidos Dual Pack 2x110g",
+    "preco": "39,21",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Beleza Radiante 400ml",
+    "preco": "24,49",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
    }
   ],
   "f025": [
@@ -36484,6 +37661,114 @@
     "condicao": "Cyber Week Raia – Aproveite seu 13º (story); preço de cada; sem preço 'de'; URL do quadro aproximada",
     "validade": "sem data (ofertas válidas nas lojas, site e app da Drogasil e Raia; sujeitas à disponibilidade)",
     "fonte": "https://www.instagram.com/stories/raiaoficial/4044852573875153602/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Oral-B 3D White Branqueamento",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit escova dental Oral-B Iconic Ultra Macia",
+    "preco": "35,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Escova dental Oral-B Indicator Color Collection",
+    "preco": "23,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Refil escova elétrica Oral-B Pro Precision Clean 4un",
+    "preco": "70,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Leite em pó Ninho Integral Instantâneo 380g",
+    "preco": "24,29",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Protetor solar facial Eucerin Pigment Control Tinted FPS70 Claro 50ml",
+    "preco": "89,90",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit lenço umedecido Needs Baby Camomila 4 pacotes de 44un (leve 4 pague 3)",
+    "preco": "25,94",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Hidratante labial Nivea Cereja Shine 4,8g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Desodorante aerossol Nivea Men Black & White Invisible 48h 200ml",
+    "preco": "18,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme hidratante Nivea lata 29g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Elmex Antiácidos Dual Pack 2x110g",
+    "preco": "39,21",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Beleza Radiante 400ml",
+    "preco": "24,49",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Droga Raia (@raiaoficial)"
    }
@@ -40127,6 +41412,152 @@
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Coperfarma"
    }
+  ],
+  "f192": [
+   {
+    "produto": "Fralda Mamypoko Dia&Noite Jumbo (P46/M34/G30/XG26/XXG22)",
+    "preco": "57,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435119824460771/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Personalidade Baby Plus (P100/M72/G62/XG54/XXG46)",
+    "preco": "54,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435119824460771/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Baby Giga (M80/G72/XG62/XXG52)",
+    "preco": "69,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435119824460771/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Love & Care Jumbo (P28/M26/G24/XG22/XXG20)",
+    "preco": "29,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121673082878/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Love & Care Mega (P56/M52/G48/XG44/XXG40)",
+    "preco": "54,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121673082878/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Love & Care Giga (M78/G72/XG66/XXG56)",
+    "preco": "79,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121673082878/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Babysec Ultrasec Mega (P42/M38/G32/XG30/XXG28)",
+    "preco": "36,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121598186421/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Babysec Ultrasec Hiper (M68/G60/XG56/XXG48)",
+    "preco": "74,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121598186421/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Repopil 21 comprimidos",
+    "preco": "17,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435558510375840/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Repopil 63 comprimidos",
+    "preco": "42,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435558510375840/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Nociclin 21 comprimidos",
+    "preco": "8,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435557411450925/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Previane 21 comprimidos",
+    "preco": "21,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435557411450925/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Previane 63 comprimidos",
+    "preco": "56,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435557411450925/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Drospirenona 3mg + etinilestradiol 0,02mg 24 comprimidos",
+    "preco": "29,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435556924674080/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Drospirenona 3mg + etinilestradiol 0,03mg 21 comprimidos",
+    "preco": "24,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435556924674080/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Drospirenona 3mg + etinilestradiol 0,03mg 63 comprimidos",
+    "preco": "69,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435556924674080/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   }
   ]
  },
  "por_farmacia_radar": {
@@ -40555,35 +41986,6 @@
     "fonte": "https://www.instagram.com/stories/precopopular/",
     "coletado_em": "2026-12-04",
     "farmacia_radar": "Preço Popular (@precopopular)"
-   }
-  ],
-  "Mega Farma (@megafarmaoficialfoz)": [
-   {
-    "produto": "Nociclin 21 comprimidos",
-    "preco": "8,99",
-    "condicao": "Ofertas dos anticoncepcionais (story); retirada na loja, consultar taxa de entrega; sem preço 'de'",
-    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
-    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4044733543177779995/",
-    "coletado_em": "2026-12-04",
-    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
-   },
-   {
-    "produto": "Previane 21 comprimidos",
-    "preco": "21,99",
-    "condicao": "Ofertas dos anticoncepcionais (story); retirada na loja, consultar taxa de entrega; sem preço 'de'",
-    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
-    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4044733543177779995/",
-    "coletado_em": "2026-12-04",
-    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
-   },
-   {
-    "produto": "Previane 63 comprimidos",
-    "preco": "56,99",
-    "condicao": "Ofertas dos anticoncepcionais (story); retirada na loja, consultar taxa de entrega; sem preço 'de'",
-    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
-    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4044733543177779995/",
-    "coletado_em": "2026-12-04",
-    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
    }
   ],
   "Farma D (@farmadfoz)": [
@@ -41242,6 +42644,96 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977664946206249/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme fixador de dentaduras Fixodent Original 21g",
+    "preco": "de 42,90 por 32,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4044977553453196081/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Água micelar Nivea 7 em 1 Efeito Matte 200ml",
+    "preco": "de 29,90 por 26,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460604953128593/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Body 400ml (exceto Q10 e Cuida & Repara)",
+    "preco": "de 28,90 por 22,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada; fragrâncias",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460732233493788/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Creme facial antissinais Neutrogena Face Care Intensive FPS22 100g",
+    "preco": "de 45,95 por 25,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045460851536256202/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Gel de limpeza Neutrogena Hydro Boost 300ml",
+    "preco": "de 110,90 por 69,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581464031613529/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Sérum facial Neutrogena Hydro Boost 30ml",
+    "preco": "de 155,90 por 89,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581698040218278/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Tio Nacho shampoo 415ml + condicionador 200ml",
+    "preco": "de 63,90 por 49,95",
+    "condicao": "Live 72h de ofertas (story); preço de cada",
+    "validade": "04/12 a 06/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045581941234375959/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor corporal FPS50 200ml + protetor infantil Kids FPS60 100ml grátis",
+    "preco": "de 78,90 por 58,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456113473993378/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun Protect & Hidrata FPS50 200ml + 100ml grátis",
+    "preco": "de 78,90 por 52,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456323549902750/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Kit Nivea Sun protetor FPS70 200ml + Beauty Expert FPS60 50g",
+    "preco": "de 87,95 por 68,95",
+    "condicao": "Tempo de Verão (story); preço de cada",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/4045456215135489085/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "São João (@farmaciassaojoao)": [
@@ -41505,6 +42997,114 @@
     "condicao": "Cyber Week Raia – Aproveite seu 13º (story); preço de cada; sem preço 'de'; URL do quadro aproximada",
     "validade": "sem data (ofertas válidas nas lojas, site e app da Drogasil e Raia; sujeitas à disponibilidade)",
     "fonte": "https://www.instagram.com/stories/raiaoficial/4044852573875153602/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Oral-B 3D White Branqueamento",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit escova dental Oral-B Iconic Ultra Macia",
+    "preco": "35,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Escova dental Oral-B Indicator Color Collection",
+    "preco": "23,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Refil escova elétrica Oral-B Pro Precision Clean 4un",
+    "preco": "70,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534325141682732/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Leite em pó Ninho Integral Instantâneo 380g",
+    "preco": "24,29",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Protetor solar facial Eucerin Pigment Control Tinted FPS70 Claro 50ml",
+    "preco": "89,90",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Kit lenço umedecido Needs Baby Camomila 4 pacotes de 44un (leve 4 pague 3)",
+    "preco": "25,94",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Hidratante labial Nivea Cereja Shine 4,8g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045534087962566621/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Desodorante aerossol Nivea Men Black & White Invisible 48h 200ml",
+    "preco": "18,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme hidratante Nivea lata 29g",
+    "preco": "16,99",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Creme dental Elmex Antiácidos Dual Pack 2x110g",
+    "preco": "39,21",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Droga Raia (@raiaoficial)"
+   },
+   {
+    "produto": "Loção hidratante Nivea Beleza Radiante 400ml",
+    "preco": "24,49",
+    "condicao": "Cyber Week Raia (story); preço de cada; sem preço 'de'",
+    "validade": "sem data legível (lojas, site e app Drogasil e Raia; sujeito à disponibilidade)",
+    "fonte": "https://www.instagram.com/stories/raiaoficial/4045535170446228079/",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Droga Raia (@raiaoficial)"
    }
@@ -56010,6 +57610,152 @@
     "fonte": "https://www.precopopular.com.br/suplemento-nutridrink-protein-senior-chocolate-750g/p",
     "coletado_em": "2026-12-05",
     "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   }
+  ],
+  "Mega Farma (@megafarmaoficialfoz)": [
+   {
+    "produto": "Fralda Mamypoko Dia&Noite Jumbo (P46/M34/G30/XG26/XXG22)",
+    "preco": "57,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435119824460771/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Personalidade Baby Plus (P100/M72/G62/XG54/XXG46)",
+    "preco": "54,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435119824460771/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Baby Giga (M80/G72/XG62/XXG52)",
+    "preco": "69,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435119824460771/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Love & Care Jumbo (P28/M26/G24/XG22/XXG20)",
+    "preco": "29,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121673082878/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Love & Care Mega (P56/M52/G48/XG44/XXG40)",
+    "preco": "54,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121673082878/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Mili Love & Care Giga (M78/G72/XG66/XXG56)",
+    "preco": "79,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121673082878/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Babysec Ultrasec Mega (P42/M38/G32/XG30/XXG28)",
+    "preco": "36,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121598186421/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Fralda Babysec Ultrasec Hiper (M68/G60/XG56/XXG48)",
+    "preco": "74,99",
+    "condicao": "Ofertas do bebê (story); sem preço 'de'; consulte taxa de entrega",
+    "validade": "sábado a terça (05/12 a 08/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435121598186421/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Repopil 21 comprimidos",
+    "preco": "17,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435558510375840/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Repopil 63 comprimidos",
+    "preco": "42,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435558510375840/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Nociclin 21 comprimidos",
+    "preco": "8,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435557411450925/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Previane 21 comprimidos",
+    "preco": "21,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435557411450925/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Previane 63 comprimidos",
+    "preco": "56,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435557411450925/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Drospirenona 3mg + etinilestradiol 0,02mg 24 comprimidos",
+    "preco": "29,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435556924674080/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Drospirenona 3mg + etinilestradiol 0,03mg 21 comprimidos",
+    "preco": "24,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435556924674080/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
+   },
+   {
+    "produto": "Drospirenona 3mg + etinilestradiol 0,03mg 63 comprimidos",
+    "preco": "69,99",
+    "condicao": "Ofertas dos anticoncepcionais (story); sem preço 'de'; retirada na loja",
+    "validade": "do dia 1 ao dia 10 (01/12 a 10/12/2026), enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/4045435556924674080/",
+    "coletado_em": "2026-12-05",
+    "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
    }
   ]
  },
