@@ -1,41 +1,79 @@
 {
- "gerado_em": "04/12/2026 15:26",
- "relatorio": "relatorio_2026-12-04_08h.md",
- "titulo": "Radar de concorrentes: sexta-feira, 04/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "05/12/2026 08:34",
+ "relatorio": "relatorio_2026-12-05_08h.md",
+ "titulo": "Radar de concorrentes: sábado, 05/12/2026, 8h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Fraldas no fim de semana: a Preço Popular faz Huggies Máxima Proteção Hiper por R$ 72,90 até 09/12 e a Pampers Confort Sec Fortebag por R$ 89,90. Online, a Huggies Máxima Proteção custa de R$ 99,07 a R$ 142,99 em 5 listas (https://www.drogariaspacheco.com.br/fralda-descartavel-infantil-huggies-supreme-care-g-92-unidades/p). Um preço claro de fralda na entrada da loja evita perder a mãe para o story.",
+   "texto": "Dipirona e analgésicos no fim de semana: o Mini Preço faz dipirona 1 g com 10 por R$ 8,99, e a Três Lagoas faz Maxalgina por R$ 4,99 e Resfegripe e Tyflen por R$ 9,99 até amanhã (06/12). Uma dipirona 1 g FARMAIS abaixo de R$ 8,99, com etiqueta visível, segura o cliente do sábado.",
    "itens": [
     {
-     "nome": "Preço Popular faz Huggies Máxima Proteção Hiper",
-     "valor_citado": "72,90"
+     "nome": "Três Lagoas faz Maxalgina",
+     "valor_citado": "4,99"
     },
     {
-     "nome": "Pampers Confort Sec Fortebag",
-     "valor_citado": "89,90"
+     "nome": "Tyflen",
+     "valor_citado": "9,99"
+    },
+    {
+     "nome": "dipirona 1 g FARMAIS",
+     "valor_citado": "8,99"
     }
    ]
   },
   {
-   "texto": "Protetor solar: a Nissei põe a série Tempo de Verão até 15/12 e o Principia PS-01 é o campeão online, em 6 listas de R$ 38,99 a R$ 48,99 (https://www.amazon.com.br/dp/B0CTR4FL63). A Nissei cobrava R$ 43,90 levando 2 (ontem). Um Principia PS-01 FARMAIS até R$ 43,90 acompanha.",
-   "itens": []
-  },
-  {
-   "texto": "Repelente: a Masterfarma faz OFF! Family a R$ 19,99, o Xô Inseto spray no site da Preço Popular está em R$ 21,35 (nº 1 em Beleza e proteção) (https://www.precopopular.com.br/repelente-xo-inseto-15--deet-spray-200ml/p) e a loção OFF! Family é a nº 1 da Tamoio, a R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Repelente na entrada por até R$ 19,99 fica abaixo do preço de rua do site da Preço Popular (R$ 20,44 a R$ 21,86).",
+   "texto": "Repelente no verão: Farma D (até hoje) e Masterfarma fazem o Xô Inseto 200 ml por R$ 14,99; a Masterfarma faz o OFF! Family por R$ 19,99. Online, o Xô spray custa R$ 21,35 na Preço Popular (https://www.precopopular.com.br/repelente-xo-inseto-15--deet-spray-200ml/p) e a loção OFF! Family R$ 15,38 na Tamoio. Um repelente FARMAIS a R$ 14,99 a partir de segunda ocupa o espaço que a Farma D deixa.",
    "itens": [
     {
-     "nome": "Masterfarma faz OFF! Family",
+     "nome": "Masterfarma fazem o Xô Inseto 200 ml",
+     "valor_citado": "14,99"
+    },
+    {
+     "nome": "Masterfarma faz o OFF! Family",
      "valor_citado": "19,99"
+    },
+    {
+     "nome": "Xô spray",
+     "valor_citado": "21,35"
+    },
+    {
+     "nome": "repelente FARMAIS",
+     "valor_citado": "14,99"
     }
    ]
   },
   {
-   "texto": "Cicaplast Baume B5+ (La Roche-Posay): é nº 1 de dermo na Amazon, na Pacheco e na Preço Popular (20 ml de R$ 39,04 a R$ 58,99) (https://www.precopopular.com.br/creme-hidratante-multirreparador-la-roche-posay-cicaplast-baume-b5--20ml/p). Nenhuma concorrente de Foz promove hoje: dá para destacar na vitrine.",
+   "texto": "Desodorante aerossol \"leve 2\": a Nissei faz o Nivea 150 ml por R$ 14,95 (ou R$ 9,48 cada no kit com 2), a São João o Bozzano/Monange 200 ml por R$ 8,99 e a Farma D o Monange 150 ml por R$ 9,99. O nº 1 em higiene na Pague Menos é o Dove aerossol 150 ml, a R$ 20,99 (https://www.paguemenos.com.br/desodorante-dove-original-aer-89g/p). Um aerossol de marca por até R$ 9,99 levando 2 é preço de vitrine.",
+   "itens": [
+    {
+     "nome": "Nissei faz o Nivea 150 ml",
+     "valor_citado": "14,95"
+    },
+    {
+     "nome": "São João o Bozzano/Monange 200 ml",
+     "valor_citado": "8,99"
+    },
+    {
+     "nome": "Farma D o Monange 150 ml",
+     "valor_citado": "9,99"
+    }
+   ]
+  },
+  {
+   "texto": "Protetor Principia PS-01 FPS 60: é o campeão online, em 9 listas de 7 sites, de R$ 40,37 a R$ 49,59 (https://www.amazon.com.br/dp/B0CTR4FL63). A Farma D tirou o PS-01 do story hoje. Um PS-01 FARMAIS até R$ 43,90 fica sozinho em Foz.",
    "itens": []
   },
   {
-   "texto": "Fralda Pampers Pants Ajuste Total: aparece em 4 listas online, de R$ 119,90 a R$ 149,99 (https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xg-82-unidades-pacote-economico/p), e nenhuma concorrente de Foz promove essa linha hoje. Uma Pants FARMAIS por até R$ 119,90 entra sozinha.",
-   "itens": []
+   "texto": "Dermo reparador: a Raia faz o Avène Cicalfate+ 20 ml por R$ 39,99, o mesmo preço da Amazon, da Pacheco e da Drogaria São Paulo. O Epidrat Calm B5 20 ml sai por R$ 29,90 na Farma D (só até hoje) contra R$ 41,99 na Pague Menos (https://www.paguemenos.com.br/epidrat-calm-b5-20ml/p). Um \"kit pele sensível\" com Epidrat e Cicaplast, que ninguém promove em Foz, pode ser o destaque da semana.",
+   "itens": [
+    {
+     "nome": "Raia faz o Avène Cicalfate+ 20 ml",
+     "valor_citado": "39,99"
+    },
+    {
+     "nome": "Epidrat Calm B5 20 ml",
+     "valor_citado": "29,90"
+    }
+   ]
   }
  ]
 }
