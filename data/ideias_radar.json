@@ -1,63 +1,68 @@
 {
- "gerado_em": "07/12/2026 15:32",
- "relatorio": "relatorio_2026-12-07_08h.md",
- "titulo": "Radar de concorrentes: segunda-feira, 07/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "08/12/2026 08:26",
+ "relatorio": "relatorio_2026-12-07_15h.md",
+ "titulo": "Radar de concorrentes: segunda-feira, 07/12/2026, 15h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Repelente na semana de calor: a Nissei faz a loção Xô Inseto 200 ml por R$ 18,95 e a Kids por R$ 13,95 até 15/12, e a Preço Popular cobra R$ 21,12 na loção (https://www.precopopular.com.br/repelente-xo-inseto-locao-200ml/p). Online, a OFF! Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Xô Inseto ou OFF! FARMAIS por até R$ 17,90 na vitrine das 4 lojas.",
+   "texto": "Huggies XG 82: a São João faz por R$ 109,90 só no site e no app até 13/12, e a Preço Popular faz por R$ 110,90. Online, a Tamoio tem a partir de R$ 99,07 (https://www.drogariastamoio.com.br/fra-huggies-sup-cr-max-82un-1/p). Um Huggies XG 82 FARMAIS por R$ 104,90 no balcão fica abaixo das duas sem exigir app.",
    "itens": [
     {
-     "nome": "Kids",
-     "valor_citado": "13,95"
+     "nome": "São João faz",
+     "valor_citado": "109,90"
+    },
+    {
+     "nome": "Preço Popular faz",
+     "valor_citado": "110,90"
+    },
+    {
+     "nome": "Tamoio tem",
+     "valor_citado": "99,07"
+    },
+    {
+     "nome": "Huggies XG 82 FARMAIS",
+     "valor_citado": "104,90"
     }
    ]
   },
   {
-   "texto": "Fralda depois de terça: a Mili Baby Giga da Mega Farma por R$ 69,99 sai em 08/12, e a Coperfarma segue com ela por R$ 69,90. O Huggies XG 82 está por R$ 110,90 na Preço Popular (https://www.precopopular.com.br/fralda-huggies-xg-maxima-protecao-82-unidades/p) e, online, a partir de R$ 99,07 (https://www.drogariastamoio.com.br/fra-huggies-sup-cr-max-82un-1/p). Uma Mili Baby Giga FARMAIS por R$ 67,90 a partir de quarta é o menor preço de Foz.",
+   "texto": "Fralda depois de amanhã: a Mili Baby Giga da Mega Farma por R$ 69,99 vence em 08/12. A Preço Popular baixou as Pampers Baby Shark para R$ 64,90 (link no item 4). Uma Mili ou Babysec FARMAIS por até R$ 64,90 a partir de quarta disputa com a Pampers mais barata de Foz.",
    "itens": [
     {
      "nome": "Mili Baby Giga da Mega Farma",
      "valor_citado": "69,99"
-    },
-    {
-     "nome": "Huggies XG 82",
-     "valor_citado": "110,90"
-    },
-    {
-     "nome": "Mili Baby Giga FARMAIS",
-     "valor_citado": "67,90"
     }
    ]
   },
   {
-   "texto": "Cicaplast Baume B5+: é nº 1 na Amazon por R$ 79,89 (https://www.amazon.com.br/dp/B072MK7BN2) e está em 4 sites, com o de 20 ml de R$ 39,04 a R$ 58,99. Nenhuma concorrente de Foz promove, então uma oferta FARMAIS do B5+ 20 ml chega sem concorrência.",
+   "texto": "Desodorante aerossol: a Nissei faz Nivea 150 ml por R$ 14,95 até 13/12, a Coperfarma faz Rexona por R$ 14,90 e a São João cobra R$ 21,90 no Rexona. Desodorante aerossol FARMAIS a R$ 14,90 iguala o menor preço da cidade.",
+   "itens": [
+    {
+     "nome": "Nissei faz Nivea 150 ml",
+     "valor_citado": "14,95"
+    },
+    {
+     "nome": "Coperfarma faz Rexona",
+     "valor_citado": "14,90"
+    },
+    {
+     "nome": "Desodorante aerossol FARMAIS",
+     "valor_citado": "14,90",
+     "foto_id": "dove-aero-invisible-dry"
+    }
+   ]
+  },
+  {
+   "texto": "Banho infantil \"leve 2\": a São João faz o shampoo João e Maria 400 ml por R$ 20,90 levando 2, e na Preço Popular ele sai por R$ 29,29. O sabonete líquido João e Maria 200 ml é nº 1 em Higiene na Drogaria São Paulo, por R$ 20,99 (https://www.drogariasaopaulo.com.br/sabonete-liquido-infantil-joao-e-maria-baby-glicerina-200ml/p). Um \"leve 2\" FARMAIS na linha João e Maria acompanha a semana do bebê.",
+   "itens": [
+    {
+     "nome": "Maria 400 ml",
+     "valor_citado": "20,90"
+    }
+   ]
+  },
+  {
+   "texto": "Protetor solar de família: a Preço Popular faz Nivea Protect & Hidrata 200 ml por R$ 44,90 (site e Instagram), e a Nissei faz o kit Sun Prime FPS 70 com 2 por R$ 59,95. Online, o kit Sundown FPS 50 200 + 100 ml sai por R$ 42,59 na Pacheco (https://www.drogariaspacheco.com.br/kit-protetor-solar-corporal-sundown-fps-50-praia-piscina-200ml-100ml/p). Um protetor 200 ml FARMAIS por até R$ 42,90 fica abaixo dos três.",
    "itens": []
-  },
-  {
-   "texto": "Principia PS-01 FPS 60: lidera online em 9 listas de 7 sites, de R$ 42,19 a R$ 49,59 (https://www.amazon.com.br/dp/B0CTR4FL63). Em Foz, só a Coperfarma tem Principia, o PS-05 com cor por R$ 49,00. Um PS-01 FARMAIS por até R$ 44,90 fica abaixo da Drogaria São Paulo.",
-   "itens": [
-    {
-     "nome": "cor",
-     "valor_citado": "49,00"
-    }
-   ]
-  },
-  {
-   "texto": "Anticoncepcional até 10/12: a Mega Farma faz o Repopil 21 por R$ 17,99, e a Preço Popular faz por R$ 16,39 (https://www.precopopular.com.br/repopil-com-21-comprimidos/p) e o Nociclin por R$ 9,40. Um preço fixo mensal FARMAIS para Repopil e Nociclin segura a compra todo mês.",
-   "itens": [
-    {
-     "nome": "Mega Farma faz o Repopil 21",
-     "valor_citado": "17,99"
-    },
-    {
-     "nome": "Preço Popular faz",
-     "valor_citado": "16,39"
-    },
-    {
-     "nome": "Nociclin",
-     "valor_citado": "9,40"
-    }
-   ]
   }
  ]
 }
