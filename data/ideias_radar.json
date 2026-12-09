@@ -1,78 +1,90 @@
 {
- "gerado_em": "08/12/2026 15:34",
- "relatorio": "relatorio_2026-12-08_08h.md",
- "titulo": "Radar de concorrentes: terça-feira, 08/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "09/12/2026 15:45",
+ "relatorio": "relatorio_2026-12-08_15h.md",
+ "titulo": "Radar de concorrentes: terça-feira, 08/12/2026, 15h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Protetor solar 200 ml: a Preço Popular faz Sunless FPS 70 200 g por R$ 39,90 e Helioderm 200 ml por R$ 42,90 até 20/12. A Nissei faz o kit Sun Prime FPS 70 com 2 por R$ 59,95. Online, o kit Sundown FPS 50 200 + 100 ml sai por R$ 42,59 na Pacheco (https://www.drogariaspacheco.com.br/kit-protetor-solar-corporal-sundown-fps-50-praia-piscina-200ml-100ml/p). Um protetor 200 ml FARMAIS por R$ 39,90 iguala o menor preço de Foz.",
+   "texto": "Kit repelente: a Masterfarma faz Xô Inseto 200 ml + 140 ml por R$ 14,99 e OFF! Family spray + loção por R$ 19,99. Na Preço Popular, um único frasco de 200 ml sai por R$ 21,12 (Xô Inseto) ou R$ 21,86 (Off). Online, o Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um kit repelente FARMAIS com 2 frascos por R$ 14,90 iguala o menor preço de Foz.",
    "itens": [
+    {
+     "nome": "OFF! Family spray + loção",
+     "valor_citado": "19,99"
+    },
+    {
+     "nome": "único frasco de 200 ml",
+     "valor_citado": "21,12"
+    },
+    {
+     "nome": "2 frascos",
+     "valor_citado": "14,90"
+    }
+   ]
+  },
+  {
+   "texto": "Protetor solar 200 ml: a Nissei faz Helioderm FPS 70 200 ml por R$ 44,95 até 15/12, a Preço Popular faz Helioderm FPS 50 200 ml por R$ 42,90 e a Masterfarma, Sundown FPS 50 200 ml por R$ 54,99. Online, o kit Sundown FPS 50 200 + 100 ml sai por R$ 42,59 na Pacheco (https://www.drogariaspacheco.com.br/kit-protetor-solar-corporal-sundown-fps-50-praia-piscina-200ml-100ml/p). Um Sundown 200 ml FARMAIS por R$ 49,90 fica abaixo da Masterfarma, e um Helioderm 200 ml por R$ 42,90 empata com a Preço Popular.",
+   "itens": [
+    {
+     "nome": "Nissei faz Helioderm FPS 70 200 ml",
+     "valor_citado": "44,95"
+    },
+    {
+     "nome": "Sundown FPS 50 200 ml",
+     "valor_citado": "54,99"
+    },
+    {
+     "nome": "Sundown 200 ml FARMAIS",
+     "valor_citado": "49,90"
+    },
     {
      "nome": "Helioderm 200 ml",
      "valor_citado": "42,90"
-    },
-    {
-     "nome": "protetor 200 ml FARMAIS",
-     "valor_citado": "39,90"
     }
    ]
   },
   {
-   "texto": "Repelente: no story da Preço Popular, o Xô Inseto 200 ml sai por R$ 22,90 e o Off! Kids por R$ 25,90. O Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um repelente FARMAIS por até R$ 19,90 fica abaixo da Preço Popular.",
+   "texto": "Fralda Mili Baby: a Safira (Av. JK, a 1,27 km do Muffato JK) faz o pacote P a XG por R$ 33,50. A Mega Farma faz a Mili Baby Giga por R$ 69,99, e a Coperfarma (458 m da República Argentina) por R$ 69,90. Uma Mili Baby Giga FARMAIS por R$ 68,90 na República Argentina e no Muffato JK fica abaixo das duas.",
    "itens": [
     {
-     "nome": "Xô Inseto 200 ml",
-     "valor_citado": "22,90"
+     "nome": "faz o pacote P a XG",
+     "valor_citado": "33,50"
     },
     {
-     "nome": "Off! Kids",
-     "valor_citado": "25,90"
+     "nome": "Mega Farma faz a Mili Baby Giga",
+     "valor_citado": "69,99"
+    },
+    {
+     "nome": "Mili Baby Giga FARMAIS",
+     "valor_citado": "68,90"
     }
    ]
   },
   {
-   "texto": "Cicaplast Baume B5+: aparece entre os mais vendidos de 4 sites. Na Amazon, a versão de 40 ml sai por R$ 78,99 (https://www.amazon.com.br/dp/B072MK7BN2). Nenhuma concorrente de Foz tem o produto em promoção desde 30/11. Um Cicaplast 40 ml FARMAIS por R$ 77,90 ocupa esse espaço sozinho.",
-   "itens": [
-    {
-     "nome": "versão de 40 ml",
-     "valor_citado": "78,99"
-    },
-    {
-     "nome": "Cicaplast 40 ml FARMAIS",
-     "valor_citado": "77,90"
-    }
-   ]
-  },
-  {
-   "texto": "Presentes de Natal: a São João vende o Kit Eudora H por R$ 79,99 e os kits Giovanna Baby de R$ 35,99 a R$ 58,99 até 31/12. A Preço Popular tem um kit Giovanna Baby por R$ 37,66 no site. Uma vitrine \"presente até R$ 39,90\" com kits Giovanna Baby disputa com a São João na República Argentina e no Consalter.",
-   "itens": [
-    {
-     "nome": "São João vende o Kit Eudora H",
-     "valor_citado": "79,99"
-    },
-    {
-     "nome": "Preço Popular tem um kit Giovanna Baby",
-     "valor_citado": "37,66"
-    }
-   ]
-  },
-  {
-   "texto": "Neutrogena Face Care Intensive: a Nissei faz por R$ 25,95 até 13/12, a São João por R$ 32,90 e a Preço Popular por R$ 35,51. O Hydro Boost Water Gel 50 g está em 5 listas online, de R$ 46,49 a R$ 54,90 (https://www.amazon.com.br/dp/B06XQ27YLL). Um combo Neutrogena FARMAIS (Face Care a R$ 27,90 e Hydro Boost a R$ 49,90) fica perto do menor preço de Foz.",
+   "texto": "Sabonete Dove com 6: a Nissei faz por R$ 23,94 até 13/12, e a Preço Popular por R$ 29,90 no site. Na Amazon sai de R$ 24,84 a R$ 29,90 (https://www.amazon.com.br/dp/B07LFFGZ93). Um Dove com 6 FARMAIS por R$ 23,90 no Muffato JK iguala a Nissei, que fica a 751 m.",
    "itens": [
     {
      "nome": "Nissei faz",
-     "valor_citado": "25,95"
-    },
-    {
-     "nome": "São João",
-     "valor_citado": "32,90"
+     "valor_citado": "23,94"
     },
     {
      "nome": "Preço Popular",
-     "valor_citado": "35,51"
+     "valor_citado": "29,90"
     },
     {
-     "nome": "Face Care",
-     "valor_citado": "27,90"
+     "nome": "6 FARMAIS",
+     "valor_citado": "23,90"
+    }
+   ]
+  },
+  {
+   "texto": "Higiene íntima: a Masterfarma faz o kit DermaOne + Dermafeme Fresh por R$ 14,99. O kit Dermafeme Fresh 200 ml com 2 é nº 1 em higiene na Drogaria São Paulo por R$ 15,00 (https://www.drogariasaopaulo.com.br/kit-sabonete-intimo-dermafeme-fresh-200ml-2-unidades-loprofar/p). Na Preço Popular, esse kit sai por R$ 22,59 (https://www.precopopular.com.br/sabonete-liquido-intimo-fresh-dermafeme-2-unidades-200ml-cada/p). Um Dermafeme com 2 FARMAIS por R$ 14,90 bate as duas.",
+   "itens": [
+    {
+     "nome": "esse kit",
+     "valor_citado": "22,59"
+    },
+    {
+     "nome": "2 FARMAIS",
+     "valor_citado": "14,90"
     }
    ]
   }
