@@ -1,90 +1,78 @@
 {
- "gerado_em": "11/12/2026 08:34",
- "relatorio": "relatorio_2026-12-08_15h.md",
- "titulo": "Radar de concorrentes: terça-feira, 08/12/2026, 15h (horário de Brasília)",
+ "gerado_em": "11/12/2026 15:41",
+ "relatorio": "relatorio_2026-12-11_08h.md",
+ "titulo": "Radar de concorrentes: sexta-feira, 11/12/2026, 8h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Kit repelente: a Masterfarma faz Xô Inseto 200 ml + 140 ml por R$ 14,99 e OFF! Family spray + loção por R$ 19,99. Na Preço Popular, um único frasco de 200 ml sai por R$ 21,12 (Xô Inseto) ou R$ 21,86 (Off). Online, o Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um kit repelente FARMAIS com 2 frascos por R$ 14,90 iguala o menor preço de Foz.",
+   "texto": "Repelente: a Dr. Guilherme faz o Xô Inseto spray 200 ml por R$ 14,99 até domingo, e a Masterfarma o kit Xô loção 200 + 140 ml pelo mesmo preço. No site da Preço Popular, o spray sai por R$ 21,35 e é o nº 1 da categoria. Online, o Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um Xô Inseto 200 ml FARMAIS por R$ 14,90 empata com o menor preço de Foz.",
    "itens": [
     {
-     "nome": "OFF! Family spray + loção",
-     "valor_citado": "19,99"
+     "nome": "spray",
+     "valor_citado": "21,35"
     },
     {
-     "nome": "único frasco de 200 ml",
-     "valor_citado": "21,12"
-    },
-    {
-     "nome": "2 frascos",
+     "nome": "Xô Inseto 200 ml FARMAIS",
      "valor_citado": "14,90"
     }
    ]
   },
   {
-   "texto": "Protetor solar 200 ml: a Nissei faz Helioderm FPS 70 200 ml por R$ 44,95 até 15/12, a Preço Popular faz Helioderm FPS 50 200 ml por R$ 42,90 e a Masterfarma, Sundown FPS 50 200 ml por R$ 54,99. Online, o kit Sundown FPS 50 200 + 100 ml sai por R$ 42,59 na Pacheco (https://www.drogariaspacheco.com.br/kit-protetor-solar-corporal-sundown-fps-50-praia-piscina-200ml-100ml/p). Um Sundown 200 ml FARMAIS por R$ 49,90 fica abaixo da Masterfarma, e um Helioderm 200 ml por R$ 42,90 empata com a Preço Popular.",
+   "texto": "Protetor solar de 120 ml: a Dr. Guilherme faz o Sunless FPS 50 120 ml por R$ 27,89 até 13/12. Na Pague Menos, o nº 1 é o Sunless FPS 60 120 g por R$ 52,99 (https://www.paguemenos.com.br/protetor-solar-sunless-toque-seco-fps60-120g/p). Um Sunless 120 ml FARMAIS por R$ 27,90 na Consalter (Preço Justo a 72 m) neutraliza a oferta.",
    "itens": [
     {
-     "nome": "Nissei faz Helioderm FPS 70 200 ml",
-     "valor_citado": "44,95"
-    },
-    {
-     "nome": "Sundown FPS 50 200 ml",
-     "valor_citado": "54,99"
-    },
-    {
-     "nome": "Sundown 200 ml FARMAIS",
-     "valor_citado": "49,90"
-    },
-    {
-     "nome": "Helioderm 200 ml",
-     "valor_citado": "42,90"
+     "nome": "Sunless 120 ml FARMAIS",
+     "valor_citado": "27,90"
     }
    ]
   },
   {
-   "texto": "Fralda Mili Baby: a Safira (Av. JK, a 1,27 km do Muffato JK) faz o pacote P a XG por R$ 33,50. A Mega Farma faz a Mili Baby Giga por R$ 69,99, e a Coperfarma (458 m da República Argentina) por R$ 69,90. Uma Mili Baby Giga FARMAIS por R$ 68,90 na República Argentina e no Muffato JK fica abaixo das duas.",
+   "texto": "Leite e fórmula, com a São João a 555 m da República Argentina e a 991 m da Consalter: Ninho Integral 380 g por R$ 26,99 (leve 2) na São João e R$ 25,90 no site da Preço Popular. Nanlac Comfor 3 800 g por R$ 64,39 (leve 2), e NAN Comfor HMO 800 g por R$ 70,99 na Dr. Guilherme. Um Ninho Integral 380 g FARMAIS por R$ 25,49 sem exigir 2 unidades fica abaixo das duas.",
    "itens": [
     {
-     "nome": "faz o pacote P a XG",
-     "valor_citado": "33,50"
+     "nome": "Ninho Integral 380 g",
+     "valor_citado": "26,99"
     },
     {
-     "nome": "Mega Farma faz a Mili Baby Giga",
-     "valor_citado": "69,99"
+     "nome": "Nanlac Comfor 3 800 g",
+     "valor_citado": "64,39"
     },
     {
-     "nome": "Mili Baby Giga FARMAIS",
-     "valor_citado": "68,90"
+     "nome": "NAN Comfor HMO 800 g",
+     "valor_citado": "70,99"
+    },
+    {
+     "nome": "Ninho Integral 380 g FARMAIS",
+     "valor_citado": "25,49"
     }
    ]
   },
   {
-   "texto": "Sabonete Dove com 6: a Nissei faz por R$ 23,94 até 13/12, e a Preço Popular por R$ 29,90 no site. Na Amazon sai de R$ 24,84 a R$ 29,90 (https://www.amazon.com.br/dp/B07LFFGZ93). Um Dove com 6 FARMAIS por R$ 23,90 no Muffato JK iguala a Nissei, que fica a 751 m.",
+   "texto": "Fralda: a Dr. Guilherme faz Pampers SuperSequinha por R$ 67,98, e o site da Preço Popular por R$ 64,90 (Baby Shark). Online, a Huggies Máxima Proteção XG 82 e XXG 80 está em 5 sites, de R$ 101,90 a R$ 129,99, e a Preço Popular faz por R$ 101,90 (https://www.precopopular.com.br/fralda-huggies-xg-maxima-protecao-82-unidades/p). Uma Huggies Máxima Proteção XG/XXG FARMAIS por R$ 99,90 fica abaixo de todos.",
    "itens": [
     {
-     "nome": "Nissei faz",
-     "valor_citado": "23,94"
+     "nome": "Guilherme faz Pampers SuperSequinha",
+     "valor_citado": "67,98"
     },
     {
-     "nome": "Preço Popular",
-     "valor_citado": "29,90"
+     "nome": "Preço Popular faz",
+     "valor_citado": "101,90"
     },
     {
-     "nome": "6 FARMAIS",
-     "valor_citado": "23,90"
+     "nome": "Huggies Máxima Proteção XG/XXG FARMAIS",
+     "valor_citado": "99,90"
     }
    ]
   },
   {
-   "texto": "Higiene íntima: a Masterfarma faz o kit DermaOne + Dermafeme Fresh por R$ 14,99. O kit Dermafeme Fresh 200 ml com 2 é nº 1 em higiene na Drogaria São Paulo por R$ 15,00 (https://www.drogariasaopaulo.com.br/kit-sabonete-intimo-dermafeme-fresh-200ml-2-unidades-loprofar/p). Na Preço Popular, esse kit sai por R$ 22,59 (https://www.precopopular.com.br/sabonete-liquido-intimo-fresh-dermafeme-2-unidades-200ml-cada/p). Um Dermafeme com 2 FARMAIS por R$ 14,90 bate as duas.",
+   "texto": "Mais vendido online que nenhuma concorrente de Foz promove: Cicaplast Baume B5+ da La Roche-Posay. O de 20 ml está em 5 sites, de R$ 38,99 (Indiana, https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p) a R$ 58,99, e o de 40 ml é nº 1 na Amazon por R$ 78,99. Em Foz, nenhum story nem encarte mostra Cicaplast. Um Cicaplast 40 ml FARMAIS por R$ 74,90 é exclusividade na cidade. O CeraVe loção hidratante (Amazon, R$ 92,99) também não aparece em Foz.",
    "itens": [
     {
-     "nome": "esse kit",
-     "valor_citado": "22,59"
+     "nome": "Cicaplast 40 ml FARMAIS",
+     "valor_citado": "74,90"
     },
     {
-     "nome": "2 FARMAIS",
-     "valor_citado": "14,90"
+     "nome": "CeraVe",
+     "foto_id": "cerave"
     }
    ]
   }
