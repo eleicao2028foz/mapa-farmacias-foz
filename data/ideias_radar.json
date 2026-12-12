@@ -1,78 +1,82 @@
 {
- "gerado_em": "12/12/2026 08:15",
- "relatorio": "relatorio_2026-12-11_08h.md",
- "titulo": "Radar de concorrentes: sexta-feira, 11/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "12/12/2026 15:15",
+ "relatorio": "relatorio_2026-12-12_08h.md",
+ "titulo": "Radar de concorrentes: sábado, 12/12/2026, 8h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Repelente: a Dr. Guilherme faz o Xô Inseto spray 200 ml por R$ 14,99 até domingo, e a Masterfarma o kit Xô loção 200 + 140 ml pelo mesmo preço. No site da Preço Popular, o spray sai por R$ 21,35 e é o nº 1 da categoria. Online, o Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um Xô Inseto 200 ml FARMAIS por R$ 14,90 empata com o menor preço de Foz.",
+   "texto": "Verão e hidratação: a Preço Popular abriu \"Cuidados de Verão\" com Hidralyte 500 ml por R$ 10,97 e Eno 100 g por R$ 22,99 (links no item 3). Nos stories lidos hoje, nenhuma farmácia de Foz anunciou soro de reidratação. Um Hidralyte 500 ml FARMAIS por R$ 10,90 na vitrine das 4 lojas fica abaixo do site da rede.",
    "itens": [
     {
-     "nome": "spray",
+     "nome": "Hidralyte 500 ml",
+     "valor_citado": "10,97"
+    },
+    {
+     "nome": "Eno 100 g",
+     "valor_citado": "22,99"
+    },
+    {
+     "nome": "Hidralyte 500 ml FARMAIS",
+     "valor_citado": "10,90"
+    }
+   ]
+  },
+  {
+   "texto": "Repelente: a Três Lagoas faz o Xô Inseto 200 ml por R$ 11,99 até domingo, e a Coperfarma o Repellere aerossol por R$ 14,90. No site da Preço Popular, o Xô spray sai por R$ 21,35 e é o nº 1 da categoria (https://www.precopopular.com.br/repelente-xo-inseto-15--deet-spray-200ml/p). Online, o Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um Xô Inseto 200 ml FARMAIS por R$ 11,90 iguala o menor preço de Foz.",
+   "itens": [
+    {
+     "nome": "Coperfarma o Repellere aerossol",
+     "valor_citado": "14,90"
+    },
+    {
+     "nome": "Xô spray",
      "valor_citado": "21,35"
     },
     {
      "nome": "Xô Inseto 200 ml FARMAIS",
-     "valor_citado": "14,90"
+     "valor_citado": "11,90"
     }
    ]
   },
   {
-   "texto": "Protetor solar de 120 ml: a Dr. Guilherme faz o Sunless FPS 50 120 ml por R$ 27,89 até 13/12. Na Pague Menos, o nº 1 é o Sunless FPS 60 120 g por R$ 52,99 (https://www.paguemenos.com.br/protetor-solar-sunless-toque-seco-fps60-120g/p). Um Sunless 120 ml FARMAIS por R$ 27,90 na Consalter (Preço Justo a 72 m) neutraliza a oferta.",
+   "texto": "Fralda: o Club Justo mostra a Pampers Confort Sec por R$ 80,99, perto da Consalter (72 m) e da República Argentina, e no site da Preço Popular ela sai por R$ 104,90. Online, a Huggies Máxima Proteção (G, XG, XXG e XXXG) está em 5 sites, de R$ 101,90 a R$ 129,99. A Preço Popular faz a XG 82 por R$ 101,90 (https://www.precopopular.com.br/fralda-huggies-xg-maxima-protecao-82-unidades/p). Uma Pampers Confort Sec FARMAIS por R$ 79,90 fica abaixo de todas.",
    "itens": [
     {
-     "nome": "Sunless 120 ml FARMAIS",
-     "valor_citado": "27,90"
-    }
-   ]
-  },
-  {
-   "texto": "Leite e fórmula, com a São João a 555 m da República Argentina e a 991 m da Consalter: Ninho Integral 380 g por R$ 26,99 (leve 2) na São João e R$ 25,90 no site da Preço Popular. Nanlac Comfor 3 800 g por R$ 64,39 (leve 2), e NAN Comfor HMO 800 g por R$ 70,99 na Dr. Guilherme. Um Ninho Integral 380 g FARMAIS por R$ 25,49 sem exigir 2 unidades fica abaixo das duas.",
-   "itens": [
-    {
-     "nome": "Ninho Integral 380 g",
-     "valor_citado": "26,99"
+     "nome": "Club Justo mostra a Pampers Confort Sec",
+     "valor_citado": "80,99"
     },
     {
-     "nome": "Nanlac Comfor 3 800 g",
-     "valor_citado": "64,39"
-    },
-    {
-     "nome": "NAN Comfor HMO 800 g",
-     "valor_citado": "70,99"
-    },
-    {
-     "nome": "Ninho Integral 380 g FARMAIS",
-     "valor_citado": "25,49"
-    }
-   ]
-  },
-  {
-   "texto": "Fralda: a Dr. Guilherme faz Pampers SuperSequinha por R$ 67,98, e o site da Preço Popular por R$ 64,90 (Baby Shark). Online, a Huggies Máxima Proteção XG 82 e XXG 80 está em 5 sites, de R$ 101,90 a R$ 129,99, e a Preço Popular faz por R$ 101,90 (https://www.precopopular.com.br/fralda-huggies-xg-maxima-protecao-82-unidades/p). Uma Huggies Máxima Proteção XG/XXG FARMAIS por R$ 99,90 fica abaixo de todos.",
-   "itens": [
-    {
-     "nome": "Guilherme faz Pampers SuperSequinha",
-     "valor_citado": "67,98"
-    },
-    {
-     "nome": "Preço Popular faz",
+     "nome": "Preço Popular faz a XG 82",
      "valor_citado": "101,90"
     },
     {
-     "nome": "Huggies Máxima Proteção XG/XXG FARMAIS",
-     "valor_citado": "99,90"
+     "nome": "Pampers Confort Sec FARMAIS",
+     "valor_citado": "79,90"
     }
    ]
   },
   {
-   "texto": "Mais vendido online que nenhuma concorrente de Foz promove: Cicaplast Baume B5+ da La Roche-Posay. O de 20 ml está em 5 sites, de R$ 38,99 (Indiana, https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p) a R$ 58,99, e o de 40 ml é nº 1 na Amazon por R$ 78,99. Em Foz, nenhum story nem encarte mostra Cicaplast. Um Cicaplast 40 ml FARMAIS por R$ 74,90 é exclusividade na cidade. O CeraVe loção hidratante (Amazon, R$ 92,99) também não aparece em Foz.",
+   "texto": "Dor e febre: a Preço Popular faz o Paracetamol 750 mg com 20 por R$ 8,85 e o Dorflex Dip com 10 por R$ 9,79. A Três Lagoas faz o Dorflex 3 cartelas por R$ 12,99 até domingo, e no site da Preço Popular o Dorflex 36 sai por R$ 20,84 (https://www.precopopular.com.br/dorflex-analgesico-e-relaxante-muscular-36-comprimidos/p). Um Dorflex 36 FARMAIS por R$ 12,99 bate a rede e iguala a Três Lagoas.",
    "itens": [
+    {
+     "nome": "Três Lagoas faz o Dorflex 3 cartelas",
+     "valor_citado": "12,99"
+    },
+    {
+     "nome": "Dorflex 36 FARMAIS",
+     "valor_citado": "12,99"
+    }
+   ]
+  },
+  {
+   "texto": "Mais vendido online que nenhuma concorrente de Foz promove: Cicaplast Baume B5+ da La Roche-Posay. O de 40 ml é nº 1 na Amazon por R$ 75,99 (https://www.amazon.com.br/dp/B072MK7BN2) e na Pacheco e na Drogaria São Paulo por R$ 79,89. O de 20 ml está em 5 sites, de R$ 38,99 a R$ 58,99. Em Foz, nenhum story, encarte ou oferta do site mostra Cicaplast. Um Cicaplast 40 ml FARMAIS por R$ 74,90 sai como exclusividade na cidade.",
+   "itens": [
+    {
+     "nome": "na Drogaria São Paulo",
+     "valor_citado": "79,89"
+    },
     {
      "nome": "Cicaplast 40 ml FARMAIS",
      "valor_citado": "74,90"
-    },
-    {
-     "nome": "CeraVe",
-     "foto_id": "cerave"
     }
    ]
   }
