@@ -1,5 +1,5 @@
 {
- "gerado_em": "14/12/2026 08:04 (horário de Brasília)",
+ "gerado_em": "14/12/2026 15:24 (horário de Brasília)",
  "hoje": "2026-12-14",
  "fonte": "/workspace/concorrentes/historico.csv",
  "por_site": {
@@ -4615,71 +4615,6 @@
     "farmacia_radar": "Drogaria Maiis Brasil (@drogaria_maiis_brasil)"
    }
   ],
-  "f127": [
-   {
-    "produto": "Gel de limpeza facial Hidrabene 350g",
-    "preco": "33,90",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Creamy Limpeza Facial 200ml (2º item da arte)",
-    "preco": "61,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Creamy Hidratante Facial Calming Cream 40g",
-    "preco": "51,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Creamy Limpeza Facial 200ml (4º item da arte)",
-    "preco": "48,90",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Shampoo Principia 250ml",
-    "preco": "31,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Bronzer Cremoso Ruby Rose 6,45g",
-    "preco": "12,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Gelatina Facial de Polígono Evita 55g",
-    "preco": "39,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   }
-  ],
   "f185": [
    {
     "produto": "OFF! Family Spray Repelente 175ml + OFF! Family Loção Repelente 200ml",
@@ -4725,39 +4660,6 @@
     "fonte": "https://www.instagram.com/stories/masterfarma_foz/",
     "coletado_em": "2026-12-11",
     "farmacia_radar": "Masterfarma (@masterfarma_foz)"
-   }
-  ],
-  "f049": [
-   {
-    "produto": "Gel Condicionante Radical Capilar Panvel Tigor 150g",
-    "preco": "24,99",
-    "condicao": "story (~22h)",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Panvel (@panvelfarmacias)"
-   }
-  ],
-  "f050": [
-   {
-    "produto": "Gel Condicionante Radical Capilar Panvel Tigor 150g",
-    "preco": "24,99",
-    "condicao": "story (~22h)",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Panvel (@panvelfarmacias)"
-   }
-  ],
-  "f051": [
-   {
-    "produto": "Gel Condicionante Radical Capilar Panvel Tigor 150g",
-    "preco": "24,99",
-    "condicao": "story (~22h)",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Panvel (@panvelfarmacias)"
    }
   ],
   "f052": [
@@ -4945,6 +4847,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -5140,6 +5051,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f054": [
@@ -5327,6 +5247,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -5522,6 +5451,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f056": [
@@ -5709,6 +5647,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -5904,6 +5851,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f058": [
@@ -6091,6 +6047,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -6286,6 +6251,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f060": [
@@ -6473,6 +6447,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -6668,6 +6651,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f062": [
@@ -6855,6 +6847,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -7050,6 +7051,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f064": [
@@ -7237,6 +7247,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -7432,6 +7451,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f066": [
@@ -7619,6 +7647,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -7814,6 +7851,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f068": [
@@ -8001,6 +8047,15 @@
     "produto": "Minoxi Hard loção para barba 80ml (Miligrama)",
     "preco": "71,99",
     "condicao": "story (~8h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
     "validade": "não informada",
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
@@ -8196,6 +8251,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f070": [
@@ -8387,6 +8451,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "f166": [
@@ -8458,60 +8531,6 @@
   ],
   "f071": [
    {
-    "produto": "Protetor Solar Australian Gold Kids",
-    "preco": "84,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Repelente OFF! Kids",
-    "preco": "25,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care FPS70",
-    "preco": "69,99",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Bronzeador Cenoura e Bronze FPS6 110ml",
-    "preco": "29,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Helioderm Suncare FPS50 200ml",
-    "preco": "42,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Isdin Fusion Water Col 5 Stars",
-    "preco": "78,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
     "produto": "Tadalafila Cimed Com 30 Comprimidos Revestidos 5mg Generico",
     "preco": "de 178,92 por 14,10",
     "condicao": "92% de desconto (de/por do site); conferido no site (página /ofertas (maior desconto)) em 14/12/2026 8h; estoque online 99999; preço do site/app (e-commerce)",
@@ -25250,64 +25269,55 @@
     "fonte": "https://www.precopopular.com.br/babymed-amendoas-40g/p",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Gel De Limpeza Facial Profunda Avène Cleanance Intense 150g",
+    "preco": "de 69,90 por 34,90",
+    "condicao": "50% de desconto (de/por do site); vista em coleção Black Week Beleza (coleção VTEX black-week-beleza, vitrine da home) em 14/12/2026 15h; estoque online 1; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/gel-de-limpeza-facial-profunda-avene-cleanance-intense-150g/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Creme Facial Nivea Uniformizador Beleza Radiante 7 Em 1 100g",
+    "preco": "de 38,90 por 28,67",
+    "condicao": "26% de desconto (de/por do site); vista em coleção Moldura Black (coleção VTEX moldura-black, nova em 27/11) em 14/12/2026 15h; estoque online 99999; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/creme-facial-nivea-uniformizador-beleza-radiante-7-em-1-100g/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Zolpidem Sandoz 10mg Com 20 Comprimidos",
+    "preco": "de 48,12 por 26,90",
+    "condicao": "44% de desconto (de/por do site); vista em coleção Ação Genéricos (/acao-genericos, nova na home em 01/12 à tarde) em 14/12/2026 15h; estoque online 10; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/zolpidem-sandoz-10mg-com-20-comprimidos/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Protetor solar Sunless FPS70 200g",
+    "preco": "39,90",
+    "condicao": "story (~15h; ~8 quadros, 1 com preço lido); 'Verão do seu jeito'; 'de' com leitura incerta, não registrado",
+    "validade": "texto miúdo ilegível (antes: 01/12/2026 a 20/12/2026 ou enquanto durarem os estoques)",
+    "fonte": "https://www.instagram.com/stories/precopopular/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Popular (@precopopular)"
+   },
+   {
+    "produto": "Repelente Xô Inseto spray 200ml",
+    "preco": "22,90",
+    "condicao": "story (~15h; ~8 quadros, 1 com preço lido); 'Verão do seu jeito'; 'de' ilegível (não registrado)",
+    "validade": "texto miúdo ilegível (antes: 01/12/2026 a 20/12/2026 ou enquanto durarem os estoques)",
+    "fonte": "https://www.instagram.com/stories/precopopular/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Popular (@precopopular)"
    }
   ],
   "f072": [
    {
-    "produto": "Protetor Solar Australian Gold Kids",
-    "preco": "84,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Repelente OFF! Kids",
-    "preco": "25,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care FPS70",
-    "preco": "69,99",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Bronzeador Cenoura e Bronze FPS6 110ml",
-    "preco": "29,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Helioderm Suncare FPS50 200ml",
-    "preco": "42,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Isdin Fusion Water Col 5 Stars",
-    "preco": "78,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
     "produto": "Tadalafila Cimed Com 30 Comprimidos Revestidos 5mg Generico",
     "preco": "de 178,92 por 14,10",
     "condicao": "92% de desconto (de/por do site); conferido no site (página /ofertas (maior desconto)) em 14/12/2026 8h; estoque online 99999; preço do site/app (e-commerce)",
@@ -42046,6 +42056,51 @@
     "fonte": "https://www.precopopular.com.br/babymed-amendoas-40g/p",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Gel De Limpeza Facial Profunda Avène Cleanance Intense 150g",
+    "preco": "de 69,90 por 34,90",
+    "condicao": "50% de desconto (de/por do site); vista em coleção Black Week Beleza (coleção VTEX black-week-beleza, vitrine da home) em 14/12/2026 15h; estoque online 1; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/gel-de-limpeza-facial-profunda-avene-cleanance-intense-150g/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Creme Facial Nivea Uniformizador Beleza Radiante 7 Em 1 100g",
+    "preco": "de 38,90 por 28,67",
+    "condicao": "26% de desconto (de/por do site); vista em coleção Moldura Black (coleção VTEX moldura-black, nova em 27/11) em 14/12/2026 15h; estoque online 99999; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/creme-facial-nivea-uniformizador-beleza-radiante-7-em-1-100g/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Zolpidem Sandoz 10mg Com 20 Comprimidos",
+    "preco": "de 48,12 por 26,90",
+    "condicao": "44% de desconto (de/por do site); vista em coleção Ação Genéricos (/acao-genericos, nova na home em 01/12 à tarde) em 14/12/2026 15h; estoque online 10; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/zolpidem-sandoz-10mg-com-20-comprimidos/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Protetor solar Sunless FPS70 200g",
+    "preco": "39,90",
+    "condicao": "story (~15h; ~8 quadros, 1 com preço lido); 'Verão do seu jeito'; 'de' com leitura incerta, não registrado",
+    "validade": "texto miúdo ilegível (antes: 01/12/2026 a 20/12/2026 ou enquanto durarem os estoques)",
+    "fonte": "https://www.instagram.com/stories/precopopular/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Popular (@precopopular)"
+   },
+   {
+    "produto": "Repelente Xô Inseto spray 200ml",
+    "preco": "22,90",
+    "condicao": "story (~15h; ~8 quadros, 1 com preço lido); 'Verão do seu jeito'; 'de' ilegível (não registrado)",
+    "validade": "texto miúdo ilegível (antes: 01/12/2026 a 20/12/2026 ou enquanto durarem os estoques)",
+    "fonte": "https://www.instagram.com/stories/precopopular/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Popular (@precopopular)"
    }
   ],
   "f038": [
@@ -42099,6 +42154,42 @@
     "preco": "de 17,95 por 15,95",
     "condicao": "story (~12 de ~18-22 quadros lidos); preço de cada; ofertas válidas enquanto durarem os estoques",
     "validade": "11/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
@@ -42158,6 +42249,42 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f040": [
@@ -42211,6 +42338,42 @@
     "preco": "de 17,95 por 15,95",
     "condicao": "story (~12 de ~18-22 quadros lidos); preço de cada; ofertas válidas enquanto durarem os estoques",
     "validade": "11/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
@@ -42270,6 +42433,42 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f042": [
@@ -42323,6 +42522,42 @@
     "preco": "de 17,95 por 15,95",
     "condicao": "story (~12 de ~18-22 quadros lidos); preço de cada; ofertas válidas enquanto durarem os estoques",
     "validade": "11/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
@@ -42382,6 +42617,42 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f044": [
@@ -42435,6 +42706,42 @@
     "preco": "de 17,95 por 15,95",
     "condicao": "story (~12 de ~18-22 quadros lidos); preço de cada; ofertas válidas enquanto durarem os estoques",
     "validade": "11/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
@@ -42494,6 +42801,42 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f046": [
@@ -42547,6 +42890,42 @@
     "preco": "de 17,95 por 15,95",
     "condicao": "story (~12 de ~18-22 quadros lidos); preço de cada; ofertas válidas enquanto durarem os estoques",
     "validade": "11/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
@@ -42606,6 +42985,42 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
    }
   ],
   "f048": [
@@ -42662,6 +43077,2097 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   }
+  ],
+  "f127": [
+   {
+    "produto": "Kit mamadeiras Lolly Nenny (0+/3+ meses)",
+    "preco": "20,60",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   },
+   {
+    "produto": "Mamadeira Lillo 240ml com alças (6+ meses)",
+    "preco": "18,00",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   },
+   {
+    "produto": "Chupeta Lolly (6+ meses)",
+    "preco": "6,40",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   },
+   {
+    "produto": "Saboneteira Lolly azul",
+    "preco": "6,40",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   }
+  ],
+  "f049": [
+   {
+    "produto": "Paracetamol infantil 100mg/ml gotas com seringa 15ml EMS genérico",
+    "preco": "de 29,40 por 21,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Expectorante Caramelo e Framboesa xarope EMS 120ml",
+    "preco": "de 52,42 por 27,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Dipirona monoidratada 1g 20 comprimidos Neo Química genérico",
+    "preco": "de 27,55 por 18,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Ibuprofeno 400mg 10 cápsulas líquidas Medley genérico",
+    "preco": "de 24,70 por 19,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   }
+  ],
+  "f050": [
+   {
+    "produto": "Paracetamol infantil 100mg/ml gotas com seringa 15ml EMS genérico",
+    "preco": "de 29,40 por 21,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Expectorante Caramelo e Framboesa xarope EMS 120ml",
+    "preco": "de 52,42 por 27,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Dipirona monoidratada 1g 20 comprimidos Neo Química genérico",
+    "preco": "de 27,55 por 18,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Ibuprofeno 400mg 10 cápsulas líquidas Medley genérico",
+    "preco": "de 24,70 por 19,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   }
+  ],
+  "f051": [
+   {
+    "produto": "Paracetamol infantil 100mg/ml gotas com seringa 15ml EMS genérico",
+    "preco": "de 29,40 por 21,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Expectorante Caramelo e Framboesa xarope EMS 120ml",
+    "preco": "de 52,42 por 27,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Dipirona monoidratada 1g 20 comprimidos Neo Química genérico",
+    "preco": "de 27,55 por 18,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Ibuprofeno 400mg 10 cápsulas líquidas Medley genérico",
+    "preco": "de 24,70 por 19,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   }
+  ],
+  "f078": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f079": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f080": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f081": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f082": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f083": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f084": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f085": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f086": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f087": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   }
+  ],
+  "f088": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
    }
   ]
  },
@@ -43084,71 +45590,6 @@
     "farmacia_radar": "Drogaria Maiis Brasil (@drogaria_maiis_brasil)"
    }
   ],
-  "Farma D (@farmadfoz)": [
-   {
-    "produto": "Gel de limpeza facial Hidrabene 350g",
-    "preco": "33,90",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Creamy Limpeza Facial 200ml (2º item da arte)",
-    "preco": "61,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Creamy Hidratante Facial Calming Cream 40g",
-    "preco": "51,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Creamy Limpeza Facial 200ml (4º item da arte)",
-    "preco": "48,90",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Shampoo Principia 250ml",
-    "preco": "31,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Bronzer Cremoso Ruby Rose 6,45g",
-    "preco": "12,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   },
-   {
-    "produto": "Gelatina Facial de Polígono Evita 55g",
-    "preco": "39,99",
-    "condicao": "repost do post 'Semana do Dermo – continua!!' (story, ~23h); selo de preço igual ao da arte de 07/12 (produto associado pela arte de 07/12); 'de' ilegível; condição não legível",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/farmadfoz/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Farma D (@farmadfoz)"
-   }
-  ],
   "Masterfarma (@masterfarma_foz)": [
    {
     "produto": "OFF! Family Spray Repelente 175ml + OFF! Family Loção Repelente 200ml",
@@ -43194,17 +45635,6 @@
     "fonte": "https://www.instagram.com/stories/masterfarma_foz/",
     "coletado_em": "2026-12-11",
     "farmacia_radar": "Masterfarma (@masterfarma_foz)"
-   }
-  ],
-  "Panvel (@panvelfarmacias)": [
-   {
-    "produto": "Gel Condicionante Radical Capilar Panvel Tigor 150g",
-    "preco": "24,99",
-    "condicao": "story (~22h)",
-    "validade": "não informada",
-    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
-    "coletado_em": "2026-12-11",
-    "farmacia_radar": "Panvel (@panvelfarmacias)"
    }
   ],
   "Preço Justo (@precojustoclubjusto)": [
@@ -43283,62 +45713,6 @@
     "fonte": "https://www.instagram.com/stories/megafarmaoficialfoz/",
     "coletado_em": "2026-12-12",
     "farmacia_radar": "Mega Farma (@megafarmaoficialfoz)"
-   }
-  ],
-  "Preço Popular (@precopopular)": [
-   {
-    "produto": "Protetor Solar Australian Gold Kids",
-    "preco": "84,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Repelente OFF! Kids",
-    "preco": "25,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care FPS70",
-    "preco": "69,99",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Bronzeador Cenoura e Bronze FPS6 110ml",
-    "preco": "29,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Helioderm Suncare FPS50 200ml",
-    "preco": "42,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
-   },
-   {
-    "produto": "Protetor Solar Isdin Fusion Water Col 5 Stars",
-    "preco": "78,90",
-    "condicao": "story 'Verão do seu jeito' (~10h); sem condição visível; preço 'de' não visível",
-    "validade": "01/12/2026 a 15/01/2027 (legenda minúscula, leitura incerta)",
-    "fonte": "https://www.instagram.com/stories/precopopular/",
-    "coletado_em": "2026-12-12",
-    "farmacia_radar": "Preço Popular (@precopopular)"
    }
   ],
   "Coperfarma": [
@@ -60254,6 +62628,33 @@
     "fonte": "https://www.precopopular.com.br/babymed-amendoas-40g/p",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Gel De Limpeza Facial Profunda Avène Cleanance Intense 150g",
+    "preco": "de 69,90 por 34,90",
+    "condicao": "50% de desconto (de/por do site); vista em coleção Black Week Beleza (coleção VTEX black-week-beleza, vitrine da home) em 14/12/2026 15h; estoque online 1; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/gel-de-limpeza-facial-profunda-avene-cleanance-intense-150g/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Creme Facial Nivea Uniformizador Beleza Radiante 7 Em 1 100g",
+    "preco": "de 38,90 por 28,67",
+    "condicao": "26% de desconto (de/por do site); vista em coleção Moldura Black (coleção VTEX moldura-black, nova em 27/11) em 14/12/2026 15h; estoque online 99999; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/creme-facial-nivea-uniformizador-beleza-radiante-7-em-1-100g/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
+   },
+   {
+    "produto": "Zolpidem Sandoz 10mg Com 20 Comprimidos",
+    "preco": "de 48,12 por 26,90",
+    "condicao": "44% de desconto (de/por do site); vista em coleção Ação Genéricos (/acao-genericos, nova na home em 01/12 à tarde) em 14/12/2026 15h; estoque online 10; preço do site/app (e-commerce)",
+    "validade": "não informada",
+    "fonte": "https://www.precopopular.com.br/zolpidem-sandoz-10mg-com-20-comprimidos/p",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farmácia Preço Popular (CLAMED)"
    }
   ],
   "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)": [
@@ -60436,6 +62837,15 @@
     "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
+   },
+   {
+    "produto": "Protetor solar Anasol FPS 50 350ml ('leve 350ml pague 280ml')",
+    "preco": "50,00",
+    "condicao": "story (~15h); 'Próximo à validade' (produto próximo do vencimento); preço 'de' não exibido, não registrado",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmaciaprecojustotreslagoas/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Justo Três Lagoas (@farmaciaprecojustotreslagoas)"
    }
   ],
   "Nissei (@farmaciasnissei)": [
@@ -60492,11 +62902,316 @@
     "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
     "coletado_em": "2026-12-14",
     "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS60 200ml",
+    "preco": "de 69,90 por 60,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS45 200ml",
+    "preco": "de 59,90 por 51,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Protetor solar Principia PS-03 FPS99 200ml",
+    "preco": "de 109,90 por 95,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Tempo de Verão'; preço de cada; levando 2 ou mais",
+    "validade": "02/12 a 15/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   },
+   {
+    "produto": "Absorvente interno Intimus 16un",
+    "preco": "16,90",
+    "condicao": "story (~15h; 4 de 7 quadros lidos); 'Ofertas da semana'; preço de cada; 'de' com leitura incerta, não registrado",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/farmaciasnissei/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Nissei (@farmaciasnissei)"
+   }
+  ],
+  "Farma D (@farmadfoz)": [
+   {
+    "produto": "Kit mamadeiras Lolly Nenny (0+/3+ meses)",
+    "preco": "20,60",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   },
+   {
+    "produto": "Mamadeira Lillo 240ml com alças (6+ meses)",
+    "preco": "18,00",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   },
+   {
+    "produto": "Chupeta Lolly (6+ meses)",
+    "preco": "6,40",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   },
+   {
+    "produto": "Saboneteira Lolly azul",
+    "preco": "6,40",
+    "condicao": "story (~15h; ~20 quadros, ~14 lidos); etiqueta 'de' riscada/ilegível, não registrada",
+    "validade": "não informada",
+    "fonte": "https://www.instagram.com/stories/farmadfoz/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Farma D (@farmadfoz)"
+   }
+  ],
+  "Panvel (@panvelfarmacias)": [
+   {
+    "produto": "Paracetamol infantil 100mg/ml gotas com seringa 15ml EMS genérico",
+    "preco": "de 29,40 por 21,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Expectorante Caramelo e Framboesa xarope EMS 120ml",
+    "preco": "de 52,42 por 27,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Dipirona monoidratada 1g 20 comprimidos Neo Química genérico",
+    "preco": "de 27,55 por 18,99",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   },
+   {
+    "produto": "Ibuprofeno 400mg 10 cápsulas líquidas Medley genérico",
+    "preco": "de 24,70 por 19,49",
+    "condicao": "story (~15h; 12 quadros, ~8 lidos); 'Semana do Genérico – até 80% OFF'",
+    "validade": "14/12 a 20/12/2026 ou enquanto durarem os estoques",
+    "fonte": "https://www.instagram.com/stories/panvelfarmacias/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Panvel (@panvelfarmacias)"
+   }
+  ],
+  "Preço Popular (@precopopular)": [
+   {
+    "produto": "Protetor solar Sunless FPS70 200g",
+    "preco": "39,90",
+    "condicao": "story (~15h; ~8 quadros, 1 com preço lido); 'Verão do seu jeito'; 'de' com leitura incerta, não registrado",
+    "validade": "texto miúdo ilegível (antes: 01/12/2026 a 20/12/2026 ou enquanto durarem os estoques)",
+    "fonte": "https://www.instagram.com/stories/precopopular/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Popular (@precopopular)"
+   },
+   {
+    "produto": "Repelente Xô Inseto spray 200ml",
+    "preco": "22,90",
+    "condicao": "story (~15h; ~8 quadros, 1 com preço lido); 'Verão do seu jeito'; 'de' ilegível (não registrado)",
+    "validade": "texto miúdo ilegível (antes: 01/12/2026 a 20/12/2026 ou enquanto durarem os estoques)",
+    "fonte": "https://www.instagram.com/stories/precopopular/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "Preço Popular (@precopopular)"
+   }
+  ],
+  "São João (@farmaciassaojoao)": [
+   {
+    "produto": "Caixa de bombons Amor Carioca Duo Neugebauer 200g",
+    "preco": "de 13,90 por 9,49",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Salgadinho Pringles 100g/104g/109g (exceto Queijo Nacho/Cítrico)",
+    "preco": "de 15,99 por 10,99",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 20/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (modelo com bolsa)",
+    "preco": "399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Chaleira elétrica Britânia",
+    "preco": "de 139,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova de cabelo rotativa Britânia",
+    "preco": "de 219,90 por 149,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Escova secadora Britânia Oval Soft",
+    "preco": "de 179,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Liquidificador Britânia Diamante",
+    "preco": "de 189,90 por 99,00",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Secador de cabelo Britânia (preto)",
+    "preco": "de 189,90 por 119,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Air Fryer Britânia",
+    "preco": "de 499,90 por 399,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 1)",
+    "preco": "de 189,90 por 129,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Ventilador Britânia Turbo (modelo 2)",
+    "preco": "de 249,90 por 159,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (1 un.)",
+    "preco": "15,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pista Hot Wheels Acrobacia",
+    "preco": "69,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Carrinho Hot Wheels (kit 5 un.)",
+    "preco": "79,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada; 'de' lido em imagem pequena, não registrado",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Caminhão Bambola Joy Trucks",
+    "preco": "de 47,90 por 29,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Pelúcia Patrulha Canina",
+    "preco": "de 139,90 por 99,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Bag Kitchen Bambola",
+    "preco": "de 79,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Barbie Fashion",
+    "preco": "de 49,50 por 34,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
+   },
+   {
+    "produto": "Boneca Bambola Titi Médica",
+    "preco": "de 74,90 por 49,90",
+    "condicao": "story (~15h; ~10 quadros, ~6 lidos); 'Natal de Ofertas'; preço de cada",
+    "validade": "14 a 25/12/2026",
+    "fonte": "https://www.instagram.com/stories/farmaciassaojoao/",
+    "coletado_em": "2026-12-14",
+    "farmacia_radar": "São João (@farmaciassaojoao)"
    }
   ]
  },
  "sem_correspondencia_no_mapa": [
   "Farmacenter (@farmacentersti)"
  ],
- "descartadas_vencidas": 77
+ "descartadas_vencidas": 50
 }
