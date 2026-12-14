@@ -1,82 +1,74 @@
 {
- "gerado_em": "12/12/2026 15:15",
- "relatorio": "relatorio_2026-12-12_08h.md",
- "titulo": "Radar de concorrentes: sábado, 12/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "14/12/2026 08:07",
+ "relatorio": "relatorio_2026-12-12_15h.md",
+ "titulo": "Radar de concorrentes: sábado, 12/12/2026, 15h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Verão e hidratação: a Preço Popular abriu \"Cuidados de Verão\" com Hidralyte 500 ml por R$ 10,97 e Eno 100 g por R$ 22,99 (links no item 3). Nos stories lidos hoje, nenhuma farmácia de Foz anunciou soro de reidratação. Um Hidralyte 500 ml FARMAIS por R$ 10,90 na vitrine das 4 lojas fica abaixo do site da rede.",
+   "texto": "Fralda no fim de semana: a Mega Farma faz a Mili Love & Care Giga por R$ 79,99 até terça, a Safira a Capricho XXG 40 por R$ 45,00, a Três Lagoas a Baby Sec por R$ 33,99 e o Dr. Guilherme a Pampers SuperSequinha M 68 por R$ 67,98. A Coperfarma faz a Mili Baby Giga por R$ 69,90, perto da República Argentina. Uma Mili Giga FARMAIS por R$ 67,90 na vitrine das 4 lojas fica abaixo da Coperfarma e da Mega Farma.",
    "itens": [
     {
-     "nome": "Hidralyte 500 ml",
-     "valor_citado": "10,97"
+     "nome": "Safira a Capricho XXG 40",
+     "valor_citado": "45,00"
     },
     {
-     "nome": "Eno 100 g",
-     "valor_citado": "22,99"
+     "nome": "Três Lagoas a Baby Sec",
+     "valor_citado": "33,99"
     },
     {
-     "nome": "Hidralyte 500 ml FARMAIS",
-     "valor_citado": "10,90"
+     "nome": "Guilherme a Pampers SuperSequinha M 68",
+     "valor_citado": "67,98"
+    },
+    {
+     "nome": "Coperfarma faz a Mili Baby Giga",
+     "valor_citado": "69,90"
     }
    ]
   },
   {
-   "texto": "Repelente: a Três Lagoas faz o Xô Inseto 200 ml por R$ 11,99 até domingo, e a Coperfarma o Repellere aerossol por R$ 14,90. No site da Preço Popular, o Xô spray sai por R$ 21,35 e é o nº 1 da categoria (https://www.precopopular.com.br/repelente-xo-inseto-15--deet-spray-200ml/p). Online, o Off Family loção 200 ml é nº 1 na Tamoio por R$ 15,38 (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um Xô Inseto 200 ml FARMAIS por R$ 11,90 iguala o menor preço de Foz.",
+   "texto": "Cicaplast: a Três Lagoas pôs o Cicaplast B5 Baby 40 ml por R$ 69,90 (próximo da validade). Online, o Cicaplast Baume B5+ 40 ml é nº 1 na Amazon por R$ 75,99 (https://www.amazon.com.br/dp/B072MK7BN2) e sai por R$ 79,89 na Pacheco e na Drogaria São Paulo. Um Cicaplast 40 ml FARMAIS por R$ 69,90, com validade longa, iguala o menor preço de Foz.",
    "itens": [
-    {
-     "nome": "Coperfarma o Repellere aerossol",
-     "valor_citado": "14,90"
-    },
-    {
-     "nome": "Xô spray",
-     "valor_citado": "21,35"
-    },
-    {
-     "nome": "Xô Inseto 200 ml FARMAIS",
-     "valor_citado": "11,90"
-    }
-   ]
-  },
-  {
-   "texto": "Fralda: o Club Justo mostra a Pampers Confort Sec por R$ 80,99, perto da Consalter (72 m) e da República Argentina, e no site da Preço Popular ela sai por R$ 104,90. Online, a Huggies Máxima Proteção (G, XG, XXG e XXXG) está em 5 sites, de R$ 101,90 a R$ 129,99. A Preço Popular faz a XG 82 por R$ 101,90 (https://www.precopopular.com.br/fralda-huggies-xg-maxima-protecao-82-unidades/p). Uma Pampers Confort Sec FARMAIS por R$ 79,90 fica abaixo de todas.",
-   "itens": [
-    {
-     "nome": "Club Justo mostra a Pampers Confort Sec",
-     "valor_citado": "80,99"
-    },
-    {
-     "nome": "Preço Popular faz a XG 82",
-     "valor_citado": "101,90"
-    },
-    {
-     "nome": "Pampers Confort Sec FARMAIS",
-     "valor_citado": "79,90"
-    }
-   ]
-  },
-  {
-   "texto": "Dor e febre: a Preço Popular faz o Paracetamol 750 mg com 20 por R$ 8,85 e o Dorflex Dip com 10 por R$ 9,79. A Três Lagoas faz o Dorflex 3 cartelas por R$ 12,99 até domingo, e no site da Preço Popular o Dorflex 36 sai por R$ 20,84 (https://www.precopopular.com.br/dorflex-analgesico-e-relaxante-muscular-36-comprimidos/p). Um Dorflex 36 FARMAIS por R$ 12,99 bate a rede e iguala a Três Lagoas.",
-   "itens": [
-    {
-     "nome": "Três Lagoas faz o Dorflex 3 cartelas",
-     "valor_citado": "12,99"
-    },
-    {
-     "nome": "Dorflex 36 FARMAIS",
-     "valor_citado": "12,99"
-    }
-   ]
-  },
-  {
-   "texto": "Mais vendido online que nenhuma concorrente de Foz promove: Cicaplast Baume B5+ da La Roche-Posay. O de 40 ml é nº 1 na Amazon por R$ 75,99 (https://www.amazon.com.br/dp/B072MK7BN2) e na Pacheco e na Drogaria São Paulo por R$ 79,89. O de 20 ml está em 5 sites, de R$ 38,99 a R$ 58,99. Em Foz, nenhum story, encarte ou oferta do site mostra Cicaplast. Um Cicaplast 40 ml FARMAIS por R$ 74,90 sai como exclusividade na cidade.",
-   "itens": [
-    {
-     "nome": "na Drogaria São Paulo",
-     "valor_citado": "79,89"
-    },
     {
      "nome": "Cicaplast 40 ml FARMAIS",
-     "valor_citado": "74,90"
+     "valor_citado": "69,90"
+    }
+   ]
+  },
+  {
+   "texto": "Chocolate para presente: a Nissei faz Arcor 80 g por R$ 7,95 levando 2 e bombom Especialidades 230 g por R$ 15,95 até amanhã, a 751 m do Muffato JK. Uma caixa de bombom FARMAIS por R$ 14,99 no caixa das 4 lojas vira compra de impulso no Natal.",
+   "itens": [
+    {
+     "nome": "Nissei faz Arcor 80 g",
+     "valor_citado": "7,95"
+    },
+    {
+     "nome": "bombom Especialidades 230 g",
+     "valor_citado": "15,95"
+    },
+    {
+     "nome": "caixa de bombom FARMAIS",
+     "valor_citado": "14,99"
+    }
+   ]
+  },
+  {
+   "texto": "Sol e verão: o Dr. Guilherme faz o Sunless FPS 50 120 ml por R$ 27,89 e a Preço Popular (story) o Helioderm FPS 50 200 ml por R$ 42,90. Online, o Sunless FPS 60 120 g é nº 1 na Pague Menos por R$ 52,99 (https://www.paguemenos.com.br/protetor-solar-sunless-toque-seco-fps60-120g/p). Um Sunless FPS 50 120 ml FARMAIS por R$ 27,90 praticamente empata com Foz e fica bem abaixo do online.",
+   "itens": [
+    {
+     "nome": "Helioderm FPS 50 200 ml",
+     "valor_citado": "42,90"
+    },
+    {
+     "nome": "Sunless FPS 50 120 ml FARMAIS",
+     "valor_citado": "27,90"
+    }
+   ]
+  },
+  {
+   "texto": "Óleo capilar: a Nissei faz o Elseve Óleo Extraordinário 100 ml por R$ 39,95. Online, ele é nº 1 da Amazon em cabelo por R$ 34,90 (https://www.amazon.com.br/dp/B07H113TPQ) e aparece em 3 sites (R$ 34,90 a R$ 42,99). Um Elseve Óleo 100 ml FARMAIS por R$ 34,90 bate a Nissei e iguala a Amazon.",
+   "itens": [
+    {
+     "nome": "Elseve Óleo 100 ml FARMAIS",
+     "valor_citado": "34,90"
     }
    ]
   }
