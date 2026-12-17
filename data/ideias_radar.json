@@ -1,99 +1,78 @@
 {
- "gerado_em": "17/12/2026 08:37",
- "relatorio": "relatorio_2026-12-16_08h.md",
- "titulo": "Radar de concorrentes: quarta-feira, 16/12/2026, 8h (horário de Brasília)",
+ "gerado_em": "17/12/2026 15:18",
+ "relatorio": "relatorio_2026-12-17_08h.md",
+ "titulo": "Radar de concorrentes: quinta-feira, 17/12/2026, 8h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Quarta do Bebê na República Argentina: a Gabriela, a 394 m, faz só hoje Huggies Tripla Proteção por R$ 37,99, Mili Love&Care Jumbo por R$ 26,99 e Aptamil 0 a 6 meses por R$ 69,99. A Três Lagoas faz Aptamil e Nan Comfor por R$ 69,99. Uma tabela fixa de bebê FARMAIS às quartas (Aptamil ou Nan a R$ 68,99 e Mili Jumbo a R$ 25,99) disputa direto.",
+   "texto": "Desodorante de Natal na Consalter: o Club Justo, a 72 m, faz Monange e Bozzano 150 ml por R$ 9,99 até 31/12. A Coperfarma faz o Rexona 150 ml por R$ 14,90. Online, o Above Men 150 ml é o nº 1 de higiene da Drogal, por R$ 8,39 (https://www.drogal.com.br/desodorante-antitranspirante-aerossol-above-men-zero-12h-150ml/p). Um Monange ou Bozzano FARMAIS por R$ 9,49 na Consalter fica abaixo do Club Justo.",
    "itens": [
     {
-     "nome": "faz só hoje Huggies Tripla Proteção",
-     "valor_citado": "37,99",
-     "foto_id": "huggies-m"
+     "nome": "Bozzano 150 ml",
+     "valor_citado": "9,99"
     },
     {
-     "nome": "Mili Love&Care Jumbo",
-     "valor_citado": "26,99"
-    },
-    {
-     "nome": "Aptamil 0 a 6 meses",
-     "valor_citado": "69,99"
-    },
-    {
-     "nome": "Nan Comfor",
-     "valor_citado": "69,99"
-    }
-   ]
-  },
-  {
-   "texto": "Desodorante a preço de entrada: o site da Preço Popular pôs o Super 150 ml por R$ 6,70 e o Above 150 ml por R$ 8,99. O São João faz o Dove aerossol por R$ 17,90 (leve 3) e a Coperfarma o Rexona 150 ml por R$ 14,90. Um Dove ou Rexona FARMAIS por R$ 13,90 no caixa fica abaixo do Dove do São João e do Rexona da Coperfarma.",
-   "itens": [
-    {
-     "nome": "Above 150 ml",
-     "valor_citado": "8,99"
-    },
-    {
-     "nome": "São João faz o Dove aerossol",
-     "valor_citado": "17,90"
-    },
-    {
-     "nome": "Coperfarma o Rexona 150 ml",
+     "nome": "Coperfarma faz o Rexona 150 ml",
      "valor_citado": "14,90"
     },
     {
-     "nome": "Dove ou Rexona FARMAIS",
-     "valor_citado": "13,90"
+     "nome": "Monange ou Bozzano FARMAIS",
+     "valor_citado": "9,49"
     }
    ]
   },
   {
-   "texto": "Protetor solar no verão: o São João (a 555 m da República Argentina) faz kits Nivea por R$ 49,90 e R$ 62,90 e o OAZ por R$ 42,99 até 30/12. A Safira faz o Anasol FPS 75 120 g por R$ 49,99, e a Coperfarma o Anasol FPS 75 200 g por R$ 39,90. Online, a Tamoio baixou o kit Nivea FPS 50 200 ml + Kids 100 ml de R$ 44,99 para R$ 34,99 (https://www.drogariastamoio.com.br/nivea-sun-ph-fps50-200mlps-fp60-100ml/p). Um kit Nivea FARMAIS a R$ 39,90 seria o mais barato de Foz.",
+   "texto": "Repelente no Muffato JK: a Nissei (751 m) faz Xô Inseto loção 200 ml por R$ 18,95 e OFF! Family 200 ml por R$ 21,95. O São João e a Masterfarma fazem o Off! Family por R$ 19,99. Online, a Tamoio vende o Off! Family loção 200 ml por R$ 15,38, e ele é o nº 1 de \"cuidados com a pele\" dela (https://www.drogariastamoio.com.br/repel-off-family-loc-200ml-30desc/p). Um Off! Family 200 ml FARMAIS por R$ 17,90 no JK fica abaixo da Nissei, do São João e da Masterfarma.",
    "itens": [
     {
-     "nome": "faz kits Nivea",
+     "nome": "faz Xô Inseto loção 200 ml",
+     "valor_citado": "18,95"
+    },
+    {
+     "nome": "OFF! Family 200 ml",
+     "valor_citado": "21,95"
+    },
+    {
+     "nome": "Masterfarma fazem o Off! Family",
+     "valor_citado": "19,99"
+    },
+    {
+     "nome": "Off! Family 200 ml FARMAIS",
+     "valor_citado": "17,90"
+    }
+   ]
+  },
+  {
+   "texto": "Protetor solar contra a live da Mini Preço (hoje às 19h, preços até 18/12): ela faz o Cenoura & Bronze FPS 50 por R$ 49,90 e o Principia PS-05 por R$ 49,00 (R$ 39,20 levando 2). A Masterfarma faz o Sundown FPS 50 200 ml por R$ 54,99. Online, o kit Sundown FPS 50 200 ml + 100 ml é o nº 3 entre os mais vendidos, em 5 sites, e a Pacheco faz por R$ 42,90 (https://www.drogariaspacheco.com.br/kit-protetor-solar-corporal-sundown-fps-50-praia-piscina-200ml-100ml/p). Um Sundown FPS 50 200 ml FARMAIS por R$ 49,90 na sexta e no sábado responde à live.",
+   "itens": [
+    {
+     "nome": "Principia PS-05",
+     "valor_citado": "49,00"
+    },
+    {
+     "nome": "Pacheco faz",
+     "valor_citado": "42,90"
+    },
+    {
+     "nome": "Sundown FPS 50 200 ml FARMAIS",
      "valor_citado": "49,90"
-    },
-    {
-     "nome": "OAZ",
-     "valor_citado": "42,99"
-    },
-    {
-     "nome": "Coperfarma o Anasol FPS 75 200 g",
-     "valor_citado": "39,90"
-    },
-    {
-     "nome": "kit Nivea FARMAIS",
-     "valor_citado": "39,90"
     }
    ]
   },
   {
-   "texto": "Repelente perto da Nissei: no Muffato JK (a 751 m da Nissei), o Xô Inseto Icaridina sai a R$ 36,95 e o Exposis a R$ 54,95. No site da Preço Popular, o Xô Inseto 200 ml caiu para R$ 16,73. Um Xô Inseto 200 ml FARMAIS a R$ 15,90 fica abaixo da Preço Popular e muito abaixo da Nissei.",
+   "texto": "Adeforte Turbo: é o nº 1 de saúde na Pacheco, por R$ 45,19 (https://www.drogariaspacheco.com.br/suplemento-alimentar-adeforte-turbo-1-ampola-adeforte-1-ampola-de-biotina-c-3ml-cada/p), e na Drogaria São Paulo, por R$ 56,59. Na Pague Menos, a ampola Adeforte é a nº 1, por R$ 25,99. Nenhuma concorrente de Foz anuncia preço; o Dr. Guilherme mostrou o Adeforte Turbo no story sem preço. Um Adeforte Turbo FARMAIS por R$ 44,90 sai sem concorrência local.",
    "itens": [
     {
-     "nome": "Xô Inseto Icaridina",
-     "valor_citado": "36,95"
-    },
-    {
-     "nome": "Exposis",
-     "valor_citado": "54,95"
-    },
-    {
-     "nome": "Xô Inseto 200 ml FARMAIS",
-     "valor_citado": "15,90"
+     "nome": "Adeforte Turbo FARMAIS",
+     "valor_citado": "44,90"
     }
    ]
   },
   {
-   "texto": "Cicaplast Baume B5+: é o nº 2 entre os mais vendidos online, em 6 sites, de R$ 38,99 a R$ 58,99 (https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p). Nenhuma concorrente de Foz promove hoje. No site da Preço Popular, o de 20 ml sai por R$ 53,90. Um Cicaplast 20 ml FARMAIS por R$ 49,90 sai sem concorrência local.",
+   "texto": "Genéricos de bebê e digestão: a Panvel faz, até 20/12, a pomada de nistatina + óxido de zinco 60 g por R$ 21,99 e a simeticona 125 mg com 10 por R$ 8,49. No site da Preço Popular, a pomada Medley sai por R$ 15,53 (https://www.precopopular.com.br/nistatina---oxido-de-zinco-medley-pomada-60g/p). Uma pomada de nistatina + óxido de zinco FARMAIS por R$ 14,90 fica abaixo das duas.",
    "itens": [
     {
-     "nome": "de 20 ml",
-     "valor_citado": "53,90"
-    },
-    {
-     "nome": "Cicaplast 20 ml FARMAIS",
-     "valor_citado": "49,90"
+     "nome": "pomada Medley",
+     "valor_citado": "15,53"
     }
    ]
   }
