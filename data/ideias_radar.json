@@ -1,66 +1,99 @@
 {
- "gerado_em": "16/12/2026 08:23",
- "relatorio": "relatorio_2026-12-14_15h.md",
- "titulo": "Radar de concorrentes: segunda-feira, 14/12/2026, 15h (horário de Brasília)",
+ "gerado_em": "17/12/2026 08:37",
+ "relatorio": "relatorio_2026-12-16_08h.md",
+ "titulo": "Radar de concorrentes: quarta-feira, 16/12/2026, 8h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Semana do Genérico FARMAIS: a Panvel faz até 20/12 a Dipirona 1 g Neo Química com 20 por R$ 18,99, o Ibuprofeno 400 Medley por R$ 19,49 e o Paracetamol infantil EMS 15 ml por R$ 21,49. O site da Preço Popular está ainda mais barato: Ibuprofeno Medley 400 com 10 por R$ 13,90 e Paracetamol Bebê EMS 15 ml por R$ 9,78 (https://www.precopopular.com.br/paracetamol-bebe-ems-100mg-solucao-oral-15ml/p). Uma lista de 10 genéricos de febre e dor abaixo da Panvel, nas 4 lojas e até domingo, responde direto.",
+   "texto": "Quarta do Bebê na República Argentina: a Gabriela, a 394 m, faz só hoje Huggies Tripla Proteção por R$ 37,99, Mili Love&Care Jumbo por R$ 26,99 e Aptamil 0 a 6 meses por R$ 69,99. A Três Lagoas faz Aptamil e Nan Comfor por R$ 69,99. Uma tabela fixa de bebê FARMAIS às quartas (Aptamil ou Nan a R$ 68,99 e Mili Jumbo a R$ 25,99) disputa direto.",
    "itens": [
     {
-     "nome": "Ibuprofeno 400 Medley",
-     "valor_citado": "19,49"
+     "nome": "faz só hoje Huggies Tripla Proteção",
+     "valor_citado": "37,99",
+     "foto_id": "huggies-m"
     },
     {
-     "nome": "Paracetamol infantil EMS 15 ml",
-     "valor_citado": "21,49"
+     "nome": "Mili Love&Care Jumbo",
+     "valor_citado": "26,99"
     },
     {
-     "nome": "Paracetamol Bebê EMS 15 ml",
-     "valor_citado": "9,78"
+     "nome": "Aptamil 0 a 6 meses",
+     "valor_citado": "69,99"
+    },
+    {
+     "nome": "Nan Comfor",
+     "valor_citado": "69,99"
     }
    ]
   },
   {
-   "texto": "Bombom no caixa: o São João, a 555 m da República Argentina e a 991 m do Consalter, faz bombons Amor Carioca 200 g por R$ 9,49 e Pringles por R$ 10,99 até 20/12. Uma caixa de bombom FARMAIS por R$ 8,99 e Pringles por R$ 9,99 no caixa ficam abaixo.",
+   "texto": "Desodorante a preço de entrada: o site da Preço Popular pôs o Super 150 ml por R$ 6,70 e o Above 150 ml por R$ 8,99. O São João faz o Dove aerossol por R$ 17,90 (leve 3) e a Coperfarma o Rexona 150 ml por R$ 14,90. Um Dove ou Rexona FARMAIS por R$ 13,90 no caixa fica abaixo do Dove do São João e do Rexona da Coperfarma.",
    "itens": [
     {
-     "nome": "faz bombons Amor Carioca 200 g",
-     "valor_citado": "9,49"
-    },
-    {
-     "nome": "Pringles",
-     "valor_citado": "10,99"
-    },
-    {
-     "nome": "caixa de bombom FARMAIS",
+     "nome": "Above 150 ml",
      "valor_citado": "8,99"
-    }
-   ]
-  },
-  {
-   "texto": "Sunless no verão: online, a Pague Menos baixou o Sunless FPS 60 120 g de R$ 52,99 para R$ 19,90, e ele virou o nº 1 de dermocosméticos do site (https://www.paguemenos.com.br/protetor-solar-sunless-toque-seco-fps60-120g/p). Em Foz, a Preço Popular anuncia o Sunless FPS 70 200 g por R$ 39,90 no Instagram, e o Dr. Guilherme fez o FPS 50 120 ml por R$ 27,89 até 13/12. Um Sunless FARMAIS a R$ 24,90 a R$ 27,90 seria o mais barato de Foz.",
-   "itens": [
-    {
-     "nome": "Guilherme fez o FPS 50 120 ml",
-     "valor_citado": "27,89"
     },
     {
-     "nome": "Sunless FARMAIS",
-     "valor_citado": "24,90"
+     "nome": "São João faz o Dove aerossol",
+     "valor_citado": "17,90"
+    },
+    {
+     "nome": "Coperfarma o Rexona 150 ml",
+     "valor_citado": "14,90"
+    },
+    {
+     "nome": "Dove ou Rexona FARMAIS",
+     "valor_citado": "13,90"
     }
    ]
   },
   {
-   "texto": "Absorvente no Muffato JK: a Nissei, a 751 m, faz o Intimus interno 16 un. por R$ 16,90 até 20/12. Um combo de absorventes FARMAIS no Muffato JK por até R$ 15,90 compete de perto.",
-   "itens": []
-  },
-  {
-   "texto": "CeraVe loção: continua entre os mais vendidos na Amazon, por R$ 92,99 e em 4 listas (https://www.amazon.com.br/dp/B07RK4HST7). Nenhuma concorrente de Foz promove hoje. Uma loção CeraVe FARMAIS por R$ 89,90 sai sem concorrência local.",
+   "texto": "Protetor solar no verão: o São João (a 555 m da República Argentina) faz kits Nivea por R$ 49,90 e R$ 62,90 e o OAZ por R$ 42,99 até 30/12. A Safira faz o Anasol FPS 75 120 g por R$ 49,99, e a Coperfarma o Anasol FPS 75 200 g por R$ 39,90. Online, a Tamoio baixou o kit Nivea FPS 50 200 ml + Kids 100 ml de R$ 44,99 para R$ 34,99 (https://www.drogariastamoio.com.br/nivea-sun-ph-fps50-200mlps-fp60-100ml/p). Um kit Nivea FARMAIS a R$ 39,90 seria o mais barato de Foz.",
    "itens": [
     {
-     "nome": "loção CeraVe FARMAIS",
-     "valor_citado": "89,90",
-     "foto_id": "cerave"
+     "nome": "faz kits Nivea",
+     "valor_citado": "49,90"
+    },
+    {
+     "nome": "OAZ",
+     "valor_citado": "42,99"
+    },
+    {
+     "nome": "Coperfarma o Anasol FPS 75 200 g",
+     "valor_citado": "39,90"
+    },
+    {
+     "nome": "kit Nivea FARMAIS",
+     "valor_citado": "39,90"
+    }
+   ]
+  },
+  {
+   "texto": "Repelente perto da Nissei: no Muffato JK (a 751 m da Nissei), o Xô Inseto Icaridina sai a R$ 36,95 e o Exposis a R$ 54,95. No site da Preço Popular, o Xô Inseto 200 ml caiu para R$ 16,73. Um Xô Inseto 200 ml FARMAIS a R$ 15,90 fica abaixo da Preço Popular e muito abaixo da Nissei.",
+   "itens": [
+    {
+     "nome": "Xô Inseto Icaridina",
+     "valor_citado": "36,95"
+    },
+    {
+     "nome": "Exposis",
+     "valor_citado": "54,95"
+    },
+    {
+     "nome": "Xô Inseto 200 ml FARMAIS",
+     "valor_citado": "15,90"
+    }
+   ]
+  },
+  {
+   "texto": "Cicaplast Baume B5+: é o nº 2 entre os mais vendidos online, em 6 sites, de R$ 38,99 a R$ 58,99 (https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p). Nenhuma concorrente de Foz promove hoje. No site da Preço Popular, o de 20 ml sai por R$ 53,90. Um Cicaplast 20 ml FARMAIS por R$ 49,90 sai sem concorrência local.",
+   "itens": [
+    {
+     "nome": "de 20 ml",
+     "valor_citado": "53,90"
+    },
+    {
+     "nome": "Cicaplast 20 ml FARMAIS",
+     "valor_citado": "49,90"
     }
    ]
   }
