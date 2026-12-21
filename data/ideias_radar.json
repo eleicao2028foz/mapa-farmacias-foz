@@ -1,74 +1,66 @@
 {
- "gerado_em": "19/12/2026 15:38",
- "relatorio": "relatorio_2026-12-17_15h.md",
- "titulo": "Radar de concorrentes: quinta-feira, 17/12/2026, 15h (horário de Brasília)",
+ "gerado_em": "21/12/2026 08:43",
+ "relatorio": "relatorio_2026-12-19_15h.md",
+ "titulo": "Radar de concorrentes: sábado, 19/12/2026, 15h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Fralda de piscina no Muffato JK: a Nissei (751 m) faz a Huggies Little Swimmers por R$ 39,90 até 20/12. A Preço Popular vende por R$ 41,90 no site e no story. Uma Little Swimmers FARMAIS por R$ 38,90 no JK fica abaixo das duas, bem na entrada das férias.",
+   "texto": "Kit solar de verão: o São João (991 m da Consalter e 555 m da República Argentina) vende o kit L'Oréal Solar Expertise FPS 70 200 ml + facial FPS 60 grátis por R$ 59,99 (https://www.instagram.com/stories/farmaciassaojoao/4055058948007883949/). O Dr. Guilherme cobra R$ 121,99 pelo mesmo kit. Um kit igual FARMAIS por R$ 57,99 fica abaixo do São João.",
    "itens": [
     {
-     "nome": "faz a Huggies Little Swimmers",
+     "nome": "kit igual FARMAIS",
+     "valor_citado": "57,99"
+    }
+   ]
+  },
+  {
+   "texto": "Fraldas de sábado a terça: a Mega Farma faz a Mili Love & Care Jumbo por R$ 29,99 e a Babysec Ultrasec Mega por R$ 36,99 até 22/12. A Três Lagoas faz a Baby Sec por R$ 33,99. Um combo FARMAIS de fralda + lenço Babyfree (a Farma D faz por R$ 2,49 e a Três Lagoas por R$ 2,99) segura o cliente do fim de semana.",
+   "itens": [
+    {
+     "nome": "Babysec Ultrasec Mega",
+     "valor_citado": "36,99"
+    },
+    {
+     "nome": "Três Lagoas faz a Baby Sec",
+     "valor_citado": "33,99"
+    },
+    {
+     "nome": "Farma D faz",
+     "valor_citado": "2,49"
+    },
+    {
+     "nome": "Três Lagoas",
+     "valor_citado": "2,99"
+    }
+   ]
+  },
+  {
+   "texto": "Lanche e bebida no Muffato JK: a Nissei (751 m) faz Pringles Original por R$ 8,95 e Toddynho 200 ml por R$ 3,00, levando 2 ou mais, até 20/12. Uma oferta FARMAIS de \"leve 2\" com preço parecido no caixa do JK disputa essa compra por impulso.",
+   "itens": [
+    {
+     "nome": "faz Pringles Original",
+     "valor_citado": "8,95"
+    },
+    {
+     "nome": "Toddynho 200 ml",
+     "valor_citado": "3,00"
+    }
+   ]
+  },
+  {
+   "texto": "Cicaplast, campeão online sem oferta local: o Cicaplast Baume B5+ 20 ml aparece em 6 sites, de R$ 38,99 a R$ 58,99 (https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p). Nenhuma concorrente de Foz tem esse produto em promoção no banco. Um Cicaplast B5+ 20 ml FARMAIS por R$ 39,90 acompanha o menor preço online.",
+   "itens": [
+    {
+     "nome": "Cicaplast B5+ 20 ml FARMAIS",
      "valor_citado": "39,90"
-    },
-    {
-     "nome": "Preço Popular",
-     "valor_citado": "41,90"
-    },
-    {
-     "nome": "Little Swimmers FARMAIS",
-     "valor_citado": "38,90"
     }
    ]
   },
   {
-   "texto": "\"Quinta Saudável\" FARMAIS: a Coperfarma Jd. Karla faz Ômega 3 1000 mg com 60 por R$ 36,90 e com 120 por R$ 51,90. A Coperfarma Supracorp com 60 está no encarte por R$ 62,90. No site da Preço Popular, o Ômega 3 Neo Química com 60 sai por R$ 24,90 (https://www.precopopular.com.br/omega-3-neo-quimica-com-60-capsulas/p). Um Ômega 3 com 60 FARMAIS por R$ 29,90 fica entre os dois.",
+   "texto": "Sundown no verão: o kit Sundown FPS 50 200 ml + 100 ml está em 5 sites, de R$ 42,49 a R$ 80,99; na Tamoio, a versão 200 ml + 120 ml caiu para R$ 42,49 (https://www.drogariastamoio.com.br/sundown-fps50-200ml-grt-sdw-fps50-120ml/p). Em Foz, o São João faz 200 ml + 100 ml grátis por R$ 46,79. Um kit Sundown FARMAIS por R$ 44,90 fica entre os dois.",
    "itens": [
     {
-     "nome": "com 120",
-     "valor_citado": "51,90"
-    },
-    {
-     "nome": "60 está no encarte",
-     "valor_citado": "62,90"
-    },
-    {
-     "nome": "60 FARMAIS",
-     "valor_citado": "29,90"
-    }
-   ]
-  },
-  {
-   "texto": "Protetor solar para o fim de semana: a Preço Popular faz, até 03/01, o Sunless FPS 70 200 g por R$ 39,90 e o Helioderm FPS 50 200 ml por R$ 42,90. Online, o Sunless FPS 60 120 g é o nº 1 da Pague Menos, por R$ 19,90 (https://www.paguemenos.com.br/protetor-solar-sunless-toque-seco-fps60-120g/p). Um Sunless FPS 70 200 g FARMAIS por R$ 38,90 responde também à live da Mini Preço (hoje às 19h).",
-   "itens": [
-    {
-     "nome": "Sunless FPS 70 200 g",
-     "valor_citado": "39,90"
-    },
-    {
-     "nome": "Helioderm FPS 50 200 ml",
-     "valor_citado": "42,90"
-    },
-    {
-     "nome": "Sunless FPS 70 200 g FARMAIS",
-     "valor_citado": "38,90"
-    }
-   ]
-  },
-  {
-   "texto": "Kits de presente até R$ 25 no JK: a Nissei faz kits Pantene e Dove por R$ 24,95 até 03/01. No site da Preço Popular, o Dove com 6 sabonetes sai por R$ 29,90. Kits FARMAIS de higiene por R$ 24,90 na vitrine do JK competem direto.",
-   "itens": [
-    {
-     "nome": "Dove",
-     "valor_citado": "24,95",
-     "foto_id": "dove-aero-invisible-dry"
-    },
-    {
-     "nome": "6 sabonetes",
-     "valor_citado": "29,90"
-    },
-    {
-     "nome": "Kits FARMAIS de higiene",
-     "valor_citado": "24,90"
+     "nome": "kit Sundown FARMAIS",
+     "valor_citado": "44,90"
     }
    ]
   }
