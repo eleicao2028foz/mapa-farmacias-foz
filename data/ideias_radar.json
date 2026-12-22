@@ -1,53 +1,23 @@
 {
- "gerado_em": "21/12/2026 15:43",
- "relatorio": "relatorio_2026-12-19_15h.md",
- "titulo": "Radar de concorrentes: sábado, 19/12/2026, 15h (horário de Brasília)",
+ "gerado_em": "22/12/2026 08:40",
+ "relatorio": "relatorio_2026-12-22_08h.md",
+ "titulo": "Radar de concorrentes: terça-feira, 22/12/2026, 08h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Kit solar de verão: o São João (991 m da Consalter e 555 m da República Argentina) vende o kit L'Oréal Solar Expertise FPS 70 200 ml + facial FPS 60 grátis por R$ 59,99 (https://www.instagram.com/stories/farmaciassaojoao/4055058948007883949/). O Dr. Guilherme cobra R$ 121,99 pelo mesmo kit. Um kit igual FARMAIS por R$ 57,99 fica abaixo do São João.",
+   "texto": "Principia PS-01, campeão online: é o nº 1 dos mais vendidos online, em 6 sites, de R$ 34,99 a R$ 49,59 (https://www.amazon.com.br/dp/B0CTR4FL63). Em Foz, a Panvel faz por R$ 42,49 na compra de 2 unidades. Um Principia PS-01 FARMAIS por R$ 39,90 fica abaixo da Panvel e dentro da faixa online.",
    "itens": [
     {
-     "nome": "kit igual FARMAIS",
-     "valor_citado": "57,99"
+     "nome": "Panvel faz",
+     "valor_citado": "42,49"
+    },
+    {
+     "nome": "Principia PS-01 FARMAIS",
+     "valor_citado": "39,90"
     }
    ]
   },
   {
-   "texto": "Fraldas de sábado a terça: a Mega Farma faz a Mili Love & Care Jumbo por R$ 29,99 e a Babysec Ultrasec Mega por R$ 36,99 até 22/12. A Três Lagoas faz a Baby Sec por R$ 33,99. Um combo FARMAIS de fralda + lenço Babyfree (a Farma D faz por R$ 2,49 e a Três Lagoas por R$ 2,99) segura o cliente do fim de semana.",
-   "itens": [
-    {
-     "nome": "Babysec Ultrasec Mega",
-     "valor_citado": "36,99"
-    },
-    {
-     "nome": "Três Lagoas faz a Baby Sec",
-     "valor_citado": "33,99"
-    },
-    {
-     "nome": "Farma D faz",
-     "valor_citado": "2,49"
-    },
-    {
-     "nome": "Três Lagoas",
-     "valor_citado": "2,99"
-    }
-   ]
-  },
-  {
-   "texto": "Lanche e bebida no Muffato JK: a Nissei (751 m) faz Pringles Original por R$ 8,95 e Toddynho 200 ml por R$ 3,00, levando 2 ou mais, até 20/12. Uma oferta FARMAIS de \"leve 2\" com preço parecido no caixa do JK disputa essa compra por impulso.",
-   "itens": [
-    {
-     "nome": "faz Pringles Original",
-     "valor_citado": "8,95"
-    },
-    {
-     "nome": "Toddynho 200 ml",
-     "valor_citado": "3,00"
-    }
-   ]
-  },
-  {
-   "texto": "Cicaplast, campeão online sem oferta local: o Cicaplast Baume B5+ 20 ml aparece em 6 sites, de R$ 38,99 a R$ 58,99 (https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p). Nenhuma concorrente de Foz tem esse produto em promoção no banco. Um Cicaplast B5+ 20 ml FARMAIS por R$ 39,90 acompanha o menor preço online.",
+   "texto": "Cicaplast, sem oferta em Foz: o Cicaplast Baume B5+ 20 ml está em 5 sites, de R$ 38,99 a R$ 62,99 (https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p), e o 40 ml em 6 sites, a partir de R$ 77,45. Nenhuma concorrente de Foz promove o produto hoje. Um Cicaplast B5+ 20 ml FARMAIS por R$ 39,90 acompanha o menor preço online.",
    "itens": [
     {
      "nome": "Cicaplast B5+ 20 ml FARMAIS",
@@ -56,11 +26,37 @@
    ]
   },
   {
-   "texto": "Sundown no verão: o kit Sundown FPS 50 200 ml + 100 ml está em 5 sites, de R$ 42,49 a R$ 80,99; na Tamoio, a versão 200 ml + 120 ml caiu para R$ 42,49 (https://www.drogariastamoio.com.br/sundown-fps50-200ml-grt-sdw-fps50-120ml/p). Em Foz, o São João faz 200 ml + 100 ml grátis por R$ 46,79. Um kit Sundown FARMAIS por R$ 44,90 fica entre os dois.",
+   "texto": "Bombons e bebida por impulso na Consalter e na República Argentina: o São João (991 m e 555 m) faz bombons Nestlé Especialidades 220 g por R$ 10,90 e Baly 473 ml por R$ 5,99, de 22 a 23/12 (https://www.instagram.com/farmaciassaojoao/reel/DhPxYmnhnBl/). Uma ponta de caixa FARMAIS com chocolate de Natal e energético segura essa compra.",
    "itens": [
     {
-     "nome": "kit Sundown FARMAIS",
-     "valor_citado": "44,90"
+     "nome": "faz bombons Nestlé Especialidades 220 g",
+     "valor_citado": "10,90"
+    },
+    {
+     "nome": "Baly 473 ml",
+     "valor_citado": "5,99"
+    }
+   ]
+  },
+  {
+   "texto": "Kit solar da Panvel: kit Protetor Panvel FPS 50 200 g + 100 g de R$ 72,99 por R$ 34,99 (https://www.instagram.com/stories/panvelfarmacias/). Um kit protetor corporal FARMAIS por R$ 34,90 acompanha.",
+   "itens": [
+    {
+     "nome": "kit protetor corporal FARMAIS",
+     "valor_citado": "34,90"
+    }
+   ]
+  },
+  {
+   "texto": "Presentes de Natal da Três Lagoas: kits de O Boticário com desconto (Liz Sublime por R$ 179,99, Her Code por R$ 319,99) e cestas (https://www.instagram.com/stories/farmaciaprecojustotreslagoas/). Montar kits-presente FARMAIS com preço fechado ajuda na semana do Natal.",
+   "itens": [
+    {
+     "nome": "Liz Sublime",
+     "valor_citado": "179,99"
+    },
+    {
+     "nome": "Her Code",
+     "valor_citado": "319,99"
     }
    ]
   }
