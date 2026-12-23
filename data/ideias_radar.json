@@ -1,62 +1,83 @@
 {
- "gerado_em": "22/12/2026 15:51",
- "relatorio": "relatorio_2026-12-22_08h.md",
- "titulo": "Radar de concorrentes: terça-feira, 22/12/2026, 08h (horário de Brasília)",
+ "gerado_em": "23/12/2026 10:25",
+ "relatorio": "relatorio_2026-12-23_08h.md",
+ "titulo": "Radar de concorrentes: quarta-feira, 23/12/2026, 08h (horário de Brasília)",
  "ideias": [
   {
-   "texto": "Principia PS-01, campeão online: é o nº 1 dos mais vendidos online, em 6 sites, de R$ 34,99 a R$ 49,59 (https://www.amazon.com.br/dp/B0CTR4FL63). Em Foz, a Panvel faz por R$ 42,49 na compra de 2 unidades. Um Principia PS-01 FARMAIS por R$ 39,90 fica abaixo da Panvel e dentro da faixa online.",
+   "texto": "Contra-ataque na República Argentina (Quarta do Bebê da Gabriela a 394 m): a Gabriela só faz a Quarta do Bebê hoje com Aptamil 800 g a R$ 69,99 e Huggies Tripla Proteção a R$ 37,99, enquanto a Três Lagoas baixou Ninho Fases 1+ para R$ 37,90. Uma ação relâmpago FARMAIS na República Argentina com Ninho Fases 1+ a R$ 37,50 ou combo fralda + lenço umedecido segura o cliente de bebê no bairro.",
    "itens": [
     {
-     "nome": "Panvel faz",
+     "nome": "Aptamil 800 g",
+     "valor_citado": "69,99"
+    },
+    {
+     "nome": "Huggies Tripla Proteção",
+     "valor_citado": "37,99",
+     "foto_id": "huggies-m"
+    },
+    {
+     "nome": "Ninho Fases 1+",
+     "valor_citado": "37,50"
+    }
+   ]
+  },
+  {
+   "texto": "Cicaplast Baume B5+ (campeão online sem oferta em Foz): o Cicaplast 40 ml é líder em 6 sites online (R$ 77,45 a R$ 99,90) e o 20 ml está em 5 sites (R$ 39,29 a R$ 62,99), e nenhuma concorrente de Foz está promovendo hoje. Colocar Cicaplast 20 ml a R$ 39,90 ou 40 ml a R$ 78,90 traz tráfego qualificado de dermocosméticos.",
+   "itens": [
+    {
+     "nome": "Colocar Cicaplast 20 ml",
+     "valor_citado": "39,90"
+    },
+    {
+     "nome": "ou 40 ml",
+     "valor_citado": "78,90"
+    }
+   ]
+  },
+  {
+   "texto": "Principia PS-01 FPS 60 (nº 1 em 6 sites online): ontem estava a R$ 42,49 na Panvel, mas o story saiu do ar; hoje online está de R$ 46,12 a R$ 49,59. Uma vitrine de verão FARMAIS com Principia PS-01 a R$ 44,90 ganha do online e fica sem concorrente direto em Foz hoje.",
+   "itens": [
+    {
+     "nome": "ontem estava",
      "valor_citado": "42,49"
     },
     {
-     "nome": "Principia PS-01 FARMAIS",
-     "valor_citado": "39,90"
+     "nome": "Principia PS-01",
+     "valor_citado": "44,90"
     }
    ]
   },
   {
-   "texto": "Cicaplast, sem oferta em Foz: o Cicaplast Baume B5+ 20 ml está em 5 sites, de R$ 38,99 a R$ 62,99 (https://www.farmaciaindiana.com.br/-cicaplast-baume-b5-la-roche-posay-20ml/p), e o 40 ml em 6 sites, a partir de R$ 77,45. Nenhuma concorrente de Foz promove o produto hoje. Um Cicaplast B5+ 20 ml FARMAIS por R$ 39,90 acompanha o menor preço online.",
+   "texto": "Ponta de caixa de chocolates na Consalter e República Argentina: o São João (555 m e 991 m) puxou a \"Semana Mais Doce\" com Snickers leve 3 por R$ 2,99 cada e Stikadinho a R$ 1,99. Montar cestinha de caixa com chocolates por impulso (R$ 2,99 a R$ 5,99) + kits infantis de Natal na faixa de R$ 24,90 (cobrindo os kits da Nissei a 751 m do Muffato JK) aumenta o ticket médio na véspera de Natal.",
    "itens": [
     {
-     "nome": "Cicaplast B5+ 20 ml FARMAIS",
-     "valor_citado": "39,90"
-    }
-   ]
-  },
-  {
-   "texto": "Bombons e bebida por impulso na Consalter e na República Argentina: o São João (991 m e 555 m) faz bombons Nestlé Especialidades 220 g por R$ 10,90 e Baly 473 ml por R$ 5,99, de 22 a 23/12 (https://www.instagram.com/farmaciassaojoao/reel/DhPxYmnhnBl/). Uma ponta de caixa FARMAIS com chocolate de Natal e energético segura essa compra.",
-   "itens": [
-    {
-     "nome": "faz bombons Nestlé Especialidades 220 g",
-     "valor_citado": "10,90"
+     "nome": "Snickers leve 3",
+     "valor_citado": "2,99"
     },
     {
-     "nome": "Baly 473 ml",
-     "valor_citado": "5,99"
+     "nome": "Stikadinho",
+     "valor_citado": "1,99"
     }
    ]
   },
   {
-   "texto": "Kit solar da Panvel: kit Protetor Panvel FPS 50 200 g + 100 g de R$ 72,99 por R$ 34,99 (https://www.instagram.com/stories/panvelfarmacias/). Um kit protetor corporal FARMAIS por R$ 34,90 acompanha.",
+   "texto": "Combo Verão (Protetor + Repelente): a Três Lagoas colocou Kit Sunless/Ricosol por R$ 49,90 e OFF! Family 170 ml por R$ 16,99, e online os kits Sundown e Nivea Sun 200 ml + 100 ml dominam em 5 sites (R$ 39,99 a R$ 47,90). Um kit Sundown ou Nivea Sun por R$ 39,90 + repelente por R$ 15,90 acompanha tanto Foz quanto o e-commerce.",
    "itens": [
     {
-     "nome": "kit protetor corporal FARMAIS",
-     "valor_citado": "34,90"
-    }
-   ]
-  },
-  {
-   "texto": "Presentes de Natal da Três Lagoas: kits de O Boticário com desconto (Liz Sublime por R$ 179,99, Her Code por R$ 319,99) e cestas (https://www.instagram.com/stories/farmaciaprecojustotreslagoas/). Montar kits-presente FARMAIS com preço fechado ajuda na semana do Natal.",
-   "itens": [
-    {
-     "nome": "Liz Sublime",
-     "valor_citado": "179,99"
+     "nome": "Três Lagoas colocou Kit Sunless/Ricosol",
+     "valor_citado": "49,90"
     },
     {
-     "nome": "Her Code",
-     "valor_citado": "319,99"
+     "nome": "OFF! Family 170 ml",
+     "valor_citado": "16,99"
+    },
+    {
+     "nome": "kit Sundown ou Nivea Sun",
+     "valor_citado": "39,90"
+    },
+    {
+     "nome": "repelente",
+     "valor_citado": "15,90"
     }
    ]
   }
